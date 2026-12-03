@@ -11283,3 +11283,406 @@ game_date,game_id,team,lineup,names,poss,pts,opp_poss,opp_pts,secs
 2026-12-01,0022600326,UTA,203994-1630182-1641718-1642846-1643408,Jusuf Nurkić|Josh Green|Keyonte George|Ace Bailey|Darryn Peterson,6.0,5.0,7.0,11.0,180.0
 2026-12-01,0022600326,UTA,203994-1630560-1641718-1642846-1643408,Jusuf Nurkić|Cam Thomas|Keyonte George|Ace Bailey|Darryn Peterson,7.0,14.0,7.0,4.0,197.0
 2026-12-01,0022600326,UTA,203994-1641718-1641729-1642846-1643408,Jusuf Nurkić|Keyonte George|Brice Sensabaugh|Ace Bailey|Darryn Peterson,24.0,29.0,22.0,25.0,625.0
+2026-12-02,0022600327,DET,1628381-1628989-1629130-1630198-1642450,John Collins|Kevin Huerter|Duncan Robinson|Isaiah Joe|Daniss Jenkins,1.0,0.0,0.0,0.0,7.0
+2026-12-02,0022600327,DET,1628381-1628989-1629130-1641709-1642450,John Collins|Kevin Huerter|Duncan Robinson|Ausar Thompson|Daniss Jenkins,1.0,3.0,1.0,0.0,36.0
+2026-12-02,0022600327,DET,1628381-1628989-1629750-1630198-1642450,John Collins|Kevin Huerter|Javonte Green|Isaiah Joe|Daniss Jenkins,1.0,0.0,1.0,0.0,41.0
+2026-12-02,0022600327,DET,1628381-1628989-1630198-1641709-1642450,John Collins|Kevin Huerter|Isaiah Joe|Ausar Thompson|Daniss Jenkins,11.0,12.0,12.0,6.0,354.0
+2026-12-02,0022600327,DET,1628381-1629130-1630198-1641709-1642450,John Collins|Duncan Robinson|Isaiah Joe|Ausar Thompson|Daniss Jenkins,16.0,19.0,18.0,31.0,619.0
+2026-12-02,0022600327,DET,1628381-1629130-1630198-1641842-1642450,John Collins|Duncan Robinson|Isaiah Joe|Ronald Holland II|Daniss Jenkins,3.0,5.0,3.0,5.0,147.0
+2026-12-02,0022600327,DET,1628381-1630198-1641709-1641842-1642450,John Collins|Isaiah Joe|Ausar Thompson|Ronald Holland II|Daniss Jenkins,6.0,4.0,5.0,0.0,149.0
+2026-12-02,0022600327,DET,1628989-1629130-1629750-1630194-1641989,Kevin Huerter|Duncan Robinson|Javonte Green|Paul Reed|Elijah Harkless,6.0,5.0,5.0,2.0,155.0
+2026-12-02,0022600327,DET,1628989-1629130-1629750-1630194-1642450,Kevin Huerter|Duncan Robinson|Javonte Green|Paul Reed|Daniss Jenkins,3.0,0.0,4.0,7.0,96.0
+2026-12-02,0022600327,DET,1628989-1629130-1630194-1630198-1642450,Kevin Huerter|Duncan Robinson|Paul Reed|Isaiah Joe|Daniss Jenkins,1.0,0.0,0.0,0.0,3.099999999999909
+2026-12-02,0022600327,DET,1628989-1629130-1630194-1641709-1642450,Kevin Huerter|Duncan Robinson|Paul Reed|Ausar Thompson|Daniss Jenkins,4.0,6.0,4.0,4.0,92.0
+2026-12-02,0022600327,DET,1628989-1629130-1630194-1641842-1641989,Kevin Huerter|Duncan Robinson|Paul Reed|Ronald Holland II|Elijah Harkless,7.0,6.0,6.0,3.0,160.4000000000001
+2026-12-02,0022600327,DET,1628989-1629750-1630194-1641842-1641989,Kevin Huerter|Javonte Green|Paul Reed|Ronald Holland II|Elijah Harkless,5.0,4.0,5.0,0.0,174.0
+2026-12-02,0022600327,DET,1628989-1630194-1630198-1641709-1641989,Kevin Huerter|Paul Reed|Isaiah Joe|Ausar Thompson|Elijah Harkless,5.0,6.0,6.0,7.0,166.0
+2026-12-02,0022600327,DET,1628989-1630194-1630198-1641709-1642450,Kevin Huerter|Paul Reed|Isaiah Joe|Ausar Thompson|Daniss Jenkins,6.0,9.0,6.0,5.0,186.0
+2026-12-02,0022600327,DET,1628989-1630194-1630198-1641842-1641989,Kevin Huerter|Paul Reed|Isaiah Joe|Ronald Holland II|Elijah Harkless,3.0,2.0,3.0,2.0,70.0
+2026-12-02,0022600327,DET,1628989-1630194-1630198-1641842-1642450,Kevin Huerter|Paul Reed|Isaiah Joe|Ronald Holland II|Daniss Jenkins,2.0,3.0,1.0,0.0,32.0
+2026-12-02,0022600327,DET,1629130-1630194-1630198-1641709-1642450,Duncan Robinson|Paul Reed|Isaiah Joe|Ausar Thompson|Daniss Jenkins,10.0,10.0,9.0,14.0,283.6999999999998
+2026-12-02,0022600327,DET,1629130-1630194-1630198-1641842-1641989,Duncan Robinson|Paul Reed|Isaiah Joe|Ronald Holland II|Elijah Harkless,1.0,0.0,0.0,0.0,40.0
+2026-12-02,0022600327,DET,1629130-1630198-1641709-1641989-1642450,Duncan Robinson|Isaiah Joe|Ausar Thompson|Elijah Harkless|Daniss Jenkins,1.0,2.0,0.0,0.0,0.40000000000009095
+2026-12-02,0022600327,DET,1630194-1630198-1641709-1641842-1642450,Paul Reed|Isaiah Joe|Ausar Thompson|Ronald Holland II|Daniss Jenkins,0.0,0.0,0.0,0.0,0.3000000000001819
+2026-12-02,0022600327,DET,1630194-1630198-1641709-1641989-1642450,Paul Reed|Isaiah Joe|Ausar Thompson|Elijah Harkless|Daniss Jenkins,2.0,1.0,3.0,2.0,34.90000000000009
+2026-12-02,0022600327,DET,1630194-1641709-1641842-1641989-1642450,Paul Reed|Ausar Thompson|Ronald Holland II|Elijah Harkless|Daniss Jenkins,1.0,0.0,2.0,1.0,33.19999999999982
+2026-12-02,0022600327,MEM,1629660-1630191-1631200-1642285-1642907,Ty Jerome|Isaiah Stewart|Kris Murray|Cam Spencer|Cedric Coward,4.0,2.0,4.0,3.0,45.0
+2026-12-02,0022600327,MEM,1629660-1630191-1641707-1642377-1642907,Ty Jerome|Isaiah Stewart|Taylor Hendricks|Jaylen Wells|Cedric Coward,3.0,0.0,3.0,2.0,82.0
+2026-12-02,0022600327,MEM,1629660-1630191-1642377-1642914-1642942,Ty Jerome|Isaiah Stewart|Jaylen Wells|Javon Small|Jahmai Mashack,6.0,2.0,6.0,13.0,185.0
+2026-12-02,0022600327,MEM,1629660-1631200-1641707-1641744-1642914,Ty Jerome|Kris Murray|Taylor Hendricks|Zach Edey|Javon Small,8.0,2.0,9.0,6.0,264.0
+2026-12-02,0022600327,MEM,1629660-1631200-1641707-1642377-1642907,Ty Jerome|Kris Murray|Taylor Hendricks|Jaylen Wells|Cedric Coward,2.0,0.0,2.0,0.0,57.0
+2026-12-02,0022600327,MEM,1629660-1631200-1641744-1642285-1642907,Ty Jerome|Kris Murray|Zach Edey|Cam Spencer|Cedric Coward,15.0,22.0,15.0,17.0,455.6999999999998
+2026-12-02,0022600327,MEM,1629660-1631200-1641744-1642377-1642907,Ty Jerome|Kris Murray|Zach Edey|Jaylen Wells|Cedric Coward,18.0,22.0,16.0,19.0,549.0
+2026-12-02,0022600327,MEM,1629660-1641707-1642285-1642907-1642914,Ty Jerome|Taylor Hendricks|Cam Spencer|Cedric Coward|Javon Small,1.0,1.0,0.0,0.0,23.5
+2026-12-02,0022600327,MEM,1629660-1641744-1642377-1642907-1642942,Ty Jerome|Zach Edey|Jaylen Wells|Cedric Coward|Jahmai Mashack,1.0,0.0,1.0,5.0,40.0
+2026-12-02,0022600327,MEM,1630191-1631200-1641707-1642285-1642907,Isaiah Stewart|Kris Murray|Taylor Hendricks|Cam Spencer|Cedric Coward,2.0,0.0,2.0,0.0,34.30000000000018
+2026-12-02,0022600327,MEM,1630191-1641707-1642285-1642377-1642914,Isaiah Stewart|Taylor Hendricks|Cam Spencer|Jaylen Wells|Javon Small,1.0,0.0,2.0,6.0,82.0
+2026-12-02,0022600327,MEM,1630191-1641707-1642285-1642907-1642942,Isaiah Stewart|Taylor Hendricks|Cam Spencer|Cedric Coward|Jahmai Mashack,4.0,7.0,3.0,0.0,96.0
+2026-12-02,0022600327,MEM,1630191-1641707-1642285-1642914-1642942,Isaiah Stewart|Taylor Hendricks|Cam Spencer|Javon Small|Jahmai Mashack,10.0,7.0,11.0,6.0,283.0
+2026-12-02,0022600327,MEM,1630191-1642285-1642377-1642907-1642942,Isaiah Stewart|Cam Spencer|Jaylen Wells|Cedric Coward|Jahmai Mashack,3.0,6.0,2.0,2.0,115.0
+2026-12-02,0022600327,MEM,1630191-1642285-1642377-1642914-1642942,Isaiah Stewart|Cam Spencer|Jaylen Wells|Javon Small|Jahmai Mashack,3.0,9.0,3.0,0.0,146.0
+2026-12-02,0022600327,MEM,1631200-1641707-1642285-1642377-1642907,Kris Murray|Taylor Hendricks|Cam Spencer|Jaylen Wells|Cedric Coward,4.0,4.0,4.0,7.0,131.0
+2026-12-02,0022600327,MEM,1631200-1641707-1642285-1642907-1642942,Kris Murray|Taylor Hendricks|Cam Spencer|Cedric Coward|Jahmai Mashack,3.0,3.0,4.0,4.0,83.40000000000009
+2026-12-02,0022600327,MEM,1631200-1641707-1642285-1642907-1643133,Kris Murray|Taylor Hendricks|Cam Spencer|Cedric Coward|Lawson Lovering,6.0,2.0,7.0,7.0,198.0
+2026-12-02,0022600327,MEM,1631200-1641707-1642377-1642907-1642942,Kris Murray|Taylor Hendricks|Jaylen Wells|Cedric Coward|Jahmai Mashack,0.0,0.0,1.0,0.0,7.0
+2026-12-02,0022600327,MEM,1631200-1641707-1642377-1642914-1642942,Kris Murray|Taylor Hendricks|Jaylen Wells|Javon Small|Jahmai Mashack,0.0,0.0,1.0,0.0,3.099999999999909
+2026-12-02,0022600328,DEN,1627750-1628963-1631124-1642350-1643813,Jamal Murray|Marvin Bagley III|Julian Strawther|Trevon Brazile|Alpha Diallo,5.0,3.0,4.0,4.0,119.99999999999999
+2026-12-02,0022600328,DEN,1627750-1628963-1631128-1642350-1643813,Jamal Murray|Marvin Bagley III|Christian Braun|Trevon Brazile|Alpha Diallo,0.0,0.0,1.0,2.0,16.5
+2026-12-02,0022600328,DEN,1630192-1631124-1642350-1642948-1643813,Zeke Nnaji|Julian Strawther|Trevon Brazile|Ryan Nembhard|Alpha Diallo,9.0,11.0,10.0,5.0,257.0
+2026-12-02,0022600328,DEN,201942-1627750-1628963-1631128-1642350,DeMar DeRozan|Jamal Murray|Marvin Bagley III|Christian Braun|Trevon Brazile,6.0,4.0,6.0,14.0,164.5
+2026-12-02,0022600328,DEN,201942-203999-1627750-1631128-1642350,DeMar DeRozan|Nikola Jokić|Jamal Murray|Christian Braun|Trevon Brazile,4.0,4.0,3.0,6.0,118.0
+2026-12-02,0022600328,DEN,201942-203999-1628963-1631124-1642948,DeMar DeRozan|Nikola Jokić|Marvin Bagley III|Julian Strawther|Ryan Nembhard,6.0,4.0,7.0,11.0,193.0
+2026-12-02,0022600328,DEN,201942-203999-1629661-1631124-1642350,DeMar DeRozan|Nikola Jokić|Cameron Johnson|Julian Strawther|Trevon Brazile,4.0,5.0,4.0,8.0,141.0
+2026-12-02,0022600328,DEN,203932-203999-1627750-1629661-1631128,Aaron Gordon|Nikola Jokić|Jamal Murray|Cameron Johnson|Christian Braun,44.0,51.0,44.0,49.0,1252.0
+2026-12-02,0022600328,DEN,203999-1627750-1629661-1631128-1642948,Nikola Jokić|Jamal Murray|Cameron Johnson|Christian Braun|Ryan Nembhard,10.0,14.0,9.0,7.0,319.0
+2026-12-02,0022600328,DEN,203999-1627750-1631124-1642350-1643813,Nikola Jokić|Jamal Murray|Julian Strawther|Trevon Brazile|Alpha Diallo,5.0,4.0,6.0,7.0,155.0
+2026-12-02,0022600328,DEN,203999-1629661-1631124-1631128-1642948,Nikola Jokić|Cameron Johnson|Julian Strawther|Christian Braun|Ryan Nembhard,5.0,3.0,5.0,6.0,144.0
+2026-12-02,0022600328,PHI,1629014-1629605-1641712-1642348-1642889,Anfernee Simons|Tacko Fall|Rayan Rupert|Justin Edwards|Labaron Philon Jr.,1.0,3.0,2.0,0.0,48.0
+2026-12-02,0022600328,PHI,1629014-1629605-1642348-1642845-1642889,Anfernee Simons|Tacko Fall|Justin Edwards|VJ Edgecombe|Labaron Philon Jr.,2.0,1.0,2.0,6.0,74.0
+2026-12-02,0022600328,PHI,1629014-1630178-1631133-1642348-1642845,Anfernee Simons|Tyrese Maxey|Jabari Walker|Justin Edwards|VJ Edgecombe,2.0,3.0,2.0,2.0,49.0
+2026-12-02,0022600328,PHI,1629014-1630178-1631133-1642348-1642889,Anfernee Simons|Tyrese Maxey|Jabari Walker|Justin Edwards|Labaron Philon Jr.,2.0,2.0,2.0,0.0,29.09999999999991
+2026-12-02,0022600328,PHI,1629014-1630178-1641737-1642348-1642845,Anfernee Simons|Tyrese Maxey|Adem Bona|Justin Edwards|VJ Edgecombe,6.0,7.0,5.0,4.0,155.0
+2026-12-02,0022600328,PHI,1629014-1630178-1641737-1642348-1642889,Anfernee Simons|Tyrese Maxey|Adem Bona|Justin Edwards|Labaron Philon Jr.,2.0,2.0,3.0,3.0,90.90000000000008
+2026-12-02,0022600328,PHI,1629605-1630178-1631133-1642348-1642889,Tacko Fall|Tyrese Maxey|Jabari Walker|Justin Edwards|Labaron Philon Jr.,3.0,2.0,3.0,8.0,80.0
+2026-12-02,0022600328,PHI,1629605-1631126-1641712-1642348-1642889,Tacko Fall|Caleb Love|Rayan Rupert|Justin Edwards|Labaron Philon Jr.,7.0,0.0,6.0,9.0,168.0
+2026-12-02,0022600328,PHI,1630178-1631133-1641737-1642348-1642889,Tyrese Maxey|Jabari Walker|Adem Bona|Justin Edwards|Labaron Philon Jr.,5.0,8.0,5.0,2.0,141.0
+2026-12-02,0022600328,PHI,203484-1629014-1629605-1642348-1642845,Kentavious Caldwell-Pope|Anfernee Simons|Tacko Fall|Justin Edwards|VJ Edgecombe,7.0,11.0,6.0,4.0,193.0
+2026-12-02,0022600328,PHI,203484-1629014-1630178-1631133-1642348,Kentavious Caldwell-Pope|Anfernee Simons|Tyrese Maxey|Jabari Walker|Justin Edwards,11.0,15.0,10.0,8.0,287.0
+2026-12-02,0022600328,PHI,203484-1629014-1630178-1641737-1642348,Kentavious Caldwell-Pope|Anfernee Simons|Tyrese Maxey|Adem Bona|Justin Edwards,2.0,4.0,3.0,4.0,94.0
+2026-12-02,0022600328,PHI,203484-1629014-1630178-1641737-1642845,Kentavious Caldwell-Pope|Anfernee Simons|Tyrese Maxey|Adem Bona|VJ Edgecombe,8.0,8.0,8.0,7.0,221.0
+2026-12-02,0022600328,PHI,203484-1629014-1630178-1642348-1642845,Kentavious Caldwell-Pope|Anfernee Simons|Tyrese Maxey|Justin Edwards|VJ Edgecombe,1.0,2.0,0.0,0.0,16.5
+2026-12-02,0022600328,PHI,203484-1629014-1631133-1641737-1642845,Kentavious Caldwell-Pope|Anfernee Simons|Jabari Walker|Adem Bona|VJ Edgecombe,1.0,3.0,1.0,3.0,64.0
+2026-12-02,0022600328,PHI,203484-1629014-1641737-1642348-1642845,Kentavious Caldwell-Pope|Anfernee Simons|Adem Bona|Justin Edwards|VJ Edgecombe,1.0,0.0,1.0,3.0,65.0
+2026-12-02,0022600328,PHI,203484-1629605-1631133-1642845-1642889,Kentavious Caldwell-Pope|Tacko Fall|Jabari Walker|VJ Edgecombe|Labaron Philon Jr.,4.0,7.0,5.0,4.0,151.0
+2026-12-02,0022600328,PHI,203484-1629605-1642348-1642845-1642889,Kentavious Caldwell-Pope|Tacko Fall|Justin Edwards|VJ Edgecombe|Labaron Philon Jr.,5.0,6.0,5.0,3.0,144.0
+2026-12-02,0022600328,PHI,203484-1630178-1631133-1641737-1642845,Kentavious Caldwell-Pope|Tyrese Maxey|Jabari Walker|Adem Bona|VJ Edgecombe,23.0,21.0,23.0,29.0,645.0
+2026-12-02,0022600328,PHI,203484-1630178-1641737-1642348-1642845,Kentavious Caldwell-Pope|Tyrese Maxey|Adem Bona|Justin Edwards|VJ Edgecombe,6.0,14.0,6.0,4.0,164.5
+2026-12-02,0022600329,BOS,1628369-1628401-1629011-1630202-1642864,Jayson Tatum|Derrick White|Mitchell Robinson|Payton Pritchard|Hugo González,3.0,5.0,4.0,3.0,133.0
+2026-12-02,0022600329,BOS,1628369-1628401-1629011-1630573-1631248,Jayson Tatum|Derrick White|Mitchell Robinson|Sam Hauser|Baylor Scheierman,2.0,2.0,1.0,2.0,41.299999999999955
+2026-12-02,0022600329,BOS,1628369-1628401-1629011-1631248-1641775,Jayson Tatum|Derrick White|Mitchell Robinson|Baylor Scheierman|Jordan Walsh,1.0,0.0,2.0,2.0,33.399999999999864
+2026-12-02,0022600329,BOS,1628369-1628401-1629674-1630202-1641775,Jayson Tatum|Derrick White|Neemias Queta|Payton Pritchard|Jordan Walsh,2.0,2.0,3.0,2.0,78.0
+2026-12-02,0022600329,BOS,1628369-1628401-1629674-1630202-1642864,Jayson Tatum|Derrick White|Neemias Queta|Payton Pritchard|Hugo González,3.0,2.0,2.0,5.0,82.0
+2026-12-02,0022600329,BOS,1628369-1628401-1629674-1631248-1641775,Jayson Tatum|Derrick White|Neemias Queta|Baylor Scheierman|Jordan Walsh,2.0,2.0,2.0,3.0,10.199999999999818
+2026-12-02,0022600329,BOS,1628369-1628401-1630568-1630573-1631248,Jayson Tatum|Derrick White|Luka Garza|Sam Hauser|Baylor Scheierman,1.0,0.0,1.0,0.0,8.900000000000091
+2026-12-02,0022600329,BOS,1628369-1629011-1630202-1630573-1631248,Jayson Tatum|Mitchell Robinson|Payton Pritchard|Sam Hauser|Baylor Scheierman,7.0,7.0,7.0,8.0,190.0
+2026-12-02,0022600329,BOS,1628369-1629011-1630573-1631248-1642864,Jayson Tatum|Mitchell Robinson|Sam Hauser|Baylor Scheierman|Hugo González,0.0,0.0,1.0,0.0,5.5
+2026-12-02,0022600329,BOS,1628369-1629674-1630202-1630573-1631248,Jayson Tatum|Neemias Queta|Payton Pritchard|Sam Hauser|Baylor Scheierman,4.0,2.0,4.0,2.0,130.0
+2026-12-02,0022600329,BOS,1628369-1630202-1630568-1630573-1631248,Jayson Tatum|Payton Pritchard|Luka Garza|Sam Hauser|Baylor Scheierman,7.0,8.0,6.0,7.0,212.5
+2026-12-02,0022600329,BOS,201144-202331-1628369-1629674-1630573,Mike Conley|Paul George|Jayson Tatum|Neemias Queta|Sam Hauser,6.0,7.0,6.0,0.0,141.0
+2026-12-02,0022600329,BOS,201144-202331-1628401-1629674-1642864,Mike Conley|Paul George|Derrick White|Neemias Queta|Hugo González,2.0,2.0,2.0,3.0,53.0
+2026-12-02,0022600329,BOS,201144-202331-1629674-1630573-1642864,Mike Conley|Paul George|Neemias Queta|Sam Hauser|Hugo González,3.0,3.0,3.0,3.0,83.0
+2026-12-02,0022600329,BOS,202331-1628369-1628401-1629011-1630202,Paul George|Jayson Tatum|Derrick White|Mitchell Robinson|Payton Pritchard,3.0,3.0,3.0,5.0,115.0
+2026-12-02,0022600329,BOS,202331-1628369-1628401-1629011-1631248,Paul George|Jayson Tatum|Derrick White|Mitchell Robinson|Baylor Scheierman,0.0,0.0,0.0,0.0,11.0
+2026-12-02,0022600329,BOS,202331-1628369-1628401-1629011-1641775,Paul George|Jayson Tatum|Derrick White|Mitchell Robinson|Jordan Walsh,10.0,14.0,11.0,13.0,302.4000000000001
+2026-12-02,0022600329,BOS,202331-1628369-1628401-1629674-1630573,Paul George|Jayson Tatum|Derrick White|Neemias Queta|Sam Hauser,3.0,2.0,2.0,3.0,84.30000000000018
+2026-12-02,0022600329,BOS,202331-1628369-1628401-1629674-1631248,Paul George|Jayson Tatum|Derrick White|Neemias Queta|Baylor Scheierman,4.0,6.0,4.0,4.0,87.5
+2026-12-02,0022600329,BOS,202331-1628369-1628401-1629674-1641775,Paul George|Jayson Tatum|Derrick White|Neemias Queta|Jordan Walsh,11.0,14.0,11.0,16.0,436.0
+2026-12-02,0022600329,BOS,202331-1628369-1629011-1630202-1641775,Paul George|Jayson Tatum|Mitchell Robinson|Payton Pritchard|Jordan Walsh,2.0,2.0,2.0,2.0,73.0
+2026-12-02,0022600329,BOS,202331-1628369-1629674-1630202-1641775,Paul George|Jayson Tatum|Neemias Queta|Payton Pritchard|Jordan Walsh,3.0,5.0,3.0,2.0,123.0
+2026-12-02,0022600329,BOS,202331-1628401-1629011-1630202-1642864,Paul George|Derrick White|Mitchell Robinson|Payton Pritchard|Hugo González,7.0,8.0,7.0,8.0,181.0
+2026-12-02,0022600329,BOS,202331-1628401-1629674-1630202-1642864,Paul George|Derrick White|Neemias Queta|Payton Pritchard|Hugo González,2.0,0.0,1.0,0.0,39.0
+2026-12-02,0022600329,BOS,202331-1629674-1630202-1630573-1631248,Paul George|Neemias Queta|Payton Pritchard|Sam Hauser|Baylor Scheierman,4.0,4.0,4.0,4.0,114.0
+2026-12-02,0022600329,BOS,202331-1630202-1630568-1630573-1631248,Paul George|Payton Pritchard|Luka Garza|Sam Hauser|Baylor Scheierman,2.0,5.0,3.0,2.0,112.0
+2026-12-02,0022600329,CHA,1628960-1629632-1629675-1629684-1641706,Grayson Allen|Coby White|Naz Reid|Grant Williams|Brandon Miller,2.0,0.0,1.0,0.0,12.400000000000091
+2026-12-02,0022600329,CHA,1628960-1629632-1629675-1631217-1641706,Grayson Allen|Coby White|Naz Reid|Moussa Diabaté|Brandon Miller,16.0,24.0,15.0,20.0,567.0
+2026-12-02,0022600329,CHA,1628960-1629632-1629675-1641706-1641750,Grayson Allen|Coby White|Naz Reid|Brandon Miller|Ryan Kalkbrenner,3.0,2.0,4.0,5.0,88.0
+2026-12-02,0022600329,CHA,1628960-1629632-1629675-1641706-1642883,Grayson Allen|Coby White|Naz Reid|Brandon Miller|Sion James,1.0,3.0,1.0,2.0,3.299999999999727
+2026-12-02,0022600329,CHA,1628960-1629632-1629684-1631217-1642883,Grayson Allen|Coby White|Grant Williams|Moussa Diabaté|Sion James,4.0,3.0,4.0,5.0,121.0
+2026-12-02,0022600329,CHA,1628960-1629632-1641706-1641750-1642275,Grayson Allen|Coby White|Brandon Miller|Ryan Kalkbrenner|Tidjane Salaün,7.0,8.0,6.0,7.0,234.0
+2026-12-02,0022600329,CHA,1628960-1629675-1629684-1641750-1643515,Grayson Allen|Naz Reid|Grant Williams|Ryan Kalkbrenner|Christian Anderson,7.0,8.0,6.0,7.0,192.0
+2026-12-02,0022600329,CHA,1628960-1629675-1631217-1642275-1643515,Grayson Allen|Naz Reid|Moussa Diabaté|Tidjane Salaün|Christian Anderson,3.0,3.0,2.0,3.0,62.0
+2026-12-02,0022600329,CHA,1628960-1629675-1641706-1641750-1643515,Grayson Allen|Naz Reid|Brandon Miller|Ryan Kalkbrenner|Christian Anderson,5.0,4.0,5.0,7.0,182.0
+2026-12-02,0022600329,CHA,1628960-1629675-1641706-1642275-1642883,Grayson Allen|Naz Reid|Brandon Miller|Tidjane Salaün|Sion James,1.0,0.0,1.0,0.0,8.900000000000091
+2026-12-02,0022600329,CHA,1628960-1629675-1641750-1642275-1643515,Grayson Allen|Naz Reid|Ryan Kalkbrenner|Tidjane Salaün|Christian Anderson,0.0,0.0,1.0,0.0,21.0
+2026-12-02,0022600329,CHA,1628960-1629675-1641750-1642883-1643515,Grayson Allen|Naz Reid|Ryan Kalkbrenner|Sion James|Christian Anderson,1.0,0.0,2.0,2.0,37.0
+2026-12-02,0022600329,CHA,1628960-1629684-1641750-1642883-1643515,Grayson Allen|Grant Williams|Ryan Kalkbrenner|Sion James|Christian Anderson,4.0,2.0,5.0,2.0,115.0
+2026-12-02,0022600329,CHA,1629632-1629675-1629684-1631217-1641706,Coby White|Naz Reid|Grant Williams|Moussa Diabaté|Brandon Miller,5.0,5.0,7.0,9.0,168.20000000000027
+2026-12-02,0022600329,CHA,1629632-1629675-1629684-1631217-1643515,Coby White|Naz Reid|Grant Williams|Moussa Diabaté|Christian Anderson,5.0,7.0,5.0,5.0,188.0
+2026-12-02,0022600329,CHA,1629632-1629675-1629684-1641706-1642275,Coby White|Naz Reid|Grant Williams|Brandon Miller|Tidjane Salaün,2.0,2.0,1.0,0.0,33.399999999999864
+2026-12-02,0022600329,CHA,1629632-1629675-1629684-1641706-1642883,Coby White|Naz Reid|Grant Williams|Brandon Miller|Sion James,0.0,0.0,0.0,0.0,9.299999999999956
+2026-12-02,0022600329,CHA,1629632-1629675-1631217-1641706-1642275,Coby White|Naz Reid|Moussa Diabaté|Brandon Miller|Tidjane Salaün,8.0,9.0,8.0,7.0,203.0
+2026-12-02,0022600329,CHA,1629632-1629675-1631217-1641706-1642883,Coby White|Naz Reid|Moussa Diabaté|Brandon Miller|Sion James,3.0,2.0,2.0,2.0,40.0
+2026-12-02,0022600329,CHA,1629632-1629675-1641706-1641750-1643515,Coby White|Naz Reid|Brandon Miller|Ryan Kalkbrenner|Christian Anderson,2.0,2.0,2.0,2.0,66.0
+2026-12-02,0022600329,CHA,1629632-1629684-1631217-1641706-1642275,Coby White|Grant Williams|Moussa Diabaté|Brandon Miller|Tidjane Salaün,2.0,2.0,3.0,3.0,70.0
+2026-12-02,0022600329,CHA,1629675-1629684-1631217-1642883-1643515,Naz Reid|Grant Williams|Moussa Diabaté|Sion James|Christian Anderson,2.0,0.0,2.0,5.0,56.0
+2026-12-02,0022600329,CHA,1629684-1631217-1641706-1642883-1643515,Grant Williams|Moussa Diabaté|Brandon Miller|Sion James|Christian Anderson,11.0,13.0,11.0,12.0,382.5
+2026-12-02,0022600329,CHA,1629684-1641706-1641750-1642883-1643515,Grant Williams|Brandon Miller|Ryan Kalkbrenner|Sion James|Christian Anderson,1.0,0.0,0.0,0.0,20.0
+2026-12-02,0022600330,DAL,1629023-1629655-1631108-1642383-1642843,P.J. Washington|Daniel Gafford|Max Christie|Walter Clayton Jr.|Cooper Flagg,11.0,15.0,11.0,8.0,355.0
+2026-12-02,0022600330,DAL,1629023-1629655-1642258-1642383-1642843,P.J. Washington|Daniel Gafford|Zaccharie Risacher|Walter Clayton Jr.|Cooper Flagg,9.0,8.0,8.0,5.0,287.0
+2026-12-02,0022600330,DAL,202681-1629023-1629655-1630230-1642843,Kyrie Irving|P.J. Washington|Daniel Gafford|Naji Marshall|Cooper Flagg,11.0,17.0,9.0,16.0,360.0
+2026-12-02,0022600330,DAL,202681-1629023-1629655-1631108-1642843,Kyrie Irving|P.J. Washington|Daniel Gafford|Max Christie|Cooper Flagg,2.0,0.0,2.0,1.0,56.69999999999982
+2026-12-02,0022600330,DAL,202681-1629023-1629655-1642258-1642843,Kyrie Irving|P.J. Washington|Daniel Gafford|Zaccharie Risacher|Cooper Flagg,30.0,20.0,32.0,27.0,834.3000000000002
+2026-12-02,0022600330,DAL,202681-1629023-1630230-1630583-1631108,Kyrie Irving|P.J. Washington|Naji Marshall|Santi Aldama|Max Christie,1.0,0.0,0.0,0.0,19.899999999999977
+2026-12-02,0022600330,DAL,202681-1629023-1630230-1631108-1643516,Kyrie Irving|P.J. Washington|Naji Marshall|Max Christie|Morez Johnson Jr.,9.0,14.0,9.0,12.0,310.1
+2026-12-02,0022600330,DAL,202681-1629023-1630230-1642258-1643516,Kyrie Irving|P.J. Washington|Naji Marshall|Zaccharie Risacher|Morez Johnson Jr.,0.0,0.0,1.0,2.0,15.0
+2026-12-02,0022600330,DAL,202681-1629023-1630230-1642843-1643516,Kyrie Irving|P.J. Washington|Naji Marshall|Cooper Flagg|Morez Johnson Jr.,11.0,10.0,10.0,11.0,267.0
+2026-12-02,0022600330,DAL,202681-1629023-1631108-1642843-1643516,Kyrie Irving|P.J. Washington|Max Christie|Cooper Flagg|Morez Johnson Jr.,4.0,4.0,5.0,3.0,137.0
+2026-12-02,0022600330,DAL,202681-1629655-1630230-1642258-1642383,Kyrie Irving|Daniel Gafford|Naji Marshall|Zaccharie Risacher|Walter Clayton Jr.,2.0,0.0,3.0,8.0,61.0
+2026-12-02,0022600330,DAL,202681-1630230-1630583-1642258-1643516,Kyrie Irving|Naji Marshall|Santi Aldama|Zaccharie Risacher|Morez Johnson Jr.,3.0,6.0,3.0,3.0,77.0
+2026-12-02,0022600330,DAL,202681-1630230-1631108-1642843-1643516,Kyrie Irving|Naji Marshall|Max Christie|Cooper Flagg|Morez Johnson Jr.,2.0,0.0,2.0,4.0,34.0
+2026-12-02,0022600330,DAL,202681-1631108-1642258-1642843-1643516,Kyrie Irving|Max Christie|Zaccharie Risacher|Cooper Flagg|Morez Johnson Jr.,2.0,2.0,3.0,4.0,66.0
+2026-12-02,0022600330,ORL,1628976-1629048-1630217-1630532-1630591,Wendell Carter Jr.|Goga Bitadze|Desmond Bane|Franz Wagner|Jalen Suggs,18.0,13.0,18.0,15.0,448.0
+2026-12-02,0022600330,ORL,1628976-1629048-1630217-1630532-1641710,Wendell Carter Jr.|Goga Bitadze|Desmond Bane|Franz Wagner|Anthony Black,3.0,0.0,2.0,0.0,74.0
+2026-12-02,0022600330,ORL,1628976-1629048-1630217-1641710-1641783,Wendell Carter Jr.|Goga Bitadze|Desmond Bane|Anthony Black|Tristan da Silva,3.0,7.0,3.0,5.0,100.0
+2026-12-02,0022600330,ORL,1628976-1629645-1630532-1630591-1641783,Wendell Carter Jr.|Kevin Porter Jr.|Franz Wagner|Jalen Suggs|Tristan da Silva,6.0,5.0,6.0,6.0,195.0
+2026-12-02,0022600330,ORL,1628976-1629645-1630532-1641710-1641783,Wendell Carter Jr.|Kevin Porter Jr.|Franz Wagner|Anthony Black|Tristan da Silva,3.0,6.0,3.0,5.0,106.0
+2026-12-02,0022600330,ORL,1628976-1630217-1630532-1630591-1641783,Wendell Carter Jr.|Desmond Bane|Franz Wagner|Jalen Suggs|Tristan da Silva,0.0,0.0,1.0,2.0,42.0
+2026-12-02,0022600330,ORL,1628976-1630217-1630532-1641710-1641783,Wendell Carter Jr.|Desmond Bane|Franz Wagner|Anthony Black|Tristan da Silva,19.0,30.0,19.0,13.0,537.0
+2026-12-02,0022600330,ORL,1629048-1629645-1630532-1630591-1641710,Goga Bitadze|Kevin Porter Jr.|Franz Wagner|Jalen Suggs|Anthony Black,3.0,1.0,4.0,5.0,121.0
+2026-12-02,0022600330,ORL,1629048-1629645-1630532-1641710-1641783,Goga Bitadze|Kevin Porter Jr.|Franz Wagner|Anthony Black|Tristan da Silva,2.0,3.0,2.0,4.0,60.0
+2026-12-02,0022600330,ORL,1629048-1630217-1630532-1630591-1641710,Goga Bitadze|Desmond Bane|Franz Wagner|Jalen Suggs|Anthony Black,10.0,7.0,9.0,2.0,268.0
+2026-12-02,0022600330,ORL,202696-1628976-1629645-1630532-1641783,Nikola Vučević|Wendell Carter Jr.|Kevin Porter Jr.|Franz Wagner|Tristan da Silva,1.0,3.0,2.0,2.0,43.0
+2026-12-02,0022600330,ORL,202696-1628976-1630217-1630591-1641783,Nikola Vučević|Wendell Carter Jr.|Desmond Bane|Jalen Suggs|Tristan da Silva,7.0,9.0,7.0,13.0,230.0
+2026-12-02,0022600330,ORL,202696-1628976-1630217-1641710-1641783,Nikola Vučević|Wendell Carter Jr.|Desmond Bane|Anthony Black|Tristan da Silva,9.0,9.0,9.0,13.0,286.0
+2026-12-02,0022600330,ORL,202696-1628976-1630532-1641710-1641783,Nikola Vučević|Wendell Carter Jr.|Franz Wagner|Anthony Black|Tristan da Silva,1.0,0.0,0.0,0.0,20.0
+2026-12-02,0022600330,ORL,202696-1629048-1630532-1641710-1641783,Nikola Vučević|Goga Bitadze|Franz Wagner|Anthony Black|Tristan da Silva,1.0,0.0,1.0,2.0,17.0
+2026-12-02,0022600330,ORL,202696-1629645-1630217-1630532-1641710,Nikola Vučević|Kevin Porter Jr.|Desmond Bane|Franz Wagner|Anthony Black,5.0,3.0,4.0,4.0,137.0
+2026-12-02,0022600330,ORL,202696-1629645-1630532-1641710-1641783,Nikola Vučević|Kevin Porter Jr.|Franz Wagner|Anthony Black|Tristan da Silva,6.0,8.0,5.0,2.0,132.0
+2026-12-02,0022600330,ORL,202696-1630217-1630591-1641710-1641783,Nikola Vučević|Desmond Bane|Jalen Suggs|Anthony Black|Tristan da Silva,1.0,0.0,2.0,3.0,64.0
+2026-12-02,0022600331,MIL,1628398-1629639-1631157-1631170-1642276,Kyle Kuzma|Tyler Herro|Ryan Rollins|Jaime Jaquez Jr.|Kel'el Ware,26.0,32.0,25.0,25.0,810.0
+2026-12-02,0022600331,MIL,1628398-1629639-1631157-1631172-1642276,Kyle Kuzma|Tyler Herro|Ryan Rollins|Ousmane Dieng|Kel'el Ware,5.0,8.0,5.0,7.0,146.0
+2026-12-02,0022600331,MIL,1628398-1629639-1631157-1631260-1642276,Kyle Kuzma|Tyler Herro|Ryan Rollins|AJ Green|Kel'el Ware,10.0,14.0,11.0,6.0,293.0
+2026-12-02,0022600331,MIL,1628398-1629639-1631157-1642276-1643415,Kyle Kuzma|Tyler Herro|Ryan Rollins|Kel'el Ware|Brayden Burries,10.0,8.0,9.0,5.0,253.0
+2026-12-02,0022600331,MIL,1628398-1631157-1631170-1631250-1631260,Kyle Kuzma|Ryan Rollins|Jaime Jaquez Jr.|Pete Nance|AJ Green,4.0,3.0,3.0,2.0,109.0
+2026-12-02,0022600331,MIL,1628398-1631157-1631170-1631260-1642276,Kyle Kuzma|Ryan Rollins|Jaime Jaquez Jr.|AJ Green|Kel'el Ware,0.0,0.0,1.0,0.0,36.0
+2026-12-02,0022600331,MIL,1628398-1631157-1631172-1631250-1631260,Kyle Kuzma|Ryan Rollins|Ousmane Dieng|Pete Nance|AJ Green,4.0,2.0,4.0,3.0,101.0
+2026-12-02,0022600331,MIL,1628398-1631157-1631172-1631260-1642276,Kyle Kuzma|Ryan Rollins|Ousmane Dieng|AJ Green|Kel'el Ware,1.0,0.0,1.0,3.0,32.0
+2026-12-02,0022600331,MIL,1629639-1631157-1631170-1631172-1642276,Tyler Herro|Ryan Rollins|Jaime Jaquez Jr.|Ousmane Dieng|Kel'el Ware,6.0,8.0,7.0,11.0,208.0
+2026-12-02,0022600331,MIL,1629639-1631170-1631172-1631250-1643415,Tyler Herro|Jaime Jaquez Jr.|Ousmane Dieng|Pete Nance|Brayden Burries,4.0,4.0,3.0,6.0,85.0
+2026-12-02,0022600331,MIL,1629639-1631172-1631250-1631260-1643415,Tyler Herro|Ousmane Dieng|Pete Nance|AJ Green|Brayden Burries,6.0,9.0,6.0,5.0,181.0
+2026-12-02,0022600331,MIL,1629639-1631172-1631250-1643415-1643417,Tyler Herro|Ousmane Dieng|Pete Nance|Brayden Burries|Nate Ament,3.0,2.0,4.0,12.0,140.0
+2026-12-02,0022600331,MIL,1631157-1631172-1631250-1643415-1643417,Ryan Rollins|Ousmane Dieng|Pete Nance|Brayden Burries|Nate Ament,1.0,0.0,1.0,0.0,11.100000000000025
+2026-12-02,0022600331,MIL,1631172-1631250-1631260-1643415-1643417,Ousmane Dieng|Pete Nance|AJ Green|Brayden Burries|Nate Ament,16.0,24.0,15.0,18.0,474.9
+2026-12-02,0022600331,NYK,1628384-1628404-1628969-1628973-1629013,OG Anunoby|Josh Hart|Mikal Bridges|Jalen Brunson|Landry Shamet,15.0,13.0,14.0,10.0,417.4000000000001
+2026-12-02,0022600331,NYK,1628384-1628404-1628969-1628973-1630164,OG Anunoby|Josh Hart|Mikal Bridges|Jalen Brunson|James Wiseman,16.0,18.0,17.0,20.0,516.0
+2026-12-02,0022600331,NYK,1628384-1628404-1628969-1630164-1630631,OG Anunoby|Josh Hart|Mikal Bridges|James Wiseman|Jose Alvarado,8.0,10.0,8.0,11.0,279.0
+2026-12-02,0022600331,NYK,1628384-1628404-1628973-1629013-1630164,OG Anunoby|Josh Hart|Jalen Brunson|Landry Shamet|James Wiseman,1.0,2.0,2.0,5.0,58.59999999999991
+2026-12-02,0022600331,NYK,1628384-1628404-1628973-1629013-1630540,OG Anunoby|Josh Hart|Jalen Brunson|Landry Shamet|Miles McBride,5.0,3.0,4.0,5.0,113.0
+2026-12-02,0022600331,NYK,1628384-1628404-1628973-1630540-1642885,OG Anunoby|Josh Hart|Jalen Brunson|Miles McBride|Mohamed Diawara,2.0,0.0,2.0,0.0,31.0
+2026-12-02,0022600331,NYK,1628384-1628969-1628973-1629013-1630164,OG Anunoby|Mikal Bridges|Jalen Brunson|Landry Shamet|James Wiseman,7.0,9.0,7.0,8.0,204.0
+2026-12-02,0022600331,NYK,1628384-1628969-1628973-1629013-1642885,OG Anunoby|Mikal Bridges|Jalen Brunson|Landry Shamet|Mohamed Diawara,6.0,9.0,7.0,10.0,184.0
+2026-12-02,0022600331,NYK,1628384-1628969-1630164-1630540-1630631,OG Anunoby|Mikal Bridges|James Wiseman|Miles McBride|Jose Alvarado,4.0,3.0,4.0,5.0,101.0
+2026-12-02,0022600331,NYK,1628384-1628969-1630540-1630631-1642885,OG Anunoby|Mikal Bridges|Miles McBride|Jose Alvarado|Mohamed Diawara,5.0,6.0,5.0,2.0,133.0
+2026-12-02,0022600331,NYK,1628384-1628973-1629013-1630540-1642885,OG Anunoby|Jalen Brunson|Landry Shamet|Miles McBride|Mohamed Diawara,5.0,3.0,5.0,8.0,164.0
+2026-12-02,0022600331,NYK,1628404-1628969-1628973-1630540-1642885,Josh Hart|Mikal Bridges|Jalen Brunson|Miles McBride|Mohamed Diawara,5.0,3.0,5.0,8.0,138.0
+2026-12-02,0022600331,NYK,1628404-1628969-1629013-1630540-1630631,Josh Hart|Mikal Bridges|Landry Shamet|Miles McBride|Jose Alvarado,3.0,2.0,4.0,3.0,109.0
+2026-12-02,0022600331,NYK,1628404-1628973-1629013-1630540-1642885,Josh Hart|Jalen Brunson|Landry Shamet|Miles McBride|Mohamed Diawara,13.0,22.0,12.0,19.0,432.0
+2026-12-02,0022600332,LAL,1629012-1629020-1630533-1630559-1630572,Collin Sexton|Jarred Vanderbilt|Ziaire Williams|Austin Reaves|Sandro Mamukelashvili,1.0,0.0,2.0,2.0,78.0
+2026-12-02,0022600332,LAL,1629012-1629029-1629656-1630533-1630559,Collin Sexton|Luka Dončić|Quentin Grimes|Ziaire Williams|Austin Reaves,2.0,1.0,1.0,0.0,11.400000000000093
+2026-12-02,0022600332,LAL,1629012-1629029-1629656-1630533-1631117,Collin Sexton|Luka Dončić|Quentin Grimes|Ziaire Williams|Walker Kessler,6.0,11.0,5.0,4.0,174.0
+2026-12-02,0022600332,LAL,1629012-1629029-1630533-1630559-1631117,Collin Sexton|Luka Dončić|Ziaire Williams|Austin Reaves|Walker Kessler,2.0,4.0,2.0,5.0,58.0
+2026-12-02,0022600332,LAL,1629012-1629680-1630533-1630559-1631117,Collin Sexton|Matisse Thybulle|Ziaire Williams|Austin Reaves|Walker Kessler,5.0,4.0,5.0,8.0,104.0
+2026-12-02,0022600332,LAL,1629012-1629680-1630559-1631117-1631222,Collin Sexton|Matisse Thybulle|Austin Reaves|Walker Kessler|Jake LaRavia,4.0,7.0,4.0,6.0,115.0
+2026-12-02,0022600332,LAL,1629012-1630533-1630559-1630572-1631117,Collin Sexton|Ziaire Williams|Austin Reaves|Sandro Mamukelashvili|Walker Kessler,3.0,5.0,3.0,3.0,158.0
+2026-12-02,0022600332,LAL,1629020-1629029-1629656-1630533-1630572,Jarred Vanderbilt|Luka Dončić|Quentin Grimes|Ziaire Williams|Sandro Mamukelashvili,11.0,15.0,11.0,16.0,340.0
+2026-12-02,0022600332,LAL,1629020-1629656-1630533-1630559-1630572,Jarred Vanderbilt|Quentin Grimes|Ziaire Williams|Austin Reaves|Sandro Mamukelashvili,6.0,8.0,6.0,6.0,146.0
+2026-12-02,0022600332,LAL,1629029-1629656-1630533-1630559-1631117,Luka Dončić|Quentin Grimes|Ziaire Williams|Austin Reaves|Walker Kessler,6.0,8.0,5.0,4.0,107.40000000000009
+2026-12-02,0022600332,LAL,1629029-1629656-1630533-1630559-1631222,Luka Dončić|Quentin Grimes|Ziaire Williams|Austin Reaves|Jake LaRavia,1.0,2.0,2.0,5.0,20.199999999999815
+2026-12-02,0022600332,LAL,1629029-1629656-1630533-1630559-1642876,Luka Dončić|Quentin Grimes|Ziaire Williams|Austin Reaves|Adou Thiero,5.0,6.0,7.0,4.0,206.9000000000001
+2026-12-02,0022600332,LAL,1629029-1629656-1630533-1630572-1631117,Luka Dončić|Quentin Grimes|Ziaire Williams|Sandro Mamukelashvili|Walker Kessler,3.0,3.0,4.0,4.0,67.0
+2026-12-02,0022600332,LAL,1629029-1629656-1630559-1630572-1631117,Luka Dončić|Quentin Grimes|Austin Reaves|Sandro Mamukelashvili|Walker Kessler,5.0,5.0,5.0,5.0,129.0
+2026-12-02,0022600332,LAL,1629029-1629656-1630559-1630572-1642876,Luka Dončić|Quentin Grimes|Austin Reaves|Sandro Mamukelashvili|Adou Thiero,6.0,4.0,5.0,11.0,130.0999999999999
+2026-12-02,0022600332,LAL,1629029-1629656-1630559-1631117-1631222,Luka Dončić|Quentin Grimes|Austin Reaves|Walker Kessler|Jake LaRavia,18.0,32.0,17.0,13.0,527.0
+2026-12-02,0022600332,LAL,1629029-1629656-1630559-1631117-1642876,Luka Dončić|Quentin Grimes|Austin Reaves|Walker Kessler|Adou Thiero,2.0,2.0,3.0,3.0,49.0
+2026-12-02,0022600332,LAL,1629029-1629680-1630559-1631117-1631222,Luka Dončić|Matisse Thybulle|Austin Reaves|Walker Kessler|Jake LaRavia,16.0,12.0,15.0,24.0,459.0
+2026-12-02,0022600332,NOP,1629627-1629673-1630180-1630530-1642852,Zion Williamson|Jordan Poole|Saddiq Bey|Trey Murphy III|Derik Queen,2.0,2.0,2.0,3.0,67.0
+2026-12-02,0022600332,NOP,1629627-1629673-1630180-1631121-1642852,Zion Williamson|Jordan Poole|Saddiq Bey|Bryce McGowens|Derik Queen,15.0,21.0,17.0,26.0,424.0
+2026-12-02,0022600332,NOP,1629627-1629673-1630180-1642847-1642852,Zion Williamson|Jordan Poole|Saddiq Bey|Jeremiah Fears|Derik Queen,3.0,6.0,2.0,4.0,81.0
+2026-12-02,0022600332,NOP,1629627-1629673-1630530-1642274-1642847,Zion Williamson|Jordan Poole|Trey Murphy III|Yves Missi|Jeremiah Fears,2.0,2.0,2.0,2.0,46.0
+2026-12-02,0022600332,NOP,1629627-1630180-1630530-1630570-1642847,Zion Williamson|Saddiq Bey|Trey Murphy III|Trendon Watford|Jeremiah Fears,16.0,23.0,15.0,14.0,294.0
+2026-12-02,0022600332,NOP,1629627-1630180-1630530-1631121-1642847,Zion Williamson|Saddiq Bey|Trey Murphy III|Bryce McGowens|Jeremiah Fears,11.0,8.0,11.0,14.0,366.0
+2026-12-02,0022600332,NOP,1629627-1630180-1630530-1642847-1642852,Zion Williamson|Saddiq Bey|Trey Murphy III|Jeremiah Fears|Derik Queen,4.0,4.0,3.0,3.0,67.0
+2026-12-02,0022600332,NOP,1629627-1630530-1631121-1642274-1642847,Zion Williamson|Trey Murphy III|Bryce McGowens|Yves Missi|Jeremiah Fears,22.0,29.0,22.0,22.0,669.0
+2026-12-02,0022600332,NOP,1629627-1630530-1631121-1642847-1642852,Zion Williamson|Trey Murphy III|Bryce McGowens|Jeremiah Fears|Derik Queen,3.0,4.0,4.0,6.0,89.0
+2026-12-02,0022600332,NOP,1629673-1630180-1630530-1630570-1642852,Jordan Poole|Saddiq Bey|Trey Murphy III|Trendon Watford|Derik Queen,1.0,0.0,1.0,0.0,43.0
+2026-12-02,0022600332,NOP,1629673-1630180-1630570-1631121-1642852,Jordan Poole|Saddiq Bey|Trendon Watford|Bryce McGowens|Derik Queen,9.0,9.0,9.0,13.0,293.0
+2026-12-02,0022600332,NOP,1629673-1630530-1630570-1642274-1642847,Jordan Poole|Trey Murphy III|Trendon Watford|Yves Missi|Jeremiah Fears,5.0,2.0,6.0,14.0,182.0
+2026-12-02,0022600332,NOP,1630180-1630530-1630570-1642274-1642847,Saddiq Bey|Trey Murphy III|Trendon Watford|Yves Missi|Jeremiah Fears,5.0,5.0,5.0,5.0,129.0
+2026-12-02,0022600332,NOP,1630180-1630530-1630570-1642847-1642852,Saddiq Bey|Trey Murphy III|Trendon Watford|Jeremiah Fears|Derik Queen,4.0,8.0,3.0,3.0,130.0
+2026-12-02,0022600333,BKN,1629008-1630549-1631165-1641730-1643414,Michael Porter Jr.|Day'Ron Sharpe|Keon Ellis|Noah Clowney|Mikel Brown Jr.,5.0,7.0,4.0,2.0,182.0
+2026-12-02,0022600333,BKN,1629008-1630549-1631165-1642874-1643414,Michael Porter Jr.|Day'Ron Sharpe|Keon Ellis|Danny Wolf|Mikel Brown Jr.,3.0,0.0,4.0,4.0,84.0
+2026-12-02,0022600333,BKN,1629008-1631165-1641730-1641761-1642856,Michael Porter Jr.|Keon Ellis|Noah Clowney|Grant Nelson|Egor Dëmin,7.0,5.0,7.0,11.0,186.0
+2026-12-02,0022600333,BKN,1629008-1631165-1641730-1641761-1642874,Michael Porter Jr.|Keon Ellis|Noah Clowney|Grant Nelson|Danny Wolf,0.0,0.0,1.0,0.0,14.600000000000136
+2026-12-02,0022600333,BKN,1629008-1631165-1641730-1642856-1642874,Michael Porter Jr.|Keon Ellis|Noah Clowney|Egor Dëmin|Danny Wolf,5.0,8.0,5.0,5.0,177.0
+2026-12-02,0022600333,BKN,1629008-1631165-1641730-1642874-1643414,Michael Porter Jr.|Keon Ellis|Noah Clowney|Danny Wolf|Mikel Brown Jr.,0.0,0.0,1.0,2.0,17.0
+2026-12-02,0022600333,BKN,203944-1629008-1630549-1641730-1643414,Julius Randle|Michael Porter Jr.|Day'Ron Sharpe|Noah Clowney|Mikel Brown Jr.,8.0,14.0,7.0,10.0,166.39999999999986
+2026-12-02,0022600333,BKN,203944-1629008-1630549-1642856-1642874,Julius Randle|Michael Porter Jr.|Day'Ron Sharpe|Egor Dëmin|Danny Wolf,4.0,2.0,4.0,2.0,118.0
+2026-12-02,0022600333,BKN,203944-1629008-1630549-1642874-1643414,Julius Randle|Michael Porter Jr.|Day'Ron Sharpe|Danny Wolf|Mikel Brown Jr.,28.0,36.0,28.0,25.0,819.0
+2026-12-02,0022600333,BKN,203944-1629008-1631165-1641730-1642856,Julius Randle|Michael Porter Jr.|Keon Ellis|Noah Clowney|Egor Dëmin,5.0,5.0,4.0,8.0,123.0
+2026-12-02,0022600333,BKN,203944-1629008-1631165-1641730-1642874,Julius Randle|Michael Porter Jr.|Keon Ellis|Noah Clowney|Danny Wolf,2.0,0.0,4.0,5.0,39.19999999999982
+2026-12-02,0022600333,BKN,203944-1629008-1631165-1641730-1643414,Julius Randle|Michael Porter Jr.|Keon Ellis|Noah Clowney|Mikel Brown Jr.,4.0,7.0,5.0,4.0,148.0
+2026-12-02,0022600333,BKN,203944-1629008-1631165-1642856-1642874,Julius Randle|Michael Porter Jr.|Keon Ellis|Egor Dëmin|Danny Wolf,2.0,5.0,1.0,3.0,58.0
+2026-12-02,0022600333,BKN,203944-1629008-1641730-1641761-1642856,Julius Randle|Michael Porter Jr.|Noah Clowney|Grant Nelson|Egor Dëmin,2.0,2.0,2.0,2.0,68.0
+2026-12-02,0022600333,BKN,203944-1629008-1641730-1642856-1643414,Julius Randle|Michael Porter Jr.|Noah Clowney|Egor Dëmin|Mikel Brown Jr.,1.0,0.0,0.0,0.0,21.0
+2026-12-02,0022600333,BKN,203944-1629008-1641730-1642874-1643414,Julius Randle|Michael Porter Jr.|Noah Clowney|Danny Wolf|Mikel Brown Jr.,5.0,10.0,2.0,5.0,96.0
+2026-12-02,0022600333,BKN,203944-1629008-1641761-1642856-1642874,Julius Randle|Michael Porter Jr.|Grant Nelson|Egor Dëmin|Danny Wolf,2.0,0.0,2.0,2.0,69.0
+2026-12-02,0022600333,BKN,203944-1629008-1641761-1642874-1643414,Julius Randle|Michael Porter Jr.|Grant Nelson|Danny Wolf|Mikel Brown Jr.,2.0,3.0,3.0,5.0,76.0
+2026-12-02,0022600333,BKN,203944-1629008-1642856-1642874-1643414,Julius Randle|Michael Porter Jr.|Egor Dëmin|Danny Wolf|Mikel Brown Jr.,1.0,3.0,0.0,0.0,9.800000000000182
+2026-12-02,0022600333,BKN,203944-1630549-1631165-1641730-1642856,Julius Randle|Day'Ron Sharpe|Keon Ellis|Noah Clowney|Egor Dëmin,5.0,5.0,5.0,3.0,171.0
+2026-12-02,0022600333,BKN,203944-1630549-1631165-1641730-1643414,Julius Randle|Day'Ron Sharpe|Keon Ellis|Noah Clowney|Mikel Brown Jr.,4.0,4.0,4.0,4.0,113.0
+2026-12-02,0022600333,BKN,203944-1631165-1641730-1641761-1642856,Julius Randle|Keon Ellis|Noah Clowney|Grant Nelson|Egor Dëmin,4.0,3.0,4.0,7.0,108.0
+2026-12-02,0022600333,BKN,203944-1631165-1641730-1641761-1642874,Julius Randle|Keon Ellis|Noah Clowney|Grant Nelson|Danny Wolf,1.0,0.0,2.0,2.0,16.0
+2026-12-02,0022600333,OKC,1627936-1628392-1628983-1629026-1642892,Alex Caruso|Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Bennett Stirtz,2.0,2.0,1.0,0.0,28.0
+2026-12-02,0022600333,OKC,1627936-1628392-1628983-1642272-1642349,Alex Caruso|Isaiah Hartenstein|Shai Gilgeous-Alexander|Jared McCain|Ajay Mitchell,5.0,5.0,6.0,10.0,163.0
+2026-12-02,0022600333,OKC,1627936-1628392-1628983-1642272-1642363,Alex Caruso|Isaiah Hartenstein|Shai Gilgeous-Alexander|Jared McCain|Nique Clifford,2.0,2.0,2.0,2.0,68.0
+2026-12-02,0022600333,OKC,1627936-1628392-1628983-1642272-1642892,Alex Caruso|Isaiah Hartenstein|Shai Gilgeous-Alexander|Jared McCain|Bennett Stirtz,1.0,1.0,0.0,0.0,5.0
+2026-12-02,0022600333,OKC,1627936-1628392-1628983-1642877-1642892,Alex Caruso|Isaiah Hartenstein|Shai Gilgeous-Alexander|Micah Peavy|Bennett Stirtz,4.0,5.0,3.0,3.0,134.0
+2026-12-02,0022600333,OKC,1627936-1628983-1629026-1642272-1642877,Alex Caruso|Shai Gilgeous-Alexander|Kenrich Williams|Jared McCain|Micah Peavy,2.0,2.0,3.0,5.0,38.80000000000018
+2026-12-02,0022600333,OKC,1627936-1628983-1629026-1642349-1643530,Alex Caruso|Shai Gilgeous-Alexander|Kenrich Williams|Ajay Mitchell|Aday Mara,4.0,5.0,4.0,8.0,92.29999999999995
+2026-12-02,0022600333,OKC,1627936-1628983-1629026-1642892-1643530,Alex Caruso|Shai Gilgeous-Alexander|Kenrich Williams|Bennett Stirtz|Aday Mara,0.0,0.0,1.0,3.0,9.0
+2026-12-02,0022600333,OKC,1627936-1628983-1642272-1642349-1643530,Alex Caruso|Shai Gilgeous-Alexander|Jared McCain|Ajay Mitchell|Aday Mara,5.0,6.0,5.0,8.0,124.70000000000005
+2026-12-02,0022600333,OKC,1627936-1628983-1642272-1642363-1643530,Alex Caruso|Shai Gilgeous-Alexander|Jared McCain|Nique Clifford|Aday Mara,9.0,13.0,9.0,10.0,246.0
+2026-12-02,0022600333,OKC,1627936-1628983-1642272-1642877-1643530,Alex Caruso|Shai Gilgeous-Alexander|Jared McCain|Micah Peavy|Aday Mara,5.0,11.0,6.0,3.0,142.0
+2026-12-02,0022600333,OKC,1627936-1642272-1642349-1642363-1643530,Alex Caruso|Jared McCain|Ajay Mitchell|Nique Clifford|Aday Mara,3.0,0.0,3.0,4.0,135.0
+2026-12-02,0022600333,OKC,1627936-1642272-1642349-1642877-1643530,Alex Caruso|Jared McCain|Ajay Mitchell|Micah Peavy|Aday Mara,14.0,12.0,15.0,17.0,452.0
+2026-12-02,0022600333,OKC,1628392-1628983-1629026-1642272-1642349,Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Jared McCain|Ajay Mitchell,1.0,2.0,0.0,0.0,24.0
+2026-12-02,0022600333,OKC,1628392-1628983-1629026-1642272-1642877,Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Jared McCain|Micah Peavy,4.0,2.0,4.0,8.0,93.0
+2026-12-02,0022600333,OKC,1628392-1628983-1629026-1642272-1642892,Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Jared McCain|Bennett Stirtz,1.0,2.0,2.0,5.0,44.0
+2026-12-02,0022600333,OKC,1628392-1628983-1629026-1642349-1642877,Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Ajay Mitchell|Micah Peavy,1.0,3.0,2.0,5.0,58.0
+2026-12-02,0022600333,OKC,1628392-1628983-1629026-1642349-1642892,Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Ajay Mitchell|Bennett Stirtz,25.0,22.0,25.0,25.0,737.0
+2026-12-02,0022600333,OKC,1628392-1628983-1629026-1642363-1642892,Isaiah Hartenstein|Shai Gilgeous-Alexander|Kenrich Williams|Nique Clifford|Bennett Stirtz,5.0,7.0,4.0,3.0,145.0
+2026-12-02,0022600333,OKC,1628392-1629026-1642272-1642349-1642877,Isaiah Hartenstein|Kenrich Williams|Jared McCain|Ajay Mitchell|Micah Peavy,2.0,3.0,1.0,0.0,57.0
+2026-12-02,0022600333,OKC,1628983-1629026-1642363-1642892-1643530,Shai Gilgeous-Alexander|Kenrich Williams|Nique Clifford|Bennett Stirtz|Aday Mara,1.0,2.0,1.0,0.0,29.0
+2026-12-02,0022600333,OKC,1642272-1642363-1642877-1642892-1642964,Jared McCain|Nique Clifford|Micah Peavy|Bennett Stirtz|Brooks Barnhizer,3.0,4.0,3.0,0.0,55.19999999999982
+2026-12-02,0022600334,PHX,1626164-1628379-1628415-1628970-1631221,Devin Booker|Luke Kennard|Dillon Brooks|Miles Bridges|Collin Gillespie,1.0,3.0,0.0,0.0,20.399999999999864
+2026-12-02,0022600334,PHX,1626164-1628379-1628415-1630692-1642863,Devin Booker|Luke Kennard|Dillon Brooks|Jordan Goodwin|Khaman Maluach,6.0,5.0,6.0,2.0,138.0
+2026-12-02,0022600334,PHX,1626164-1628379-1628415-1642345-1642346,Devin Booker|Luke Kennard|Dillon Brooks|Oso Ighodaro|Ryan Dunn,4.0,0.0,3.0,0.0,109.0
+2026-12-02,0022600334,PHX,1626164-1628379-1628970-1630692-1642345,Devin Booker|Luke Kennard|Miles Bridges|Jordan Goodwin|Oso Ighodaro,5.0,9.0,5.0,5.0,148.9000000000001
+2026-12-02,0022600334,PHX,1626164-1628379-1630692-1642345-1642346,Devin Booker|Luke Kennard|Jordan Goodwin|Oso Ighodaro|Ryan Dunn,8.0,8.0,7.0,8.0,205.0
+2026-12-02,0022600334,PHX,1626164-1628379-1630692-1642346-1642863,Devin Booker|Luke Kennard|Jordan Goodwin|Ryan Dunn|Khaman Maluach,5.0,6.0,6.0,5.0,158.0
+2026-12-02,0022600334,PHX,1626164-1628415-1628970-1630692-1642345,Devin Booker|Dillon Brooks|Miles Bridges|Jordan Goodwin|Oso Ighodaro,0.0,0.0,1.0,0.0,12.099999999999907
+2026-12-02,0022600334,PHX,1626164-1628415-1628970-1630692-1642863,Devin Booker|Dillon Brooks|Miles Bridges|Jordan Goodwin|Khaman Maluach,6.0,10.0,7.0,9.0,238.20000000000005
+2026-12-02,0022600334,PHX,1626164-1628415-1628970-1631221-1642345,Devin Booker|Dillon Brooks|Miles Bridges|Collin Gillespie|Oso Ighodaro,3.0,2.0,4.0,9.0,112.0
+2026-12-02,0022600334,PHX,1626164-1628415-1628970-1631221-1642863,Devin Booker|Dillon Brooks|Miles Bridges|Collin Gillespie|Khaman Maluach,28.0,35.0,27.0,26.0,739.0
+2026-12-02,0022600334,PHX,1626164-1628415-1628970-1642346-1642863,Devin Booker|Dillon Brooks|Miles Bridges|Ryan Dunn|Khaman Maluach,0.0,0.0,1.0,0.0,1.400000000000091
+2026-12-02,0022600334,PHX,1626164-1628415-1630692-1631221-1642863,Devin Booker|Dillon Brooks|Jordan Goodwin|Collin Gillespie|Khaman Maluach,4.0,5.0,4.0,7.0,122.0
+2026-12-02,0022600334,PHX,1626164-1628415-1631123-1631221-1642863,Devin Booker|Dillon Brooks|Jamaree Bouyea|Collin Gillespie|Khaman Maluach,2.0,3.0,3.0,2.0,66.0
+2026-12-02,0022600334,PHX,1626164-1628970-1630692-1631221-1642345,Devin Booker|Miles Bridges|Jordan Goodwin|Collin Gillespie|Oso Ighodaro,2.0,4.0,2.0,2.0,57.0
+2026-12-02,0022600334,PHX,1628379-1628415-1628970-1631221-1642863,Luke Kennard|Dillon Brooks|Miles Bridges|Collin Gillespie|Khaman Maluach,2.0,4.0,2.0,0.0,83.0
+2026-12-02,0022600334,PHX,1628379-1628970-1630692-1631221-1642345,Luke Kennard|Miles Bridges|Jordan Goodwin|Collin Gillespie|Oso Ighodaro,8.0,9.0,7.0,9.0,254.0
+2026-12-02,0022600334,PHX,1628379-1630692-1631221-1642345-1642346,Luke Kennard|Jordan Goodwin|Collin Gillespie|Oso Ighodaro|Ryan Dunn,9.0,13.0,10.0,13.0,276.0
+2026-12-02,0022600334,PHX,1630311-1631123-1641871-1642853-1643520,Pat Spencer|Jamaree Bouyea|Duop Reath|Rasheer Fleming|Koa Peat,6.0,0.0,5.0,4.0,140.0
+2026-12-02,0022600334,SAC,1627734-1629216-1629631-1631099-1643411,Domantas Sabonis|Gabe Vincent|De'Andre Hunter|Keegan Murray|Darius Acuff Jr.,3.0,3.0,3.0,4.0,83.0
+2026-12-02,0022600334,SAC,1627734-1629216-1629631-1631099-1643567,Domantas Sabonis|Gabe Vincent|De'Andre Hunter|Keegan Murray|Emanuel Sharp,3.0,3.0,3.0,4.0,108.0
+2026-12-02,0022600334,SAC,1627734-1629216-1629631-1641778-1643411,Domantas Sabonis|Gabe Vincent|De'Andre Hunter|Leaky Black|Darius Acuff Jr.,5.0,5.0,6.0,0.0,148.0
+2026-12-02,0022600334,SAC,1627734-1629216-1631099-1631342-1641778,Domantas Sabonis|Gabe Vincent|Keegan Murray|Daeqwon Plowden|Leaky Black,3.0,2.0,4.0,6.0,129.0
+2026-12-02,0022600334,SAC,1627734-1629216-1631099-1631342-1643567,Domantas Sabonis|Gabe Vincent|Keegan Murray|Daeqwon Plowden|Emanuel Sharp,4.0,7.0,4.0,3.0,125.0
+2026-12-02,0022600334,SAC,1627734-1629631-1631099-1631342-1643411,Domantas Sabonis|De'Andre Hunter|Keegan Murray|Daeqwon Plowden|Darius Acuff Jr.,5.0,6.0,5.0,8.0,177.20000000000005
+2026-12-02,0022600334,SAC,1627734-1629631-1631099-1643411-1643567,Domantas Sabonis|De'Andre Hunter|Keegan Murray|Darius Acuff Jr.|Emanuel Sharp,28.0,28.0,28.0,31.0,772.0
+2026-12-02,0022600334,SAC,1627734-1629631-1631342-1641778-1643411,Domantas Sabonis|De'Andre Hunter|Daeqwon Plowden|Leaky Black|Darius Acuff Jr.,2.0,2.0,2.0,4.0,70.0
+2026-12-02,0022600334,SAC,1627734-1629631-1631342-1641778-1643567,Domantas Sabonis|De'Andre Hunter|Daeqwon Plowden|Leaky Black|Emanuel Sharp,1.0,2.0,2.0,0.0,22.0
+2026-12-02,0022600334,SAC,1627734-1629631-1641778-1643411-1643567,Domantas Sabonis|De'Andre Hunter|Leaky Black|Darius Acuff Jr.|Emanuel Sharp,9.0,9.0,7.0,14.0,256.0
+2026-12-02,0022600334,SAC,1627734-1630173-1631342-1641778-1643411,Domantas Sabonis|Precious Achiuwa|Daeqwon Plowden|Leaky Black|Darius Acuff Jr.,4.0,4.0,5.0,2.0,108.0
+2026-12-02,0022600334,SAC,1629216-1629631-1631099-1642875-1643567,Gabe Vincent|De'Andre Hunter|Keegan Murray|Maxime Raynaud|Emanuel Sharp,4.0,5.0,4.0,6.0,120.0
+2026-12-02,0022600334,SAC,1629216-1629631-1641778-1642875-1643411,Gabe Vincent|De'Andre Hunter|Leaky Black|Maxime Raynaud|Darius Acuff Jr.,1.0,0.0,0.0,0.0,9.0
+2026-12-02,0022600334,SAC,1629216-1630173-1631099-1642875-1643567,Gabe Vincent|Precious Achiuwa|Keegan Murray|Maxime Raynaud|Emanuel Sharp,5.0,5.0,4.0,7.0,131.0
+2026-12-02,0022600334,SAC,1629631-1630173-1631099-1631342-1643411,De'Andre Hunter|Precious Achiuwa|Keegan Murray|Daeqwon Plowden|Darius Acuff Jr.,1.0,0.0,1.0,3.0,21.799999999999955
+2026-12-02,0022600334,SAC,1629631-1631342-1641778-1642875-1643411,De'Andre Hunter|Daeqwon Plowden|Leaky Black|Maxime Raynaud|Darius Acuff Jr.,7.0,9.0,8.0,15.0,223.9000000000001
+2026-12-02,0022600334,SAC,1629631-1631342-1641778-1642928-1643567,De'Andre Hunter|Daeqwon Plowden|Leaky Black|Dylan Cardwell|Emanuel Sharp,3.0,2.0,2.0,3.0,66.0
+2026-12-02,0022600334,SAC,1630173-1631099-1641778-1642928-1643411,Precious Achiuwa|Keegan Murray|Leaky Black|Dylan Cardwell|Darius Acuff Jr.,5.0,5.0,5.0,6.0,132.0
+2026-12-02,0022600334,SAC,1630173-1631342-1641778-1642928-1643411,Precious Achiuwa|Daeqwon Plowden|Leaky Black|Dylan Cardwell|Darius Acuff Jr.,1.0,0.0,0.0,0.0,26.0
+2026-12-02,0022600334,SAC,1631099-1631342-1641778-1642875-1643411,Keegan Murray|Daeqwon Plowden|Leaky Black|Maxime Raynaud|Darius Acuff Jr.,1.0,0.0,0.0,0.0,12.099999999999907
+2026-12-02,0022600334,SAC,1631342-1641778-1642875-1642928-1643567,Daeqwon Plowden|Leaky Black|Maxime Raynaud|Dylan Cardwell|Emanuel Sharp,5.0,4.0,6.0,0.0,140.0
+2026-12-02,0022600335,LAC,1627739-1627884-1629622-1629636-1630543,Kris Dunn|Derrick Jones Jr.|Max Strus|Darius Garland|Isaiah Jackson,3.0,3.0,3.0,5.0,90.0
+2026-12-02,0022600335,LAC,1627739-1627884-1629622-1630543-1643413,Kris Dunn|Derrick Jones Jr.|Max Strus|Isaiah Jackson|Keaton Wagler,4.0,6.0,4.0,5.0,109.0
+2026-12-02,0022600335,LAC,1627739-1627884-1630543-1642920-1643413,Kris Dunn|Derrick Jones Jr.|Isaiah Jackson|Kobe Sanders|Keaton Wagler,2.0,2.0,3.0,4.0,79.0
+2026-12-02,0022600335,LAC,1627739-1627884-1642394-1642920-1643413,Kris Dunn|Derrick Jones Jr.|Baba Miller|Kobe Sanders|Keaton Wagler,0.0,0.0,1.0,2.0,19.09999999999991
+2026-12-02,0022600335,LAC,1627739-1629622-1630543-1642920-1643413,Kris Dunn|Max Strus|Isaiah Jackson|Kobe Sanders|Keaton Wagler,2.0,5.0,2.0,0.0,47.59999999999991
+2026-12-02,0022600335,LAC,1627739-1629622-1642394-1642920-1643413,Kris Dunn|Max Strus|Baba Miller|Kobe Sanders|Keaton Wagler,2.0,0.0,1.0,0.0,29.40000000000009
+2026-12-02,0022600335,LAC,1627739-1630543-1641711-1642394-1643413,Kris Dunn|Isaiah Jackson|Gradey Dick|Baba Miller|Keaton Wagler,15.0,21.0,16.0,18.0,435.0
+2026-12-02,0022600335,LAC,1627739-1641711-1642394-1642920-1643413,Kris Dunn|Gradey Dick|Baba Miller|Kobe Sanders|Keaton Wagler,11.0,12.0,10.0,15.0,244.0
+2026-12-02,0022600335,LAC,1627884-1629622-1629636-1630543-1642920,Derrick Jones Jr.|Max Strus|Darius Garland|Isaiah Jackson|Kobe Sanders,1.0,3.0,2.0,3.0,56.0
+2026-12-02,0022600335,LAC,1627884-1629622-1630543-1642920-1643413,Derrick Jones Jr.|Max Strus|Isaiah Jackson|Kobe Sanders|Keaton Wagler,1.0,0.0,1.0,2.0,6.0
+2026-12-02,0022600335,LAC,201572-1627739-1627884-1629622-1642920,Brook Lopez|Kris Dunn|Derrick Jones Jr.|Max Strus|Kobe Sanders,3.0,2.0,3.0,7.0,86.0
+2026-12-02,0022600335,LAC,201572-1627739-1627884-1642394-1643413,Brook Lopez|Kris Dunn|Derrick Jones Jr.|Baba Miller|Keaton Wagler,11.0,8.0,12.0,13.0,304.0999999999999
+2026-12-02,0022600335,LAC,201572-1627739-1627884-1642920-1643413,Brook Lopez|Kris Dunn|Derrick Jones Jr.|Kobe Sanders|Keaton Wagler,4.0,6.0,2.0,2.0,66.20000000000027
+2026-12-02,0022600335,LAC,201572-1627739-1629622-1629636-1643413,Brook Lopez|Kris Dunn|Max Strus|Darius Garland|Keaton Wagler,5.0,5.0,5.0,5.0,130.0
+2026-12-02,0022600335,LAC,201572-1627739-1629622-1642920-1643413,Brook Lopez|Kris Dunn|Max Strus|Kobe Sanders|Keaton Wagler,2.0,0.0,1.0,2.0,40.59999999999991
+2026-12-02,0022600335,LAC,201572-1627884-1629622-1629636-1642920,Brook Lopez|Derrick Jones Jr.|Max Strus|Darius Garland|Kobe Sanders,33.0,42.0,31.0,35.0,934.0
+2026-12-02,0022600335,LAC,201572-1627884-1629622-1642920-1643413,Brook Lopez|Derrick Jones Jr.|Max Strus|Kobe Sanders|Keaton Wagler,4.0,2.0,4.0,6.0,129.0
+2026-12-02,0022600335,LAC,201572-1627884-1642394-1642920-1643413,Brook Lopez|Derrick Jones Jr.|Baba Miller|Kobe Sanders|Keaton Wagler,3.0,5.0,3.0,0.0,75.0
+2026-12-02,0022600335,MIN,1626168-1630183-1630228-1630538-1642866,Trey Lyles|Jaden McDaniels|Jonathan Kuminga|Bones Hyland|Joan Beringer,3.0,4.0,2.0,2.0,79.0
+2026-12-02,0022600335,MIN,1626168-1630183-1630538-1630545-1642389,Trey Lyles|Jaden McDaniels|Bones Hyland|Terrence Shannon Jr|Zyon Pullin,9.0,14.0,10.0,12.0,220.0
+2026-12-02,0022600335,MIN,1626168-1630183-1630538-1630545-1642866,Trey Lyles|Jaden McDaniels|Bones Hyland|Terrence Shannon Jr|Joan Beringer,14.0,15.0,15.0,23.0,406.0
+2026-12-02,0022600335,MIN,1626168-1630183-1630538-1642262-1642866,Trey Lyles|Jaden McDaniels|Bones Hyland|Cody Williams|Joan Beringer,5.0,5.0,5.0,5.0,130.0
+2026-12-02,0022600335,MIN,1626168-1630183-1630538-1642389-1642866,Trey Lyles|Jaden McDaniels|Bones Hyland|Zyon Pullin|Joan Beringer,1.0,1.0,1.0,0.0,24.0
+2026-12-02,0022600335,MIN,1626168-1630183-1630545-1642389-1642866,Trey Lyles|Jaden McDaniels|Terrence Shannon Jr|Zyon Pullin|Joan Beringer,2.0,3.0,2.0,2.0,67.0
+2026-12-02,0022600335,MIN,1626168-1630228-1630245-1630538-1642262,Trey Lyles|Jonathan Kuminga|Ayo Dosunmu|Bones Hyland|Cody Williams,5.0,5.0,5.0,7.0,143.0
+2026-12-02,0022600335,MIN,1626168-1630228-1630245-1630545-1642389,Trey Lyles|Jonathan Kuminga|Ayo Dosunmu|Terrence Shannon Jr|Zyon Pullin,6.0,3.0,5.0,5.0,128.0
+2026-12-02,0022600335,MIN,1630183-1630228-1630245-1630538-1642866,Jaden McDaniels|Jonathan Kuminga|Ayo Dosunmu|Bones Hyland|Joan Beringer,14.0,17.0,13.0,13.0,351.4000000000001
+2026-12-02,0022600335,MIN,1630183-1630228-1630245-1630545-1642866,Jaden McDaniels|Jonathan Kuminga|Ayo Dosunmu|Terrence Shannon Jr|Joan Beringer,21.0,29.0,22.0,24.0,627.0
+2026-12-02,0022600335,MIN,1630183-1630228-1630245-1642262-1642866,Jaden McDaniels|Jonathan Kuminga|Ayo Dosunmu|Cody Williams|Joan Beringer,0.0,0.0,1.0,0.0,0.599999999999909
+2026-12-02,0022600335,MIN,1630183-1630228-1630245-1642389-1642866,Jaden McDaniels|Jonathan Kuminga|Ayo Dosunmu|Zyon Pullin|Joan Beringer,3.0,0.0,3.0,5.0,75.0
+2026-12-02,0022600335,MIN,1630183-1630228-1630538-1630545-1642866,Jaden McDaniels|Jonathan Kuminga|Bones Hyland|Terrence Shannon Jr|Joan Beringer,7.0,3.0,7.0,10.0,172.0
+2026-12-02,0022600335,MIN,1630183-1630228-1630545-1642389-1642866,Jaden McDaniels|Jonathan Kuminga|Terrence Shannon Jr|Zyon Pullin|Joan Beringer,2.0,4.0,1.0,0.0,63.0
+2026-12-02,0022600335,MIN,1630228-1630245-1630545-1642389-1642866,Jonathan Kuminga|Ayo Dosunmu|Terrence Shannon Jr|Zyon Pullin|Joan Beringer,4.0,8.0,5.0,9.0,141.0
+2026-12-02,0022600335,MIN,1630228-1630245-1642262-1642389-1642866,Jonathan Kuminga|Ayo Dosunmu|Cody Williams|Zyon Pullin|Joan Beringer,8.0,13.0,9.0,5.0,253.0
+2026-12-02,0022600336,ATL,1629638-1629652-1630168-1630552-1630700,Nickeil Alexander-Walker|Luguentz Dort|Onyeka Okongwu|Jalen Johnson|Dyson Daniels,1.0,2.0,2.0,0.0,51.0
+2026-12-02,0022600336,ATL,1629638-1629652-1630168-1630552-1643412,Nickeil Alexander-Walker|Luguentz Dort|Onyeka Okongwu|Jalen Johnson|Kingston Flemings,9.0,7.0,9.0,15.0,269.0
+2026-12-02,0022600336,ATL,1629638-1629652-1630552-1643412-1643544,Nickeil Alexander-Walker|Luguentz Dort|Jalen Johnson|Kingston Flemings|Zuby Ejiofor,5.0,7.0,4.0,6.0,119.0
+2026-12-02,0022600336,ATL,1629638-1630168-1630552-1630598-1630700,Nickeil Alexander-Walker|Onyeka Okongwu|Jalen Johnson|Aaron Wiggins|Dyson Daniels,23.0,28.0,23.0,21.0,664.0
+2026-12-02,0022600336,ATL,1629638-1630168-1630552-1630700-1643412,Nickeil Alexander-Walker|Onyeka Okongwu|Jalen Johnson|Dyson Daniels|Kingston Flemings,28.0,29.0,29.0,39.0,805.0
+2026-12-02,0022600336,ATL,1629652-1630168-1630552-1630557-1643412,Luguentz Dort|Onyeka Okongwu|Jalen Johnson|Corey Kispert|Kingston Flemings,2.0,0.0,3.0,2.0,73.0
+2026-12-02,0022600336,ATL,1629652-1630552-1630598-1643412-1643544,Luguentz Dort|Jalen Johnson|Aaron Wiggins|Kingston Flemings|Zuby Ejiofor,2.0,2.0,2.0,6.0,50.0
+2026-12-02,0022600336,ATL,1629652-1630557-1630598-1630700-1643544,Luguentz Dort|Corey Kispert|Aaron Wiggins|Dyson Daniels|Zuby Ejiofor,24.0,36.0,23.0,27.0,653.0
+2026-12-02,0022600336,ATL,1629652-1630557-1630598-1643412-1643544,Luguentz Dort|Corey Kispert|Aaron Wiggins|Kingston Flemings|Zuby Ejiofor,6.0,8.0,7.0,11.0,196.0
+2026-12-02,0022600336,IND,1626162-1626204-1627783-1629614-1630174,Kelly Oubre Jr.|Larry Nance Jr.|Pascal Siakam|Andrew Nembhard|Aaron Nesmith,5.0,6.0,6.0,8.0,164.0
+2026-12-02,0022600336,IND,1626162-1626204-1627783-1629614-1641771,Kelly Oubre Jr.|Larry Nance Jr.|Pascal Siakam|Andrew Nembhard|Jalen Slawson,1.0,0.0,2.0,4.0,44.0
+2026-12-02,0022600336,IND,1626162-1626204-1629614-1630167-1641771,Kelly Oubre Jr.|Larry Nance Jr.|Andrew Nembhard|Obi Toppin|Jalen Slawson,6.0,9.0,5.0,5.0,174.0
+2026-12-02,0022600336,IND,1626162-1627783-1627826-1641771-1643552,Kelly Oubre Jr.|Pascal Siakam|Ivica Zubac|Jalen Slawson|Braden Smith,3.0,2.0,2.0,0.0,73.0
+2026-12-02,0022600336,IND,1626162-1627783-1629614-1630174-1630643,Kelly Oubre Jr.|Pascal Siakam|Andrew Nembhard|Aaron Nesmith|Jay Huff,2.0,4.0,1.0,2.0,59.0
+2026-12-02,0022600336,IND,1626162-1627783-1629614-1630643-1631245,Kelly Oubre Jr.|Pascal Siakam|Andrew Nembhard|Jay Huff|Quenton Jackson,3.0,4.0,2.0,0.0,64.0
+2026-12-02,0022600336,IND,1626162-1627783-1630167-1630174-1643552,Kelly Oubre Jr.|Pascal Siakam|Obi Toppin|Aaron Nesmith|Braden Smith,3.0,0.0,2.0,4.0,70.0
+2026-12-02,0022600336,IND,1626162-1627783-1630174-1630643-1643552,Kelly Oubre Jr.|Pascal Siakam|Aaron Nesmith|Jay Huff|Braden Smith,8.0,9.0,8.0,13.0,238.0
+2026-12-02,0022600336,IND,1626162-1627826-1629614-1630167-1641771,Kelly Oubre Jr.|Ivica Zubac|Andrew Nembhard|Obi Toppin|Jalen Slawson,0.0,0.0,1.0,2.0,17.0
+2026-12-02,0022600336,IND,1626162-1629614-1630167-1630643-1631245,Kelly Oubre Jr.|Andrew Nembhard|Obi Toppin|Jay Huff|Quenton Jackson,20.0,34.0,22.0,23.0,537.0
+2026-12-02,0022600336,IND,1626204-1627783-1629614-1630174-1643552,Larry Nance Jr.|Pascal Siakam|Andrew Nembhard|Aaron Nesmith|Braden Smith,3.0,0.0,1.0,0.0,84.0
+2026-12-02,0022600336,IND,1627783-1627826-1629614-1630174-1643552,Pascal Siakam|Ivica Zubac|Andrew Nembhard|Aaron Nesmith|Braden Smith,21.0,29.0,21.0,28.0,586.0
+2026-12-02,0022600336,IND,1627783-1627826-1630174-1641771-1643552,Pascal Siakam|Ivica Zubac|Aaron Nesmith|Jalen Slawson|Braden Smith,14.0,18.0,14.0,17.0,422.0
+2026-12-02,0022600336,IND,1627783-1629614-1630174-1630643-1631245,Pascal Siakam|Andrew Nembhard|Aaron Nesmith|Jay Huff|Quenton Jackson,4.0,1.0,5.0,5.0,102.0
+2026-12-02,0022600336,IND,1627783-1629614-1630174-1630643-1643552,Pascal Siakam|Andrew Nembhard|Aaron Nesmith|Jay Huff|Braden Smith,3.0,3.0,2.0,0.0,80.0
+2026-12-02,0022600336,IND,1627826-1629614-1630167-1630174-1631245,Ivica Zubac|Andrew Nembhard|Obi Toppin|Aaron Nesmith|Quenton Jackson,1.0,2.0,2.0,0.0,29.0
+2026-12-02,0022600336,IND,1629614-1630167-1630174-1630643-1631245,Andrew Nembhard|Obi Toppin|Aaron Nesmith|Jay Huff|Quenton Jackson,4.0,6.0,3.0,6.0,103.0
+2026-12-02,0022600336,IND,1629614-1630167-1630643-1631245-1643552,Andrew Nembhard|Obi Toppin|Jay Huff|Quenton Jackson|Braden Smith,1.0,0.0,1.0,2.0,34.0
+2026-12-02,0022600339,SAS,1628368-1628436-1629162-1629640-1642868,De'Aaron Fox|Luke Kornet|Jordan McLaughlin|Keldon Johnson|Carter Bryant,2.0,4.0,2.0,3.0,58.0
+2026-12-02,0022600339,SAS,1628368-1628436-1629640-1630170-1642868,De'Aaron Fox|Luke Kornet|Keldon Johnson|Devin Vassell|Carter Bryant,2.0,2.0,4.0,7.0,101.0
+2026-12-02,0022600339,SAS,1628368-1628436-1629640-1642844-1642868,De'Aaron Fox|Luke Kornet|Keldon Johnson|Dylan Harper|Carter Bryant,2.0,2.0,1.0,0.0,41.0
+2026-12-02,0022600339,SAS,1628368-1628436-1630170-1642844-1642868,De'Aaron Fox|Luke Kornet|Devin Vassell|Dylan Harper|Carter Bryant,3.0,6.0,2.0,2.0,94.0
+2026-12-02,0022600339,SAS,1628368-1629162-1630170-1630577-1641705,De'Aaron Fox|Jordan McLaughlin|Devin Vassell|Julian Champagnie|Victor Wembanyama,5.0,8.0,4.0,7.0,160.0
+2026-12-02,0022600339,SAS,1628368-1629640-1630170-1641705-1642844,De'Aaron Fox|Keldon Johnson|Devin Vassell|Victor Wembanyama|Dylan Harper,2.0,0.0,2.0,5.0,60.40000000000009
+2026-12-02,0022600339,SAS,1628368-1629640-1630170-1641705-1642868,De'Aaron Fox|Keldon Johnson|Devin Vassell|Victor Wembanyama|Carter Bryant,6.0,8.0,7.0,5.0,214.0
+2026-12-02,0022600339,SAS,1628368-1629640-1630577-1641705-1642868,De'Aaron Fox|Keldon Johnson|Julian Champagnie|Victor Wembanyama|Carter Bryant,4.0,7.0,4.0,0.0,115.0
+2026-12-02,0022600339,SAS,1628368-1630170-1630577-1641705-1642844,De'Aaron Fox|Devin Vassell|Julian Champagnie|Victor Wembanyama|Dylan Harper,14.0,10.0,15.0,20.0,370.5999999999999
+2026-12-02,0022600339,SAS,1628368-1630170-1641705-1642844-1642868,De'Aaron Fox|Devin Vassell|Victor Wembanyama|Dylan Harper|Carter Bryant,10.0,15.0,10.0,10.0,288.0
+2026-12-02,0022600339,SAS,1628436-1629162-1630170-1630577-1642844,Luke Kornet|Jordan McLaughlin|Devin Vassell|Julian Champagnie|Dylan Harper,4.0,6.0,3.0,4.0,120.0
+2026-12-02,0022600339,SAS,1628436-1629162-1630170-1642844-1642868,Luke Kornet|Jordan McLaughlin|Devin Vassell|Dylan Harper|Carter Bryant,3.0,5.0,3.0,0.0,69.0
+2026-12-02,0022600339,SAS,1628436-1629640-1630170-1642844-1642868,Luke Kornet|Keldon Johnson|Devin Vassell|Dylan Harper|Carter Bryant,5.0,7.0,4.0,8.0,131.0
+2026-12-02,0022600339,SAS,1628436-1630170-1630577-1642844-1642868,Luke Kornet|Devin Vassell|Julian Champagnie|Dylan Harper|Carter Bryant,7.0,7.0,6.0,2.0,166.0
+2026-12-02,0022600339,SAS,1629640-1630170-1641705-1642844-1642868,Keldon Johnson|Devin Vassell|Victor Wembanyama|Dylan Harper|Carter Bryant,1.0,2.0,1.0,0.0,26.0
+2026-12-02,0022600339,SAS,1630170-1630577-1641705-1642844-1642868,Devin Vassell|Julian Champagnie|Victor Wembanyama|Dylan Harper|Carter Bryant,2.0,5.0,3.0,7.0,115.0
+2026-12-02,0022600339,SAS,203084-1628368-1629162-1630577-1641705,Harrison Barnes|De'Aaron Fox|Jordan McLaughlin|Julian Champagnie|Victor Wembanyama,4.0,7.0,2.0,2.0,102.80000000000018
+2026-12-02,0022600339,SAS,203084-1628368-1629162-1641705-1642868,Harrison Barnes|De'Aaron Fox|Jordan McLaughlin|Victor Wembanyama|Carter Bryant,4.0,5.0,5.0,2.0,116.59999999999992
+2026-12-02,0022600339,SAS,203084-1628368-1629640-1630577-1641705,Harrison Barnes|De'Aaron Fox|Keldon Johnson|Julian Champagnie|Victor Wembanyama,6.0,3.0,6.0,8.0,175.0
+2026-12-02,0022600339,SAS,203084-1628368-1630577-1641705-1642844,Harrison Barnes|De'Aaron Fox|Julian Champagnie|Victor Wembanyama|Dylan Harper,2.0,3.0,3.0,4.0,72.0
+2026-12-02,0022600339,SAS,203084-1628368-1630577-1641705-1642868,Harrison Barnes|De'Aaron Fox|Julian Champagnie|Victor Wembanyama|Carter Bryant,0.0,0.0,1.0,0.0,10.599999999999907
+2026-12-02,0022600339,SAS,203084-1629162-1630577-1641705-1642844,Harrison Barnes|Jordan McLaughlin|Julian Champagnie|Victor Wembanyama|Dylan Harper,4.0,4.0,5.0,5.0,119.0
+2026-12-02,0022600339,SAS,203084-1629640-1630577-1641705-1642844,Harrison Barnes|Keldon Johnson|Julian Champagnie|Victor Wembanyama|Dylan Harper,4.0,4.0,4.0,8.0,155.0
+2026-12-02,0022600339,TOR,1627751-1641869-1642266-1642347-1643512,Jakob Poeltl|Malachi Smith|Ja'Kobe Walter|Jamal Shead|Allen Graves,7.0,12.0,7.0,8.0,271.0
+2026-12-02,0022600339,TOR,1627751-1641869-1642347-1642419-1642918,Jakob Poeltl|Malachi Smith|Jamal Shead|Jamison Battle|Alijah Martin,2.0,5.0,2.0,4.0,67.0
+2026-12-02,0022600339,TOR,1627751-1642266-1642347-1642419-1643512,Jakob Poeltl|Ja'Kobe Walter|Jamal Shead|Jamison Battle|Allen Graves,17.0,24.0,17.0,16.0,500.0
+2026-12-02,0022600339,TOR,1627751-1642266-1642419-1643512-1643558,Jakob Poeltl|Ja'Kobe Walter|Jamison Battle|Allen Graves|Jaden Bradley,4.0,2.0,5.0,7.0,100.0
+2026-12-02,0022600339,TOR,1627751-1642266-1642918-1643512-1643558,Jakob Poeltl|Ja'Kobe Walter|Alijah Martin|Allen Graves|Jaden Bradley,5.0,5.0,4.0,0.0,138.0
+2026-12-02,0022600339,TOR,1627751-1642347-1642419-1642918-1643512,Jakob Poeltl|Jamal Shead|Jamison Battle|Alijah Martin|Allen Graves,24.0,28.0,23.0,32.0,722.0
+2026-12-02,0022600339,TOR,1627751-1642419-1642918-1643512-1643558,Jakob Poeltl|Jamison Battle|Alijah Martin|Allen Graves|Jaden Bradley,1.0,0.0,1.0,2.0,26.0
+2026-12-02,0022600339,TOR,1631218-1642266-1642419-1643512-1643558,Trayce Jackson-Davis|Ja'Kobe Walter|Jamison Battle|Allen Graves|Jaden Bradley,3.0,0.0,3.0,5.0,69.0
+2026-12-02,0022600339,TOR,1641869-1642266-1642347-1642918-1643512,Malachi Smith|Ja'Kobe Walter|Jamal Shead|Alijah Martin|Allen Graves,0.0,0.0,1.0,3.0,15.0
+2026-12-02,0022600339,TOR,1641869-1642347-1642419-1642918-1643512,Malachi Smith|Jamal Shead|Jamison Battle|Alijah Martin|Allen Graves,2.0,3.0,1.0,2.0,52.0
+2026-12-02,0022600339,TOR,1641869-1642347-1642918-1642927-1643512,Malachi Smith|Jamal Shead|Alijah Martin|Nate Bittle|Allen Graves,2.0,3.0,3.0,2.0,64.0
+2026-12-02,0022600339,TOR,1641869-1642419-1642918-1643512-1643558,Malachi Smith|Jamison Battle|Alijah Martin|Allen Graves|Jaden Bradley,2.0,2.0,3.0,6.0,94.0
+2026-12-02,0022600339,TOR,1642266-1642918-1642927-1643512-1643558,Ja'Kobe Walter|Alijah Martin|Nate Bittle|Allen Graves|Jaden Bradley,2.0,0.0,2.0,4.0,47.0
+2026-12-02,0022600339,TOR,1642419-1642918-1642927-1643512-1643558,Jamison Battle|Alijah Martin|Nate Bittle|Allen Graves|Jaden Bradley,3.0,6.0,4.0,2.0,103.0
+2026-12-02,0022600339,TOR,203937-1631218-1641869-1642347-1642918,Kyle Anderson|Trayce Jackson-Davis|Malachi Smith|Jamal Shead|Alijah Martin,4.0,0.0,4.0,7.0,115.0
+2026-12-02,0022600339,TOR,203937-1631218-1642266-1642419-1643558,Kyle Anderson|Trayce Jackson-Davis|Ja'Kobe Walter|Jamison Battle|Jaden Bradley,2.0,2.0,1.0,0.0,48.0
+2026-12-02,0022600339,TOR,203937-1631218-1642347-1642918-1643558,Kyle Anderson|Trayce Jackson-Davis|Jamal Shead|Alijah Martin|Jaden Bradley,3.0,5.0,3.0,4.0,94.0
+2026-12-02,0022600339,TOR,203937-1641869-1642347-1642918-1642927,Kyle Anderson|Malachi Smith|Jamal Shead|Alijah Martin|Nate Bittle,12.0,9.0,10.0,12.0,297.0
+2026-12-02,0022600339,TOR,203937-1642419-1642918-1642927-1643558,Kyle Anderson|Jamison Battle|Alijah Martin|Nate Bittle|Jaden Bradley,2.0,3.0,2.0,4.0,58.0
