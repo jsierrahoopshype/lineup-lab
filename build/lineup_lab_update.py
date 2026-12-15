@@ -12,9 +12,10 @@ What it keeps in this repo:
       The season in progress, one row per game, team and five-man unit, with
       the game date. Rewritten each run, sorted, so git stores small diffs.
 
-Safety: a fresh current-season file is used only if it parses and has at least
-as many games as the copy we already have. Otherwise the run keeps the old
-copy and exits non-zero, so the pages are never rebuilt from a broken file.
+Safety: a fresh current-season file is used only if it parses, has at least
+as many games as the copy we already have, and every game in the play-by-play
+has lineup rows for both teams. Otherwise the run keeps the old copy and exits
+non-zero, so the pages are never rebuilt from a broken file.
 
 Season numbers follow the source: 2027 means 2026-27.
 """
@@ -95,6 +96,26 @@ def per_game(df, dates):
     return g[cols].sort_values(['game_date', 'game_id', 'team', 'lineup']).reset_index(drop=True)
 
 
+def skipped_games(played, with_stints, built):
+    """Games that would silently go missing from the site, as a list of
+    messages (empty when every game is in).
+    played: game ids in the play-by-play file (every game the source has).
+    with_stints: game ids in the lineup file.
+    built: the per-game frame, one row per game, team and lineup."""
+    out = []
+    no_stints = sorted(set(played) - set(with_stints))
+    if no_stints:
+        out.append(f'{len(no_stints)} games in the play-by-play have no lineup rows: {no_stints[:5]}')
+    teams = built.groupby('game_id')['team'].nunique()
+    lost = sorted(set(with_stints) - set(teams.index))
+    if lost:
+        out.append(f'{len(lost)} games lost every stint in repair: {lost[:5]}')
+    one_side = sorted(teams[teams != 2].index)
+    if one_side:
+        out.append(f'{len(one_side)} games do not have exactly two teams: {one_side[:5]}')
+    return out
+
+
 def latest_season(today):
     """The newest season the source has a file for (it starts in October)."""
     cand = today.year + 1 if today.month >= 10 else today.year
@@ -138,6 +159,11 @@ def refresh_current(season):
     if missing:
         raise SystemExit(f'Season {season}: no date for games {missing[:5]}')
     new = per_game(lu, dates)
+    # A game the source played but we would not show fails the run (red,
+    # failure email) instead of quietly leaving it off the site.
+    skipped = skipped_games(dates, lu['game_id'].unique(), new)
+    if skipped:
+        raise SystemExit(f'Season {season}: ' + '; '.join(skipped) + '; keeping our copy')
     p = current_path(season)
     if os.path.exists(p):
         old = pd.read_csv(p, dtype={'game_id': str, 'lineup': str})
