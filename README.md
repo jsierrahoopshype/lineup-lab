@@ -35,7 +35,7 @@ Season numbers follow the source: `2027` is 2026-27.
 
 ## How it updates
 
-`.github/workflows/lineup-lab-nightly.yml` runs at 21:35 and 09:35 UTC, on "Run workflow" and on pushes that change the build:
+`.github/workflows/lineup-lab-nightly.yml` runs at 21:35 and 12:35 UTC, on "Run workflow" and on pushes that change the build:
 
 1. Unit tests.
 2. `build/lineup_lab_update.py`: saves any finished season not yet in `data/raw`, downloads the current season, refuses a file with fewer games than our copy or with a game it would leave off the site (in the play-by-play without lineup rows for both teams) (the run fails, nothing changes), refreshes the headshot map.
