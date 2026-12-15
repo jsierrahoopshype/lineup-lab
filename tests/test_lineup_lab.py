@@ -117,6 +117,17 @@ class Units(unittest.TestCase):
         self.assertEqual(B.scaled(B.T_TEAM_LINEUP, 1, B.MIN_POSS), B.MIN_POSS)
         self.assertGreaterEqual(B.T_SWAP, B.MIN_POSS)
 
+    def test_skipped_games_fail_the_download(self):
+        import lineup_lab_update as U
+        built = pd.DataFrame({'game_id': ['1', '1', '2', '2'], 'team': ['A', 'B', 'C', 'D']})
+        self.assertEqual(U.skipped_games(['1', '2'], ['1', '2'], built), [])
+        # In the play-by-play but no lineup rows.
+        self.assertTrue(U.skipped_games(['1', '2', '3'], ['1', '2'], built))
+        # Lineup rows, but every stint dropped in repair.
+        self.assertTrue(U.skipped_games(['1', '2', '3'], ['1', '2', '3'], built))
+        # Only one team left.
+        self.assertTrue(U.skipped_games(['1', '2'], ['1', '2'], built.iloc[:3]))
+
 
 @unittest.skipUnless(os.path.exists(os.path.join(DOCS, 'index.html')), 'docs/ not built')
 class Pairs(unittest.TestCase):

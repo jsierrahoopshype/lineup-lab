@@ -38,13 +38,14 @@ Season numbers follow the source: `2027` is 2026-27.
 `.github/workflows/lineup-lab-nightly.yml` runs at 21:35 and 09:35 UTC, on "Run workflow" and on pushes that change the build:
 
 1. Unit tests.
-2. `build/lineup_lab_update.py`: saves any finished season not yet in `data/raw`, downloads the current season, refuses a file with fewer games than our copy (the run fails, nothing changes), refreshes the headshot map.
+2. `build/lineup_lab_update.py`: saves any finished season not yet in `data/raw`, downloads the current season, refuses a file with fewer games than our copy or with a game it would leave off the site (in the play-by-play without lineup rows for both teams) (the run fails, nothing changes), refreshes the headshot map.
 3. `build/lineup_lab_heights.py`: refreshes the heights (keeps the old file if Wikidata is unreachable).
 4. `build/lineup_lab_faces.py`: copies new or changed portraits from nba-headshots' face-fill folder.
 5. `build/lineup_lab_rotations.py`: refreshes which NBA Rotations pages exist (this season every run, finished seasons weekly; keeps the old lists on any error, never fails the run).
 6. `build/lineup_lab_build.py`: aggregates and writes `docs/`, `docs/data/public/` and `docs/sitemap.xml`.
 7. Site tests (canonicals on hoopsmatic.com, footer, sitemap, public data).
 8. Commits `data/` and `docs/` if anything changed.
+9. `build/lineup_lab_verify_live.py`: every run, changes or not, waits up to 15 minutes for GitHub Pages and hoopsmatic.com (cache-busted) to both show "Games through" the newest game just built; the run fails otherwise.
 
 No keys, tokens or secrets: the source is public and the workflow uses only the automatic `GITHUB_TOKEN`.
 
