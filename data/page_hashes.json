@@ -1,6 +1,6 @@
 {
 "/": {
-"hash": "f3fe615d472d3070f4f0f82e84ee942eed3c8591ec7af477da8e17134a33f933",
+"hash": "4ef480a2e4e6356f0dcaf51c87de54c4774d32e8af92b722faf523e41b5823dd",
 "lastmod": "2026-12-16"
 },
 "/76ers/": {
@@ -128,8 +128,8 @@
 "lastmod": "2026-12-15"
 },
 "/76ers/2026-27/": {
-"hash": "6a16689ebba02f8053f4fbfa86c951dc41b1ced15286bed964105a7dd56123d7",
-"lastmod": "2026-12-15"
+"hash": "8cb074f9cbd2a45a6cfa777a38f33b88f0226f5f57c9eb4cbe83008a8e03d827",
+"lastmod": "2026-12-16"
 },
 "/all-time/": {
 "hash": "b8a75da26bb776e9c6d3bdaaeecd9c8d678feab1be83e3994ef880aca23f0389",
@@ -260,8 +260,8 @@
 "lastmod": "2026-12-15"
 },
 "/bucks/2026-27/": {
-"hash": "8582d9e8a036be9d6f876e398e23a26b1d8062c5e71caeaba8d9f0a4b854d68c",
-"lastmod": "2026-12-15"
+"hash": "676a3449aacd94a1034f420acce80ccc5ae077f2bf85aeaf1fe85321d1eaae78",
+"lastmod": "2026-12-16"
 },
 "/bulls/": {
 "hash": "0c788d0a38b0a437e2df79de293bea64f65bdde155d354a8c56d6212ac2401b4",
@@ -388,12 +388,12 @@
 "lastmod": "2026-12-15"
 },
 "/bulls/2026-27/": {
-"hash": "e19d538b838f7b88bb611c870ec5bde415bb9a31b49d7ee056aec14e75eb5d50",
-"lastmod": "2026-12-15"
+"hash": "1de7ffc79580c8ba19b0d22196f7a4e68467ff1ec72cb0c9f54fa1f3c115208a",
+"lastmod": "2026-12-16"
 },
 "/cavaliers/": {
-"hash": "f4605319bc6167b070c20db61de83a2a91bf41097d31e8c090aed50e91be86cd",
-"lastmod": "2026-12-15"
+"hash": "8a2b7e5da1174c4f5c2fa701c5ef859ff95b6b53f3aef0810059ec3dce6bfe2c",
+"lastmod": "2026-12-16"
 },
 "/cavaliers/1996-97/": {
 "hash": "f95bfae37cf12dc27c317d169ac8e2b9ef4944a46c7f37a1d9768405870503f3",
@@ -516,8 +516,8 @@
 "lastmod": "2026-12-15"
 },
 "/cavaliers/2026-27/": {
-"hash": "df61b11cedc1b8e56d4c6d511bfa3c79e37beea1a1f475093bca94fac03354f7",
-"lastmod": "2026-12-15"
+"hash": "5d40d89be25a50687ed7ae841fce8cbd0c6ef849bb099936b6e2a23cb31eda50",
+"lastmod": "2026-12-16"
 },
 "/celtics/": {
 "hash": "7e45248eab94766eed41f7ad808cc7a36658f1c348d7db3a29e2f16a2681a9cb",
@@ -644,8 +644,8 @@
 "lastmod": "2026-12-15"
 },
 "/celtics/2026-27/": {
-"hash": "b5d2464d01488e7222e050a7fbc4fec44a028e0ba886b93d2369cfc264b1f829",
-"lastmod": "2026-12-15"
+"hash": "eab5383912f710e5208950e28800d4493e7d9a2199d8c448afd9e6ba4f78fd1f",
+"lastmod": "2026-12-16"
 },
 "/clippers/": {
 "hash": "9c7eacb8bf79967ffd4592405e831bba7538bf4cbe2bf7980247588a099071f8",
@@ -772,12 +772,12 @@
 "lastmod": "2026-12-15"
 },
 "/clippers/2026-27/": {
-"hash": "9585a943a0a1b641a71be1c2303c8ea5cb87f082446a53eefbe7deed25a5b78e",
-"lastmod": "2026-12-15"
+"hash": "dcdcdde9f8a299079db19ff6f02a9c185b93287cb486ba5b0c834acc2ce33d5c",
+"lastmod": "2026-12-16"
 },
 "/duos/": {
-"hash": "84cc590c3ab313965655f011a329922319f18e22d28eff112b26a38aa95ce2fd",
-"lastmod": "2026-12-15"
+"hash": "9c59c9afbb4af21812d5c17bcd2fd795a31584fff112dc6b727311a4aa97c4c5",
+"lastmod": "2026-12-16"
 },
 "/grizzlies/": {
 "hash": "0fcad167cd3e143a8cf94396d085916428f2401917e59115cca03ffd6376e582",
@@ -904,8 +904,8 @@
 "lastmod": "2026-12-15"
 },
 "/grizzlies/2026-27/": {
-"hash": "14b8ea9a9a96ee61e9db74efa20f233b4e908b645fcae0665ba5cc414e97e191",
-"lastmod": "2026-12-15"
+"hash": "7a492178f170113e1ef585c05d146f6ae59dce3ee8c1c08ca6d51c3cab15c8a5",
+"lastmod": "2026-12-16"
 },
 "/hawks/": {
 "hash": "6e9171f49da968917f4dadc7c9b480d11b6038418d5549e1cc508b25c7ed39e3",
@@ -1032,8 +1032,8 @@
 "lastmod": "2026-12-15"
 },
 "/hawks/2026-27/": {
-"hash": "ad93b5915588013168f97824ef3e8986e00bdb98f371fb6b9bd04d5ea82a8591",
-"lastmod": "2026-12-15"
+"hash": "06c8c5ce68cd7af69bff7193bfea7bbb6120368ba7ba5c1faa57d1525b9bbdd7",
+"lastmod": "2026-12-16"
 },
 "/heat/": {
 "hash": "631e23c88a9825a72fbba12967b942a08b3a80cf1cb8ffa2e3c42450c82ac82b",
@@ -1160,8 +1160,8 @@
 "lastmod": "2026-12-15"
 },
 "/heat/2026-27/": {
-"hash": "2c22a178fae200f9031d26114fa2a1a307e808292c0c2ce06001e263f779b792",
-"lastmod": "2026-12-15"
+"hash": "3364d621c19ac63cca560e5cb79e6fc4134b1bac87617df4f1dcdfa98cd304db",
+"lastmod": "2026-12-16"
 },
 "/hornets/": {
 "hash": "468d25da3c1dbb78bbc2b5283a33a6894a02d06bdc393fdb2691fa728c27600d",
@@ -1280,8 +1280,8 @@
 "lastmod": "2026-12-15"
 },
 "/hornets/2026-27/": {
-"hash": "1cdc04d1cccbccabaad92f89ebfc8acd62b7bf0cf8e7d400e247b09f805d74e6",
-"lastmod": "2026-12-15"
+"hash": "2c479efa4457c6ddab5dd628714fc07705fcb72d530113ffbb84206cb2455fa9",
+"lastmod": "2026-12-16"
 },
 "/jazz/": {
 "hash": "68353090388d9f22f4144a60b2b1f565414e8cf1640b962cd3c7b138c195647e",
@@ -1408,8 +1408,8 @@
 "lastmod": "2026-12-15"
 },
 "/jazz/2026-27/": {
-"hash": "9655c8f55b96cbd2ff7d1952000b0adffdce1eafcc524f0036da0861be7940b6",
-"lastmod": "2026-12-15"
+"hash": "50c10a6bcdf6400033b37eba27fd50faf12a6689e18d2bf3f9aa06763b7bf028",
+"lastmod": "2026-12-16"
 },
 "/kings/": {
 "hash": "0ee2721473cf01452bcf5ebe6eae5227193bf0007c3f41fb66d396e95bc598f0",
@@ -1536,8 +1536,8 @@
 "lastmod": "2026-12-15"
 },
 "/kings/2026-27/": {
-"hash": "20be6c558a4e1c5176be2e3eabb521802ba60db686acd57b04770f534491d6b9",
-"lastmod": "2026-12-15"
+"hash": "efce44f4f9ffde87538e7151433e0f6527986aab18f3dd2835b501eead7782ec",
+"lastmod": "2026-12-16"
 },
 "/knicks/": {
 "hash": "5f482847c2f32d71156a0100b5b672baf1d3971293271389e400e8dc342fd00f",
@@ -1664,8 +1664,8 @@
 "lastmod": "2026-12-15"
 },
 "/knicks/2026-27/": {
-"hash": "380a7f1cd036b33ad3f7d5d309d0d331855ce3a09e76c0425b4c26d9ba3be805",
-"lastmod": "2026-12-15"
+"hash": "f64e68198383d65ef8df35f1c08fe6ea0fdfabebccc8ae25a15b0cab787f4cd6",
+"lastmod": "2026-12-16"
 },
 "/lakers/": {
 "hash": "3f1ac96cff7f4fd7f6c20f83ed003042e682aa3e39432c27825542ef42eb424e",
@@ -1792,8 +1792,8 @@
 "lastmod": "2026-12-15"
 },
 "/lakers/2026-27/": {
-"hash": "c92ce34487e6327ffb37fece3d53e930dddc16d9cced7681df9553c214a972cd",
-"lastmod": "2026-12-15"
+"hash": "aa4f8ed14ddc3b533d691977ab9bc782e7b0668d1960a7cd4e4c7423d0710b61",
+"lastmod": "2026-12-16"
 },
 "/magic/": {
 "hash": "b9a9d22e579bc84e627c62f7bcdf178c112208a211c904a160efee9c040e0c59",
@@ -1920,8 +1920,8 @@
 "lastmod": "2026-12-15"
 },
 "/magic/2026-27/": {
-"hash": "f7335e2590dffcf3f3ce88b2be8a4362bc9f36b63f571a0c20a00402c8703e35",
-"lastmod": "2026-12-15"
+"hash": "3225e0c530c66c42232a54d01f81bee2e5b0725839284228c05112def8c383b2",
+"lastmod": "2026-12-16"
 },
 "/mavericks/": {
 "hash": "3bc74b7137c70b2efce258cb421fb2d9c10ad3162ca06620e54a862f608052f5",
@@ -2048,8 +2048,8 @@
 "lastmod": "2026-12-15"
 },
 "/mavericks/2026-27/": {
-"hash": "613474e7225ba65101ad6f625dca98423a18464c3f8a3c68a4939af49ee4f3fc",
-"lastmod": "2026-12-15"
+"hash": "19acb0c1d80b608f328dd3eb2763c3b09acd63760c91b8681c3c1b62f73af73a",
+"lastmod": "2026-12-16"
 },
 "/nets/": {
 "hash": "0011092249be9c2e8975e1e35bbcac438161e201d0b083e1c08a4ee1fa3d6d44",
@@ -2176,12 +2176,12 @@
 "lastmod": "2026-12-15"
 },
 "/nets/2026-27/": {
-"hash": "f696770689f10c83d1ed0de79325a4ef16ee4f163092d9c2daa3c8558573ab80",
-"lastmod": "2026-12-15"
+"hash": "ad57ac1e8a48747bdc52979e18e2b080faa9694e8aca5b421821571394ee706a",
+"lastmod": "2026-12-16"
 },
 "/nuggets/": {
-"hash": "ee64b10de0c1435bc64f48b7aaa14eff5d0a7154c706e815228b8eba92099484",
-"lastmod": "2026-12-15"
+"hash": "25bf2ba38fc9bca392aeb4b1bae7c6d2bb6844fbef5db2973993aea4f984e2d0",
+"lastmod": "2026-12-16"
 },
 "/nuggets/1996-97/": {
 "hash": "b240933803a099eeeabf7981a3bc74c9b4859202912ec41e00d41367c5da5017",
@@ -2304,8 +2304,8 @@
 "lastmod": "2026-12-15"
 },
 "/nuggets/2026-27/": {
-"hash": "7efc0dc408b5b33ffdb15d91ef76dba74f37fc49f74a6c07d750b9a099aa0bd4",
-"lastmod": "2026-12-15"
+"hash": "9e1e23fb66d45a6f162b0edc8a79a3befd4d7bc6d28d6a6f41376ea59243bd98",
+"lastmod": "2026-12-16"
 },
 "/pacers/": {
 "hash": "589cac0a6a7a5c8e9910c66a1bb8f970d4337026ff352880f70d4ce04cd7c327",
@@ -2432,8 +2432,8 @@
 "lastmod": "2026-12-15"
 },
 "/pacers/2026-27/": {
-"hash": "f0ca3fa255fd79d0c4738d3520c7644c5465e49328ad14f7e0005e06511d1bb5",
-"lastmod": "2026-12-15"
+"hash": "131c3632c0f8e402a4f4301a28d85b0ccedaab26e8a4f4796c30c5d7706af96e",
+"lastmod": "2026-12-16"
 },
 "/pelicans/": {
 "hash": "95292feb33e539b89b9d082ab0bb85b47dcbafab8ce03871c36f2637be8eabdf",
@@ -2536,8 +2536,8 @@
 "lastmod": "2026-12-15"
 },
 "/pelicans/2026-27/": {
-"hash": "3ca5a032861f07519219ec470cc61ab46aa742b8e7509d9bbf8da01c996dce77",
-"lastmod": "2026-12-15"
+"hash": "d0fa819086aa6fccb41ff99e83d9767ef653c3ccdc4b8a9bd454f498f29134f9",
+"lastmod": "2026-12-16"
 },
 "/pistons/": {
 "hash": "bece7285fb9c1a86324d8a78b3b15bfa3954dc184c6c7cd460c0acc4907a033c",
@@ -2664,16 +2664,16 @@
 "lastmod": "2026-12-15"
 },
 "/pistons/2026-27/": {
-"hash": "8f68343cbde195297e46b43470f36d5c5ec059cea62dbf31929f20c47658f584",
-"lastmod": "2026-12-15"
+"hash": "e9fc0e31b15cb69740f1aaeef32ae0a79dc634ff0de5af84efe8da5b65551209",
+"lastmod": "2026-12-16"
 },
 "/player/aaron-brooks-201166/": {
 "hash": "cb07c422542e19ceef00a422f6373dca3b3d51f718dbb26a7d36f29b84cda29d",
 "lastmod": "2026-12-15"
 },
 "/player/aaron-gordon-203932/": {
-"hash": "be908811e805d68d160c9428bc2e703115bba3d915fc487c0e18ffa1987ce467",
-"lastmod": "2026-12-15"
+"hash": "1c66fc9de9810136758ed3c3e7aa44476dd5fd0b88399dca7fc9cc88b265f550",
+"lastmod": "2026-12-16"
 },
 "/player/aaron-mckie-243/": {
 "hash": "89cd53f8f9422d5482bafdecd3c8df5097008dd72c9cd77638059075d2e14e21",
@@ -3152,8 +3152,8 @@
 "lastmod": "2026-12-15"
 },
 "/player/demar-derozan-201942/": {
-"hash": "fa7d1ed8a980c202b642d8eff4a4b4dcbad929a7331746e006fe6f4c8b313da4",
-"lastmod": "2026-12-15"
+"hash": "5b767cbe5e1133b77dad3fa008cede7e19fd731097ca4f964721d6b9539608ad",
+"lastmod": "2026-12-16"
 },
 "/player/demarcus-cousins-202326/": {
 "hash": "c2827ae6e0f2c0b4d0dccc507edcd9e7cc1868f07b21203a302599f7d893787a",
@@ -3162,6 +3162,10 @@
 "/player/demarre-carroll-201960/": {
 "hash": "a092c159a2e3ccaf520750d06a4d4defa82e2b265baa85d01fdd1544ba898ec1",
 "lastmod": "2026-12-15"
+},
+"/player/deni-avdija-1630166/": {
+"hash": "e02878c614c7b6080a879de6aa56e4a134e7f0ad64d9330f0897b6eb6f87b1e3",
+"lastmod": "2026-12-16"
 },
 "/player/dennis-schroder-203471/": {
 "hash": "09c25d1f9373314ab8b8b08851e47e2bcc1aaf8fe0bdd9fd0573e913d960aee5",
@@ -3232,8 +3236,8 @@
 "lastmod": "2026-12-15"
 },
 "/player/donovan-mitchell-1628378/": {
-"hash": "cc3370bdfa325dc2d2918cc0bd373d04eaf86f6113988498bfddaf24ad0cf4a2",
-"lastmod": "2026-12-15"
+"hash": "d5c1c2d12d710ee9504a8c39c6a9d45429eac6df924a06116ebdafe6a57d6e5a",
+"lastmod": "2026-12-16"
 },
 "/player/donte-divincenzo-1628978/": {
 "hash": "33942ca1849e50baa2f0ca8dccc4bbb3c0befcf5ddad1518ab319a7759bd3849",
@@ -3432,12 +3436,8 @@
 "lastmod": "2026-12-15"
 },
 "/player/harrison-barnes-203084/": {
-"hash": "f5e0d325bede0847a2eb33ee0820046f448be5d6b11412bdaee541290b8479ac",
-"lastmod": "2026-12-15"
-},
-"/player/hassan-whiteside-202355/": {
-"hash": "c3e995fcc36a335456f288663b4f887e433813b6b8252334af230cdf27da7df0",
-"lastmod": "2026-12-15"
+"hash": "9c02a49dfb22ca871b7f13a66a7df56f8b8a00ec31c095a5641dfb08da5727b9",
+"lastmod": "2026-12-16"
 },
 "/player/hedo-turkoglu-2045/": {
 "hash": "764a59d991ceaf9c3b867303899382b212698a65013e1be3675754d9a70deae3",
@@ -3504,16 +3504,16 @@
 "lastmod": "2026-12-15"
 },
 "/player/jamal-murray-1627750/": {
-"hash": "0abe7c952d1c38d08af0b931a0d3bd4e8fed882426cb57a803e4b22db3342840",
-"lastmod": "2026-12-15"
+"hash": "2e8de565ccbfaafa8ad23ba10dba0ed9867d2c57757519acc3035f557122d4d4",
+"lastmod": "2026-12-16"
 },
 "/player/jameer-nelson-2749/": {
 "hash": "0b38d74041e45430fd406ebb50dcb9bfbe080ac707a212e8af8ed472b11242cf",
 "lastmod": "2026-12-15"
 },
 "/player/james-harden-201935/": {
-"hash": "755a45cf5b35eeffd867d11f6df9ccdbbac9fbae942f4cb14ffbac7d657f6e63",
-"lastmod": "2026-12-15"
+"hash": "8f097deade6c1fc2205f6e1c64785dff9b6b844b48cc533de4e4baee496d4ce6",
+"lastmod": "2026-12-16"
 },
 "/player/james-johnson-201949/": {
 "hash": "0ec8fd61acb7779bb24a2395682f150cc84abfedaa14e26f3a8367b35d9c893a",
@@ -3536,8 +3536,8 @@
 "lastmod": "2026-12-15"
 },
 "/player/jarrett-allen-1628386/": {
-"hash": "c552c4df3a7a54c6d8c76ddce21fd8c4be99ce7efb6a6318c1468f4c13e4a050",
-"lastmod": "2026-12-15"
+"hash": "8a46588cdc9981c0d1cecbf0ae15e49945693d9e56cebb4adfdd51145f9b8286",
+"lastmod": "2026-12-16"
 },
 "/player/jarrett-jack-101127/": {
 "hash": "e611696632b855bbd892405291666ce9461e6d51b2fe1a306d1c8f270acbd358",
@@ -4132,8 +4132,8 @@
 "lastmod": "2026-12-15"
 },
 "/player/nikola-jokic-203999/": {
-"hash": "4f4eaf2c9269f91ee8c49ed0203e35c68194a5e12408cfa3dee8efbd16730309",
-"lastmod": "2026-12-15"
+"hash": "e8e5af2e72cdb5bcf4020d74b87b233f69da181bad86781010081b6ddb730820",
+"lastmod": "2026-12-16"
 },
 "/player/nikola-vucevic-202696/": {
 "hash": "f51ee27d557e00eab2f4244c8cea02755afd5744a8ebb027d0462a74d1761853",
@@ -4504,8 +4504,8 @@
 "lastmod": "2026-12-15"
 },
 "/player/tobias-harris-202699/": {
-"hash": "c61ff6f2dc25bb9b7b157ae73940f455758e346b6bf83242c3cee1dfc81ae4ab",
-"lastmod": "2026-12-15"
+"hash": "2ba4eba68cb1e029c61ff2b09bd1a270969e7ba7102d900b4df9ef701c172300",
+"lastmod": "2026-12-16"
 },
 "/player/toni-kukoc-389/": {
 "hash": "0a3021ad2acf792c336cf9a787940ecda19a325b3a78098a18851593a39bb25b",
@@ -4796,8 +4796,8 @@
 "lastmod": "2026-12-15"
 },
 "/raptors/2026-27/": {
-"hash": "3c1b5b3795d22d069e65ff17ad40bf1925b6c13d0970577e549fc6244c5db4b7",
-"lastmod": "2026-12-15"
+"hash": "6945005d4de8e2f2af76eae2fb44cfabdbc1349432c19ba41c7e90ff22717135",
+"lastmod": "2026-12-16"
 },
 "/rockets/": {
 "hash": "0c0fde775c30dbdf5cec2abe83c8d36f447138231876525f98cd68a6711e580e",
@@ -4924,8 +4924,8 @@
 "lastmod": "2026-12-15"
 },
 "/rockets/2026-27/": {
-"hash": "bcf2fac07140528a9004076c645cbf4b6a68f019bc19a7f8f0900fcd27a3ba4a",
-"lastmod": "2026-12-15"
+"hash": "2e67651a6e7c4e2b00f8c344c4c69ebb64e79f4ae90cc30fb68a1681817eb150",
+"lastmod": "2026-12-16"
 },
 "/season/1996-97/": {
 "hash": "b4591526e13f0138a92d5a37bcae244f639f055098fb7cbdd29d1d9d3f8a54a2",
@@ -5048,12 +5048,12 @@
 "lastmod": "2026-12-15"
 },
 "/season/2026-27/": {
-"hash": "97ccc5752afca35d08fad622e06f56f009b1960be66982df2637231edaaa7f31",
-"lastmod": "2026-12-15"
+"hash": "670c9e53338027250cf748855f6081730c46f363f28d52d596b587c48f6faf1c",
+"lastmod": "2026-12-16"
 },
 "/spurs/": {
-"hash": "10a9cd40c62bba6e68d01036fb32f5855ecc29b7eb16b5ddc42d9d1bee2b0400",
-"lastmod": "2026-12-15"
+"hash": "79c0cfff18303f70bc1dd84849f29e2e3aa3541eb4e19191b3f50c96b0a4d6c0",
+"lastmod": "2026-12-16"
 },
 "/spurs/1996-97/": {
 "hash": "fd31b7fd05332664ad72dd5df4a01e2a09116ad47fa549d1af9f7dfea79fbec7",
@@ -5176,8 +5176,8 @@
 "lastmod": "2026-12-15"
 },
 "/spurs/2026-27/": {
-"hash": "b81f299729d6a6a2e1c24dcb88b42fe363b2a47b7b6e15bb533febc95b72113d",
-"lastmod": "2026-12-15"
+"hash": "f406b99d17cd99c0e63e343b13249390724da91fbc622a5aff78ff6588e03089",
+"lastmod": "2026-12-16"
 },
 "/suns/": {
 "hash": "19e3d583f4bf9821d291fadeeb4c058ffd300cb2220e118323e097c711643800",
@@ -5304,8 +5304,8 @@
 "lastmod": "2026-12-15"
 },
 "/suns/2026-27/": {
-"hash": "35832a81d7f0eb5b491c18b1c3a03419c5f221cffb7f091d61c517c829fccb5e",
-"lastmod": "2026-12-15"
+"hash": "d934be97cd439f8b02b71b5e3c13778fa20a70e2b54caef46c772185a3d3b094",
+"lastmod": "2026-12-16"
 },
 "/thunder/": {
 "hash": "fcf8e0efc6f4ce0c56df0a4edb9cda8fb7a23aa6123636d23939db97ceba5d7e",
@@ -5432,8 +5432,8 @@
 "lastmod": "2026-12-15"
 },
 "/thunder/2026-27/": {
-"hash": "ead6e0d6b5d78f599748b07221aee45857b9a41b7f6d39e5ab4f154743ea674e",
-"lastmod": "2026-12-15"
+"hash": "18a7134f03525e9d0f7f24f4c236f2f000748f3d5942d7392daeb3d4fd567548",
+"lastmod": "2026-12-16"
 },
 "/timberwolves/": {
 "hash": "f2d2c324226c948694e7833002f23776df00f2442d60dd45cb112c35cbbc10d7",
@@ -5560,12 +5560,12 @@
 "lastmod": "2026-12-15"
 },
 "/timberwolves/2026-27/": {
-"hash": "3a542064999470637a277283c0cedf635d29b179d6c9d13f49bcf1d156ebc2ba",
-"lastmod": "2026-12-15"
+"hash": "86319f777a0d6c8fac7eea8a820f54bebc0adb2e8e86e2248123877483496510",
+"lastmod": "2026-12-16"
 },
 "/trail-blazers/": {
-"hash": "9713f71f5e21a5dfa710c9e86bf648265875706eb2e2c36b1c82f431b27240c4",
-"lastmod": "2026-12-15"
+"hash": "110ed54fcc2aef1af6d50842d0e49261e0a0f5b27edf2981abc115841cfabbb8",
+"lastmod": "2026-12-16"
 },
 "/trail-blazers/1996-97/": {
 "hash": "5056ab8c8aea6a9bc8dbfd2b1227c6ca56e2888c214f3c943aae143917f5711b",
@@ -5688,8 +5688,8 @@
 "lastmod": "2026-12-15"
 },
 "/trail-blazers/2026-27/": {
-"hash": "4e5a5b982e2aceff7796b07590157b29c838921bfa79e61a73c1c6a2c15b325d",
-"lastmod": "2026-12-15"
+"hash": "67c577165d5aae1554ae3db0874b93640da6487d1686c3e36b582d9ac78118a8",
+"lastmod": "2026-12-16"
 },
 "/warriors/": {
 "hash": "7a7c2fe5e24804c6d5238cfe2c7701d452223952926132bc4cd1bd5e574cd8d2",
@@ -5816,8 +5816,8 @@
 "lastmod": "2026-12-15"
 },
 "/warriors/2026-27/": {
-"hash": "7a5bb57c5bdf81fc66771f3cf737951f1d3c349c78e43abf8101ac60272c66f1",
-"lastmod": "2026-12-15"
+"hash": "23f2698e75e80cbae297ff080d769493171ebf22fd4c5b3dfe377e36efdbba67",
+"lastmod": "2026-12-16"
 },
 "/wizards/": {
 "hash": "2f1fe6129fa475da304db68e1d69c0c8ab23475e1338c4930b7bbf03c74f9bd0",
@@ -5944,7 +5944,7 @@
 "lastmod": "2026-12-15"
 },
 "/wizards/2026-27/": {
-"hash": "49f8561ef4d7e83d3888a8659f0f8d13965ab354bce3364f8e3549dbfee565e3",
-"lastmod": "2026-12-15"
+"hash": "329e91e75b7fc21220ce6574e5e0d422468ed4b71c5d7580835bd3e9dbb2de93",
+"lastmod": "2026-12-16"
 }
 }
