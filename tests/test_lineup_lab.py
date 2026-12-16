@@ -219,8 +219,10 @@ class Site(unittest.TestCase):
     def setUpClass(cls):
         # headshot-test/ is a temporary noindex page for picking a portrait
         # style; it is not part of the section and not in the sitemap.
+        # passing/ has its own sitemap and tests (tests/test_passing.py).
         cls.pages = sorted(p for p in glob.glob(os.path.join(DOCS, '**', 'index.html'), recursive=True)
-                           if os.sep + 'headshot-test' + os.sep not in p)
+                           if os.sep + 'headshot-test' + os.sep not in p
+                           and not p.startswith(os.path.join(DOCS, 'passing') + os.sep))
         with open(os.path.join(DOCS, 'sitemap.xml')) as f:
             cls.sitemap = f.read()
 

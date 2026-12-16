@@ -74,6 +74,19 @@ jobs:
       - name: Build
         run: python build/lineup_lab_build.py
 
+      # Passing section (/lineups/passing/): same source's play-by-play, every
+      # assisted basket. Finished seasons are kept in data/passing and never
+      # re-fetched; the season in progress is refreshed, plus its shot spots
+      # from HoopsMatic's own shot charts and which Teammates Score,
+      # Head-to-Head and roster entries exist on hoopsmatic.com. A failure here
+      # keeps the previous passing data and never blocks the lineup update.
+      - name: Passing download
+        continue-on-error: true
+        run: python build/passing_update.py
+
+      - name: Passing build
+        run: python build/passing_build.py
+
       - name: Site tests
         run: python -m unittest discover -s tests -v
 
