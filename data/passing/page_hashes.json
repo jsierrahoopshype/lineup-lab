@@ -1,0 +1,1330 @@
+{
+"/": {
+"hash": "11b524721795652b367e43a70fb415705c1326fa6c8a57a092a08d6d962cae42",
+"lastmod": "2026-12-16"
+},
+"/all-time/": {
+"hash": "e4e132c364833ce4a266faf5cc8f8967893713ca5585098c424e89bfc890f7e1",
+"lastmod": "2026-12-16"
+},
+"/duo/aaron-gordon-203932-to-nikola-vucevic-202696/": {
+"hash": "55c6c2f19f37e44ea63088aaba5cd9ea92db85bd026cc6f945ae1ec695e2d861",
+"lastmod": "2026-12-16"
+},
+"/duo/aaron-mckie-243-to-allen-iverson-947/": {
+"hash": "ff58cb402a0550f492b26e9c8e26303e72ebf5a238c1fc7e9b1af504a92555f3",
+"lastmod": "2026-12-16"
+},
+"/duo/al-horford-201143-to-jaylen-brown-1627759/": {
+"hash": "0714ba443c62f3f35921ad5550cd9a9c4e04472343b809f55fcdc01a19c21880",
+"lastmod": "2026-12-16"
+},
+"/duo/alperen-sengun-1630578-to-amen-thompson-1641708/": {
+"hash": "cc446be4ecff4492284db87c2ea8f54f63088f450fdd35d477419b1a422739f4",
+"lastmod": "2026-12-16"
+},
+"/duo/alperen-sengun-1630578-to-jabari-smith-jr-1631095/": {
+"hash": "729b8c2e27e4213a47cbc6d944e6974fa7a52f3262bebbecb46015a58fd754b2",
+"lastmod": "2026-12-16"
+},
+"/duo/alperen-sengun-1630578-to-kevin-durant-201142/": {
+"hash": "a67ae040db3f2e130096aae485e822d09df05f04f97247203aa2bb0bea4e114d",
+"lastmod": "2026-12-16"
+},
+"/duo/alvin-williams-1541-to-vince-carter-1713/": {
+"hash": "8c9db071b09db2e07d501b45278deacefcd3813d2fefc81220c7e299ff32344c",
+"lastmod": "2026-12-16"
+},
+"/duo/andre-iguodala-2738-to-stephen-curry-201939/": {
+"hash": "055321bada150206b00d4d014ce040590cb978ddb9ea8656142d10a08ca3c1c8",
+"lastmod": "2026-12-16"
+},
+"/duo/andre-miller-1889-to-andre-iguodala-2738/": {
+"hash": "c9191c1f76f8676f27638630553986dcb94ed76088186a4290e3d4663812f191",
+"lastmod": "2026-12-16"
+},
+"/duo/andre-miller-1889-to-carmelo-anthony-2546/": {
+"hash": "15726af1b6e0d38105a5667d60013c9ff856c156a0a86ff7aa6e97a742a3b6f4",
+"lastmod": "2026-12-16"
+},
+"/duo/andre-miller-1889-to-lamond-murray-441/": {
+"hash": "a5a0351b2335221bba0c866227b885c68450dcabd799367d3799c4fe42b6ebd8",
+"lastmod": "2026-12-16"
+},
+"/duo/andre-miller-1889-to-wesley-person-445/": {
+"hash": "1ed7efc3f8c02ce12b89e0e058ba245f2fc5bd8a7c9ef17928c5ec097bca0ce2",
+"lastmod": "2026-12-16"
+},
+"/duo/andrew-nembhard-1629614-to-pascal-siakam-1627783/": {
+"hash": "6b890cbb9bc1c543d01fff0aaff0c8e0c18b0f5dec50bd0c11862500708ac7f2",
+"lastmod": "2026-12-16"
+},
+"/duo/anthony-black-1641710-to-franz-wagner-1630532/": {
+"hash": "4e423348feac723e250696dbe274278ebf38b0fb2c3bf8d85c062084de9e7993",
+"lastmod": "2026-12-16"
+},
+"/duo/anthony-peeler-324-to-kevin-garnett-708/": {
+"hash": "8bf6bfcb3224231e7f7013594c7ced8de0f88491d332530b6f25870fc08696d0",
+"lastmod": "2026-12-16"
+},
+"/duo/antoine-walker-952-to-paul-pierce-1718/": {
+"hash": "78edd2444ec2d37b121d4be5c1395e40782dae5cd7e73184694544e560f6d1fe",
+"lastmod": "2026-12-16"
+},
+"/duo/austin-reaves-1630559-to-lebron-james-2544/": {
+"hash": "03defbd0957afe7dcaeddd971f6ac72dee7098411ca64966cee2dd788b77bbcd",
+"lastmod": "2026-12-16"
+},
+"/duo/avery-johnson-422-to-david-robinson-764/": {
+"hash": "f0337aaa872e3be13b161303a03614641401e6563d94aaac12e0d43b58fb77c3",
+"lastmod": "2026-12-16"
+},
+"/duo/avery-johnson-422-to-tim-duncan-1495/": {
+"hash": "89f5c092e987cbee40cf8243666986cc51902165fa02bc4af937267e4e1b7c89",
+"lastmod": "2026-12-16"
+},
+"/duo/ayo-dosunmu-1630245-to-nikola-vucevic-202696/": {
+"hash": "252a5a46443c7f49de708bedff7396c285ff367c5d46c1f66115cb5acc4f06a5",
+"lastmod": "2026-12-16"
+},
+"/duo/bam-adebayo-1628389-to-duncan-robinson-1629130/": {
+"hash": "d14aa831215b35e19310a3e3f93d52eab4b60fd6a6cd2d5f0b0c0dd53100d671",
+"lastmod": "2026-12-16"
+},
+"/duo/baron-davis-1884-to-david-wesley-133/": {
+"hash": "511d71450ec6c43690b786702893157e21f2527fc2a1ab6fd375d48c28ca8565",
+"lastmod": "2026-12-16"
+},
+"/duo/baron-davis-1884-to-jamal-mashburn-469/": {
+"hash": "d259a7c173eebad4d56efe059c67c57136cf5f62b5ad1e70c656b2f19f819d7e",
+"lastmod": "2026-12-16"
+},
+"/duo/blake-griffin-201933-to-deandre-jordan-201599/": {
+"hash": "897c715ed7a1e1ef5144895a179efbb16c3d990a7bbee892b4193bd821b2cd3e",
+"lastmod": "2026-12-16"
+},
+"/duo/brandin-podziemski-1641764-to-yaxel-lendeborg-1642865/": {
+"hash": "75774c040966cbf47f567bd66141d76e5af1f5173dee4bc9b18a20a5da577f0d",
+"lastmod": "2026-12-16"
+},
+"/duo/brandon-roy-200750-to-lamarcus-aldridge-200746/": {
+"hash": "4b0b609c33c8d45b9c0df3fec343970adbb785abb04e5b72f78586b187daf5a5",
+"lastmod": "2026-12-16"
+},
+"/duo/brent-barry-699-to-rashard-lewis-1740/": {
+"hash": "0def594de2c43ba9ffe38201d4bcc8158eede1d48f9754b4979a141a914aa8e9",
+"lastmod": "2026-12-16"
+},
+"/duo/bryon-russell-935-to-karl-malone-252/": {
+"hash": "0414411b3e826a0ddc49606784137b7fba865a727fd9a5525d88e9e4b6021bdd",
+"lastmod": "2026-12-16"
+},
+"/duo/cade-cunningham-1630595-to-jalen-duren-1631105/": {
+"hash": "6ed1767de5806fc0e898da236572df62eab754c24808b6cb2205469ca17f379e",
+"lastmod": "2026-12-16"
+},
+"/duo/carmelo-anthony-2546-to-kenyon-martin-2030/": {
+"hash": "7100759338f0f6c194165d7e536823f2d8c0775cba66ede44e8edc7074f1b0cc",
+"lastmod": "2026-12-16"
+},
+"/duo/carmelo-anthony-2546-to-nene-2403/": {
+"hash": "9f22123bbd18b2a741cc39a7e9bfec6045e4e43f5e1bf51726284ff1ee145c7c",
+"lastmod": "2026-12-16"
+},
+"/duo/charlie-ward-369-to-allan-houston-275/": {
+"hash": "7634b7ece098d936b353eddd2e306d00c544f604e92a10b774d9a3f8c69c7a28",
+"lastmod": "2026-12-16"
+},
+"/duo/chauncey-billups-1497-to-rasheed-wallace-739/": {
+"hash": "2bc266ee76fca37267805637e3f438a29b2995e62d73c8606b174f75a732ac51",
+"lastmod": "2026-12-16"
+},
+"/duo/chauncey-billups-1497-to-richard-hamilton-1888/": {
+"hash": "b3b623e2f17cea24655d12068801cd53722d6e0ffbe5169276ef1698b4f45ef3",
+"lastmod": "2026-12-16"
+},
+"/duo/chauncey-billups-1497-to-tayshaun-prince-2419/": {
+"hash": "062b7dcbbb2ca8b3eaabfe6b30c0e1d2209fef8681439e3c61542c871012da7f",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-paul-101108-to-blake-griffin-201933/": {
+"hash": "9b348154a45cfa117b4908d5fcb55efbb00f3c245ccc1ec955ac2d5ae66da79e",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-paul-101108-to-david-west-2561/": {
+"hash": "2cac158b2057cc5a788a8b358d35ed8c932fbed8ce1160661ba66b1f5bb800bf",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-paul-101108-to-deandre-ayton-1629028/": {
+"hash": "9bc78eb4633b375717d02a9e7ca892b744c301c8f2952bb4f0681386bf9c2a2f",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-paul-101108-to-deandre-jordan-201599/": {
+"hash": "28bdc30c50c287e6ed0dc922e2575c831a0a66adc5cfdac9518859a6ff67765a",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-paul-101108-to-jj-redick-200755/": {
+"hash": "81319b1ffa34dc28705089785d457e3fb05c84d2ff40adab2faaf92436718ff1",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-paul-101108-to-peja-stojakovic-978/": {
+"hash": "b9879237ae6bfad80fa5b18fb61b91b0ea77ce74d27cb6f6773b29c4f00f0045",
+"lastmod": "2026-12-16"
+},
+"/duo/chris-webber-185-to-peja-stojakovic-978/": {
+"hash": "19628d6621c66192728155f86af7267df79b6d9d13575f628ce62049546e24d1",
+"lastmod": "2026-12-16"
+},
+"/duo/coby-white-1629632-to-nikola-vucevic-202696/": {
+"hash": "b52fe5ad96468d6775b65272d44781dfaafb907fbe1ae4ca9ae390453a3454c4",
+"lastmod": "2026-12-16"
+},
+"/duo/cooper-flagg-1642843-to-daniel-gafford-1629655/": {
+"hash": "7446da99c287fe08ee93de1aef0a6294e45312b1a09bce074d922e2cd874ec0d",
+"lastmod": "2026-12-16"
+},
+"/duo/damian-lillard-203081-to-cj-mccollum-203468/": {
+"hash": "463f8bdf2537e70a12d46321d37318bf67a8a3474c665469ad36d0072f0e3d31",
+"lastmod": "2026-12-16"
+},
+"/duo/damian-lillard-203081-to-jusuf-nurkic-203994/": {
+"hash": "19525a7a1e6e72be31cc94f4898bf2e13708d489ac881cc36abff24a1e06fec6",
+"lastmod": "2026-12-16"
+},
+"/duo/damian-lillard-203081-to-lamarcus-aldridge-200746/": {
+"hash": "dd47599c6f98cf62b25976ed1535122aa9fb660ad47d7f0737e2709a71004ed7",
+"lastmod": "2026-12-16"
+},
+"/duo/damian-lillard-203081-to-nicolas-batum-201587/": {
+"hash": "a0c0814f1f52fb8e6d8521f6936e3d97268ddeffca3b7ece688102bce61432fc",
+"lastmod": "2026-12-16"
+},
+"/duo/damon-stoudamire-757-to-rasheed-wallace-739/": {
+"hash": "b9a978a24e69bb8628870506295533955b060506d1a160711225a4616c60cc67",
+"lastmod": "2026-12-16"
+},
+"/duo/darius-acuff-jr-1643411-to-de-andre-hunter-1629631/": {
+"hash": "3af156ddfaf74c844e8550c3fc4bda91625d9c21c57a41afa70e28ebeeae88b6",
+"lastmod": "2026-12-16"
+},
+"/duo/darius-garland-1629636-to-brook-lopez-201572/": {
+"hash": "c5c84986209cd202eaa3ba7777e4d6361fa3dbc4899c9b6884eb0b84fbec82fe",
+"lastmod": "2026-12-16"
+},
+"/duo/darius-garland-1629636-to-derrick-jones-jr-1627884/": {
+"hash": "253a1f991c779d544b32ea7163eec5e7cfaf3df28f4c2c82999825c48bbbb0ea",
+"lastmod": "2026-12-16"
+},
+"/duo/darius-garland-1629636-to-evan-mobley-1630596/": {
+"hash": "326d3146a00f9655a4e433b6a750a364c04ab24a8b8a432867c6b71a1e45cc2a",
+"lastmod": "2026-12-16"
+},
+"/duo/darius-garland-1629636-to-jarrett-allen-1628386/": {
+"hash": "21b66dea03621f7c7e675e8b8b28919cb863f6ab190403fc57ac05817dd9243e",
+"lastmod": "2026-12-16"
+},
+"/duo/darrell-armstrong-353-to-tracy-mcgrady-1503/": {
+"hash": "c175eed3a15dede113df68c57229e740e6175cfe81fba2da8635484583c3aa12",
+"lastmod": "2026-12-16"
+},
+"/duo/davion-mitchell-1630558-to-bam-adebayo-1628389/": {
+"hash": "6592dc342029240d83cbc1e823dc88654361d6a4cc67d8f88767aa37b766f9f8",
+"lastmod": "2026-12-16"
+},
+"/duo/davion-mitchell-1630558-to-giannis-antetokounmpo-203507/": {
+"hash": "f68a2f1dbc68827a7ebf22f0198f2c5a7c107f8365620072d22f2337066c371b",
+"lastmod": "2026-12-16"
+},
+"/duo/davion-mitchell-1630558-to-klay-thompson-202691/": {
+"hash": "824649bf5aae88546cee17e1aca97616b008a920095c7a2bebd566e7f59673f0",
+"lastmod": "2026-12-16"
+},
+"/duo/de-aaron-fox-1628368-to-buddy-hield-1627741/": {
+"hash": "cffbebbac7d498868e8a9322499917e21ccf6b0575261554dadbc80f37fe7713",
+"lastmod": "2026-12-16"
+},
+"/duo/de-aaron-fox-1628368-to-harrison-barnes-203084/": {
+"hash": "9498a9ea020ae61f7ea71889349f20ab251727202d344bd623f4996a14a0e5a6",
+"lastmod": "2026-12-16"
+},
+"/duo/de-aaron-fox-1628368-to-victor-wembanyama-1641705/": {
+"hash": "002d967bad021ea0072e6208c8961414f5ed97607458c10f496a510b5811daa9",
+"lastmod": "2026-12-16"
+},
+"/duo/deni-avdija-1630166-to-donovan-clingan-1642270/": {
+"hash": "03210a2e7e3c4e7779ba1c5cedb1dfaa3788a670b112ee27d779d733eb7e8703",
+"lastmod": "2026-12-16"
+},
+"/duo/deni-avdija-1630166-to-toumani-camara-1641739/": {
+"hash": "3838784d86c255704472af32b80095d58dfe06de79f8caf4133cdde3f86fc432",
+"lastmod": "2026-12-16"
+},
+"/duo/derek-fisher-965-to-kobe-bryant-977/": {
+"hash": "1afb991e63c12d06c24766a47767ef208184de64465b602241bdc94aebb21d78",
+"lastmod": "2026-12-16"
+},
+"/duo/derek-fisher-965-to-shaquille-o-neal-406/": {
+"hash": "e3ebd7b112a087e2d1899291350e83eac11f123823024f21f64c7a7d3baefda8",
+"lastmod": "2026-12-16"
+},
+"/duo/deron-williams-101114-to-andrei-kirilenko-1905/": {
+"hash": "0509d8cff31994de3bd21259c6f9e05b405d2c9d31a1488d3b3f7f0ec24ef344",
+"lastmod": "2026-12-16"
+},
+"/duo/deron-williams-101114-to-brook-lopez-201572/": {
+"hash": "66a414086185d273bb943f18601e162bd6fed06ba5909478afb6542f75c1766c",
+"lastmod": "2026-12-16"
+},
+"/duo/deron-williams-101114-to-carlos-boozer-2430/": {
+"hash": "919073cd7b7ae214851794bb9c689d1a5d326dd02d04f3a888161c5c06cae366",
+"lastmod": "2026-12-16"
+},
+"/duo/deron-williams-101114-to-mehmet-okur-2246/": {
+"hash": "deaaa45a0392e85164b81d47440118c7f342cf559667c43e24a39d2016d5ea66",
+"lastmod": "2026-12-16"
+},
+"/duo/deron-williams-101114-to-paul-millsap-200794/": {
+"hash": "fb193367ce47b19455a537548b5d80933beb76d1e403007e5aba7d06b8b61ff3",
+"lastmod": "2026-12-16"
+},
+"/duo/derrick-rose-201565-to-luol-deng-2736/": {
+"hash": "4f9e18fdf3df91a8a11847a82d7172367856bc82d9c3834043fedc41f81bbce5",
+"lastmod": "2026-12-16"
+},
+"/duo/derrick-white-1628401-to-jaylen-brown-1627759/": {
+"hash": "f75e9add9a0e218fd6eccc6253542379e6cc5d6d3438a07e905c05dedbaba9e7",
+"lastmod": "2026-12-16"
+},
+"/duo/derrick-white-1628401-to-jayson-tatum-1628369/": {
+"hash": "f1ce30e66e17c55aedb31618fd3035154ed58a8f358aa385eda95ef32ed34bc6",
+"lastmod": "2026-12-16"
+},
+"/duo/derrick-white-1628401-to-paul-george-202331/": {
+"hash": "0f9543e20b06e9a40704f90757d54b58d8b5d66aae8518e22d06093843c60a82",
+"lastmod": "2026-12-16"
+},
+"/duo/devin-booker-1626164-to-deandre-ayton-1629028/": {
+"hash": "47f7ad1a4fd3fe962290b9d3f40424633e212198d5d8eebbeb2489da6c0433bb",
+"lastmod": "2026-12-16"
+},
+"/duo/devin-harris-2734-to-brook-lopez-201572/": {
+"hash": "b5d041084f6b08cfe56f6480713b8a77a1f9739f2b00031200be89635c13952e",
+"lastmod": "2026-12-16"
+},
+"/duo/devin-harris-2734-to-dirk-nowitzki-1717/": {
+"hash": "0cfdfecdb2b30315abba4a0744ca6f4c9f49ad3f6ddc0d3cfa3e2fabf8f33bd6",
+"lastmod": "2026-12-16"
+},
+"/duo/domantas-sabonis-1627734-to-darius-acuff-jr-1643411/": {
+"hash": "cae36f2ad3105b11a4d679d23fbd3506991efa9d15770be578704a4e3aa7b484",
+"lastmod": "2026-12-16"
+},
+"/duo/domantas-sabonis-1627734-to-de-aaron-fox-1628368/": {
+"hash": "87dd0789cf937f3b3bff3e84aa562ed7db5f52755aeb95fd23a528e5c1e7e152",
+"lastmod": "2026-12-16"
+},
+"/duo/domantas-sabonis-1627734-to-keegan-murray-1631099/": {
+"hash": "34feff42fc92010a4cdb10443121682984da5240e7fb4f32e298cb04efd892df",
+"lastmod": "2026-12-16"
+},
+"/duo/domantas-sabonis-1627734-to-kevin-huerter-1628989/": {
+"hash": "82f1e48ea7dca00c2be316e6a9316fe4b79dd3ed5a67053de2621e2deb19885f",
+"lastmod": "2026-12-16"
+},
+"/duo/doug-christie-57-to-chris-webber-185/": {
+"hash": "bb4bef2155c6be1fc490f343c5726418362876ad53269a88be0f8bd8d16d8210",
+"lastmod": "2026-12-16"
+},
+"/duo/doug-christie-57-to-peja-stojakovic-978/": {
+"hash": "7e736a64e2d70f4c460d4ebcc1326ac765c4221c1f76e17062d6ab30f8a0073e",
+"lastmod": "2026-12-16"
+},
+"/duo/draymond-green-203110-to-klay-thompson-202691/": {
+"hash": "04be2756a709f4435f3ae08019662ade59c5fa82bf85c65aa159306c096518b9",
+"lastmod": "2026-12-16"
+},
+"/duo/draymond-green-203110-to-stephen-curry-201939/": {
+"hash": "607aeda089dcb15050597099b41dc2b317a0cddc91982ce68e1ebb0c5a52a824",
+"lastmod": "2026-12-16"
+},
+"/duo/dwyane-wade-2548-to-chris-bosh-2547/": {
+"hash": "5f290dec2aafb37550c62e4a7c2e8e794b0abe76d7bfc7ca3e9a1aab1d8e48b3",
+"lastmod": "2026-12-16"
+},
+"/duo/dwyane-wade-2548-to-udonis-haslem-2617/": {
+"hash": "3bda920f437a9eb2e5ac8f5084c9bbf8911545a5f8f8d4a3be19cd6fcc4c65ae",
+"lastmod": "2026-12-16"
+},
+"/duo/dyson-daniels-1630700-to-jalen-johnson-1630552/": {
+"hash": "9c16e1fbfa944b3d6995da740daf4d724b3cc03bea572ca090c186d22876c25d",
+"lastmod": "2026-12-16"
+},
+"/duo/dyson-daniels-1630700-to-nickeil-alexander-walker-1629638/": {
+"hash": "98fde12258ad05af1708ea3735acf8c102f713b4048918c7c7405b2e182bac73",
+"lastmod": "2026-12-16"
+},
+"/duo/elfrid-payton-203901-to-nikola-vucevic-202696/": {
+"hash": "5a8aae3b4a1594d9da2c7eaf2d7bac924cdd52375b2b18d3c261a9be4ffde464",
+"lastmod": "2026-12-16"
+},
+"/duo/elton-brand-1882-to-corey-maggette-1894/": {
+"hash": "c640fc0aa85d015b1b4e5dcaaf0d9884a65e13db35b8048fc80332db0eda1255",
+"lastmod": "2026-12-16"
+},
+"/duo/eric-bledsoe-202339-to-giannis-antetokounmpo-203507/": {
+"hash": "c5f4df73140674dbcb4f9a109b641c42cc908fc17945f7017fb22790ff4abc73",
+"lastmod": "2026-12-16"
+},
+"/duo/eric-snow-727-to-aaron-mckie-243/": {
+"hash": "0cc4815f27235ba1edc1c746f81f45c15dbdc5767affcff0f7436d58d5601229",
+"lastmod": "2026-12-16"
+},
+"/duo/eric-snow-727-to-allen-iverson-947/": {
+"hash": "12219e3d78dbe8922e3fb819fd250c0509bb6b7510d1e823d9a630a409c379f9",
+"lastmod": "2026-12-16"
+},
+"/duo/evan-fournier-203095-to-nikola-vucevic-202696/": {
+"hash": "3b0731bf4c0f757140e1088b9800ebae732bd1fe501f059458265d83815a276a",
+"lastmod": "2026-12-16"
+},
+"/duo/franz-wagner-1630532-to-desmond-bane-1630217/": {
+"hash": "b4555567604576ade7c6ab1206cd4efc520f61348873f880f11a0f9d29ff9033",
+"lastmod": "2026-12-16"
+},
+"/duo/franz-wagner-1630532-to-wendell-carter-jr-1628976/": {
+"hash": "84b27f22751650d3d5b8a72fe1c43b52ee9c4817b0dc1d52d3ea52aa8abc513e",
+"lastmod": "2026-12-16"
+},
+"/duo/fred-vanvleet-1627832-to-alperen-sengun-1630578/": {
+"hash": "494b7f822ff8a98f88912f3a66432efacca414450abe30bcd8882607bb58191c",
+"lastmod": "2026-12-16"
+},
+"/duo/fred-vanvleet-1627832-to-pascal-siakam-1627783/": {
+"hash": "d6319601913861f9fa0b1bc65486cd188a00011b30f3b74d35ddd74a561f15e1",
+"lastmod": "2026-12-16"
+},
+"/duo/gary-payton-56-to-brent-barry-699/": {
+"hash": "a25fc3a18b20f226ab862350e3d469f2ff711a06268150f7a1a8aa6bd99f1bb0",
+"lastmod": "2026-12-16"
+},
+"/duo/gary-payton-56-to-detlef-schrempf-96/": {
+"hash": "d28b94cac620493b1b377aafebd81137ca1808bc4f86d396c384f9879d0ee665",
+"lastmod": "2026-12-16"
+},
+"/duo/gary-payton-56-to-hersey-hawkins-765/": {
+"hash": "5910de310e3e3d555befe68bd6245056f7382a780395a4759b4a6dcc3e8a2d51",
+"lastmod": "2026-12-16"
+},
+"/duo/gary-payton-56-to-rashard-lewis-1740/": {
+"hash": "978a6e30d19d21279307cdf10232d95ea2913295531d8c0df201ec989aa636a8",
+"lastmod": "2026-12-16"
+},
+"/duo/gary-payton-56-to-vin-baker-452/": {
+"hash": "eeb1bca69e0480bfda5f744be258287571c58cc0c23b4a4d1d0c341e2be0f1fe",
+"lastmod": "2026-12-16"
+},
+"/duo/giannis-antetokounmpo-203507-to-brook-lopez-201572/": {
+"hash": "5fbeb88e3c350f1fada92e700dccc7fe93fa02b93cbf55703df99153ebbf2d90",
+"lastmod": "2026-12-16"
+},
+"/duo/giannis-antetokounmpo-203507-to-klay-thompson-202691/": {
+"hash": "068a97cabe66736974b605e68a11fd7cb5c579f897d5a1bfd2bcff627a7d0fd5",
+"lastmod": "2026-12-16"
+},
+"/duo/gilbert-arenas-2240-to-antawn-jamison-1712/": {
+"hash": "2a87c3b4cea525b98d279ac589810c3419795deeee46ec95bf53d35587dde66d",
+"lastmod": "2026-12-16"
+},
+"/duo/gordon-hayward-202330-to-derrick-favors-202324/": {
+"hash": "94ef83739d92e7cc8830916a34d877a848c80a6e58d5feecc24c9d38802e21db",
+"lastmod": "2026-12-16"
+},
+"/duo/grant-hill-255-to-lindsey-hunter-283/": {
+"hash": "5503be69cefb4f159a29b96dad06a066247d3c02da2a91c30a9de4c3c9788d67",
+"lastmod": "2026-12-16"
+},
+"/duo/hedo-turkoglu-2045-to-dwight-howard-2730/": {
+"hash": "beff0d4e7112cb1d01dacadccce4f06b3c005661a95d6bdb7539c91865165377",
+"lastmod": "2026-12-16"
+},
+"/duo/immanuel-quickley-1630193-to-scottie-barnes-1630567/": {
+"hash": "d1bba463b640754a3d4df5a1e333549e8d1a65f0502315c5925bcd583b37cdc5",
+"lastmod": "2026-12-16"
+},
+"/duo/j-j-barea-200826-to-dirk-nowitzki-1717/": {
+"hash": "61c3fb2f7f26578cc3da80e8ffb51ba11b456a253011d9516dc741776445d945",
+"lastmod": "2026-12-16"
+},
+"/duo/jaden-mcdaniels-1630183-to-ayo-dosunmu-1630245/": {
+"hash": "da436ada39881406166dd6ffe5f84a15a58cafa1b0df9d693f1487e0c3db6d88",
+"lastmod": "2026-12-16"
+},
+"/duo/jalen-brunson-1628973-to-josh-hart-1628404/": {
+"hash": "18b29b8dd448abc48cfc3ea32c809e68458a0e2dc3b37609f311281e8c60d787",
+"lastmod": "2026-12-16"
+},
+"/duo/jalen-brunson-1628973-to-karl-anthony-towns-1626157/": {
+"hash": "ce5177d128eb89d119304699511cb32635e5dbe8aeaae1fd3774875e8d19b583",
+"lastmod": "2026-12-16"
+},
+"/duo/jalen-brunson-1628973-to-mikal-bridges-1628969/": {
+"hash": "c06ed2206876c4fa5fd333b7968b63f0853d722bd2cde67b4981d64ac393af72",
+"lastmod": "2026-12-16"
+},
+"/duo/jalen-green-1630224-to-alperen-sengun-1630578/": {
+"hash": "82f0c4a25cbf22e0f619386d12ac263f5445eb81df9b0f33d6d6b433cc51925f",
+"lastmod": "2026-12-16"
+},
+"/duo/jalen-johnson-1630552-to-nickeil-alexander-walker-1629638/": {
+"hash": "97eb7ad65a8a8a8cfc9beb8366a53420e5b4e8007bfb8ac25639176d3f2c33e9",
+"lastmod": "2026-12-16"
+},
+"/duo/jalen-johnson-1630552-to-onyeka-okongwu-1630168/": {
+"hash": "ab12a5e1145a334cea6ee695c7d09a0df39954395f16297ffe945a86a23b5c43",
+"lastmod": "2026-12-16"
+},
+"/duo/jamaal-tinsley-2224-to-jermaine-o-neal-979/": {
+"hash": "a66f4335d54830f1b289f300345749219b8cadb9ed34a7696f818dc492a3eee5",
+"lastmod": "2026-12-16"
+},
+"/duo/jamaal-tinsley-2224-to-reggie-miller-397/": {
+"hash": "ccfef19e9c8bf9e1e3acf2db375c20e1a2a9698b0ea447f739a468ea85c72222",
+"lastmod": "2026-12-16"
+},
+"/duo/jamal-mashburn-469-to-david-wesley-133/": {
+"hash": "36a1a01d60ff6f124c682e6adf0e61de29240d2006f18ac313975b9505692d47",
+"lastmod": "2026-12-16"
+},
+"/duo/jamal-murray-1627750-to-nikola-jokic-203999/": {
+"hash": "647c9fc316dc491b9ff1ded61c7e2b495fa54fdffbfbab46f1727ff3328504a1",
+"lastmod": "2026-12-16"
+},
+"/duo/jameer-nelson-2749-to-dwight-howard-2730/": {
+"hash": "ed534661ae565cc6dfd088cbc33eedcf39e7ef339810d2965cdd4f3ab7be8864",
+"lastmod": "2026-12-16"
+},
+"/duo/jameer-nelson-2749-to-hedo-turkoglu-2045/": {
+"hash": "092de4e04976ce2538bd1d985d25ce08a0ad58449905fb0493fb0e3389402753",
+"lastmod": "2026-12-16"
+},
+"/duo/james-harden-201935-to-clint-capela-203991/": {
+"hash": "2d3cf4d82cb73c3e282bdee9ffa5e7ac1f1318fd10bc9b7e13893efc9617c320",
+"lastmod": "2026-12-16"
+},
+"/duo/james-harden-201935-to-ivica-zubac-1627826/": {
+"hash": "a3c124e2262704881fd1814143c024e67de171f139a0c6ba9b8769d82af033eb",
+"lastmod": "2026-12-16"
+},
+"/duo/james-harden-201935-to-trevor-ariza-2772/": {
+"hash": "c01e55f075a9cf9405912cd9ab5cb54418f9305a9545f284e1137f04c866573f",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-clifford-robinson-361/": {
+"hash": "d5dec6eee5df40e222712c408d39d6bda1bfda9251474cb62ae5a72d58bf774e",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-dirk-nowitzki-1717/": {
+"hash": "602b5c76e7cf1c4db23d1701a182ff9a143b026e075692e1902b78da04c61b26",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-jason-terry-1891/": {
+"hash": "096b06c997963575becc08b276f53872b9d4c096c17c7586de0e617861232e4c",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-kenyon-martin-2030/": {
+"hash": "e04865bc312f5d1480f18142ed114bd5a5d4252be90487e714e779af0880caeb",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-kerry-kittles-954/": {
+"hash": "f4571800b16286d78c6c91328ce9154843b880de3879732f254b1465242d907a",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-rex-chapman-364/": {
+"hash": "42b5167f7523523b50f279d0c45eb43f24e3186f5b0a7d0cf8bc214c655540d8",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-richard-jefferson-2210/": {
+"hash": "4b2fb8ffda91c18a951d23598719dabf87039f08ca95974a365535f5409854ca",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-shawn-marion-1890/": {
+"hash": "b72ef4ab9c093706b6c38e7f785a70226cda39639f009705c384174c170da3e7",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-kidd-467-to-vince-carter-1713/": {
+"hash": "0e07b4b0be36385355405781820a4658e36bb406a16b02ef9a216064eabad21c",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-terry-1891-to-dirk-nowitzki-1717/": {
+"hash": "1923a05e46fe7e906392be17d8b9919308b7d210a93a2cf9f994e7cf5f2d9a65",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-terry-1891-to-shareef-abdur-rahim-949/": {
+"hash": "740afa0fc27041706f06a09cc732bc37758f9c2e1bae6b22be9a4d734861ece2",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-williams-1715-to-chris-webber-185/": {
+"hash": "6d719e7c110cecd6365c499d0350682987ff23d6a5b01566f19e0e66a74e84ee",
+"lastmod": "2026-12-16"
+},
+"/duo/jason-williams-1715-to-pau-gasol-2200/": {
+"hash": "adf0d2aad679851dac95e1b5270c406a9c40651521588194148973ab6b0baf6b",
+"lastmod": "2026-12-16"
+},
+"/duo/jayson-tatum-1628369-to-al-horford-201143/": {
+"hash": "cdf867fda23e49be565771393288596832487082516d1aff39a0b8f69eb5d07b",
+"lastmod": "2026-12-16"
+},
+"/duo/jayson-tatum-1628369-to-jaylen-brown-1627759/": {
+"hash": "8ec3e55434707951484cb4a56671c8486e5ec0e6972bfe532653a146b89acf4a",
+"lastmod": "2026-12-16"
+},
+"/duo/jeff-hornacek-204-to-karl-malone-252/": {
+"hash": "0a4e960356b9abdad244c7f1c224dc43607ca9d90ae3291b4720ec5a837e29b1",
+"lastmod": "2026-12-16"
+},
+"/duo/jeff-teague-201952-to-al-horford-201143/": {
+"hash": "91d48ac1d76774db0ed58d67481eeaecbf5a595a0a734a660d02fd9445ecb4c4",
+"lastmod": "2026-12-16"
+},
+"/duo/jeff-teague-201952-to-paul-millsap-200794/": {
+"hash": "7ba42efce876ee7b012fb7bf0efcfcba4f4993033acaa576c6dd0145166f7c85",
+"lastmod": "2026-12-16"
+},
+"/duo/jeremiah-fears-1642847-to-zion-williamson-1629627/": {
+"hash": "d600a46e91bcc16ef049bb62304727d20e0481f9bbe45ef220e6883b4233ed8c",
+"lastmod": "2026-12-16"
+},
+"/duo/jimmy-butler-iii-202710-to-bam-adebayo-1628389/": {
+"hash": "6822b06dd019a485e794a9f693d40d1ad7a61751ab11c676f0128fa2410e269a",
+"lastmod": "2026-12-16"
+},
+"/duo/joe-ingles-204060-to-rudy-gobert-203497/": {
+"hash": "f2f2a62625f596e9d85854732dbb4ca2bd5e7b63fba5ea2f73a2096420c02a62",
+"lastmod": "2026-12-16"
+},
+"/duo/joe-johnson-2207-to-al-horford-201143/": {
+"hash": "891bd16146b6f0d1dbfb476bf7982bf8a4503231ee132ca571f05a5d0e32bffa",
+"lastmod": "2026-12-16"
+},
+"/duo/joe-johnson-2207-to-josh-smith-2746/": {
+"hash": "ef3bebe403175a45942eeeb7b3292a264bc7fda58840b7949c0b75f2065d3e81",
+"lastmod": "2026-12-16"
+},
+"/duo/joe-johnson-2207-to-marvin-williams-101107/": {
+"hash": "d845ae1829afe438985c6b33365269a1dd91f920f318c6e0f34a090c4a206691",
+"lastmod": "2026-12-16"
+},
+"/duo/joe-johnson-2207-to-mike-bibby-1710/": {
+"hash": "19e45e276cb51dc59e54d8acbe9f796b1c0599f5b73a9f851105d8970941176f",
+"lastmod": "2026-12-16"
+},
+"/duo/john-stockton-304-to-bryon-russell-935/": {
+"hash": "cd5b67ee59b916306f8a2e2744b7690876785da3ac3a575ccba9f11288bf8079",
+"lastmod": "2026-12-16"
+},
+"/duo/john-stockton-304-to-jeff-hornacek-204/": {
+"hash": "2bec365d4db999c901809bb543e680d085815eb03383cb97be5373a2edb60d59",
+"lastmod": "2026-12-16"
+},
+"/duo/john-stockton-304-to-karl-malone-252/": {
+"hash": "88cccedcf0f81ea15d311f6f9ae39e5bed244776ec82c0feabf0f1eac7be567e",
+"lastmod": "2026-12-16"
+},
+"/duo/john-wall-202322-to-bradley-beal-203078/": {
+"hash": "acb7365220aad3179bf856c6cc2d8b46bf687acd988248fa11ae4b298a81b107",
+"lastmod": "2026-12-16"
+},
+"/duo/john-wall-202322-to-marcin-gortat-101162/": {
+"hash": "ed505cd1cdf6ddbcc96bd5cf5379d782084b2917fc33af972159d56222f79166",
+"lastmod": "2026-12-16"
+},
+"/duo/john-wall-202322-to-otto-porter-jr-203490/": {
+"hash": "55043a0177590088d882a57c83ce03d96a5ba7c23b77b4a50ef07c8956f9055e",
+"lastmod": "2026-12-16"
+},
+"/duo/jose-calderon-101181-to-andrea-bargnani-200745/": {
+"hash": "371b83bda54e5cf8ca2622b1721c85d6f2d498d578a602ab7dcc958f5f87ed1e",
+"lastmod": "2026-12-16"
+},
+"/duo/jose-calderon-101181-to-chris-bosh-2547/": {
+"hash": "852c6107017352aa813bb5515eee5ba021b3453858cf3ed5cbae66d287c8458a",
+"lastmod": "2026-12-16"
+},
+"/duo/josh-giddey-1630581-to-jalen-smith-1630188/": {
+"hash": "e37f15278ea210456effb5d4897d8b41f2b2244eb510e6e320ba34a1aac8bde3",
+"lastmod": "2026-12-16"
+},
+"/duo/josh-giddey-1630581-to-matas-buzelis-1641824/": {
+"hash": "339ec401f07669c69f622390ddb47eb4c7439fb3a63a58c4f83bc6aaa30c3f76",
+"lastmod": "2026-12-16"
+},
+"/duo/josh-smith-2746-to-al-horford-201143/": {
+"hash": "9b0077085965a86307c422af8214667c98def4b817293b5ceba823dbef7a8ef7",
+"lastmod": "2026-12-16"
+},
+"/duo/jrue-holiday-201950-to-anthony-davis-203076/": {
+"hash": "d71865df1d485da3c6244ca30c7260320e9a84d5fa5d9a6fa7cf6d1b589a1b4a",
+"lastmod": "2026-12-16"
+},
+"/duo/julius-randle-203944-to-rj-barrett-1629628/": {
+"hash": "d13f9cc791f36bdc18905c037f5eb42f62fe8d9cca56a20ec5ba79f30cb45929",
+"lastmod": "2026-12-16"
+},
+"/duo/karl-anthony-towns-1626157-to-andrew-wiggins-203952/": {
+"hash": "75235e6d58e43eb8b07900bb24d8fa8bab43f06edfe2632f1c227701f6c10075",
+"lastmod": "2026-12-16"
+},
+"/duo/kemba-walker-202689-to-marvin-williams-101107/": {
+"hash": "ae46fc9870c38b99263ae316c0dfd937bd48159cc795bd1365a047bdaf8702f1",
+"lastmod": "2026-12-16"
+},
+"/duo/kemba-walker-202689-to-nicolas-batum-201587/": {
+"hash": "327633ca8ff2295014eee9801a68aa4b07ac3f213a3798ef60d2a62f5e542d5d",
+"lastmod": "2026-12-16"
+},
+"/duo/kenny-anderson-72-to-antoine-walker-952/": {
+"hash": "82ba1517ae0772e1334e77d33a06a337d9fc62a6b89b5c060aea36b4e99b8321",
+"lastmod": "2026-12-16"
+},
+"/duo/kevin-durant-201142-to-serge-ibaka-201586/": {
+"hash": "d17054aa231ca337b42860a11730a69b444c134a476b2f6dcf6be33e9641da20",
+"lastmod": "2026-12-16"
+},
+"/duo/kevin-garnett-708-to-wally-szczerbiak-1887/": {
+"hash": "fb161d4a737dc5043109cc4a5a2a72c8417ef0d14699f6adca696dc9ff052461",
+"lastmod": "2026-12-16"
+},
+"/duo/keyonte-george-1641718-to-ace-bailey-1642846/": {
+"hash": "e9a607e74d03476a9aa8c26dc642bc66cd07941f6850fccbfcfc068693fd1b64",
+"lastmod": "2026-12-16"
+},
+"/duo/khris-middleton-203114-to-giannis-antetokounmpo-203507/": {
+"hash": "4bdf2ba4a09204bba2c82936de020f48f01a58d5f49983aeac8780a047c19d87",
+"lastmod": "2026-12-16"
+},
+"/duo/kirk-hinrich-2550-to-ben-gordon-2732/": {
+"hash": "8db07bf42be663ebf584c19f09e284c7b0b81b5c589c3426a9b179a32a0827bf",
+"lastmod": "2026-12-16"
+},
+"/duo/kirk-hinrich-2550-to-luol-deng-2736/": {
+"hash": "946c225253da0480d94fa6257b07e49093872f91ee30c4558e3e66c8c3491621",
+"lastmod": "2026-12-16"
+},
+"/duo/kobe-bryant-977-to-pau-gasol-2200/": {
+"hash": "90915c0593b6d9403fdfa3bafe72e0b9c1c679052ad044999e780f8324af3809",
+"lastmod": "2026-12-16"
+},
+"/duo/kobe-bryant-977-to-rick-fox-296/": {
+"hash": "e58f595e64514262eb20513ba89b50583c5bf13d79556eae8f1b02994a23c10b",
+"lastmod": "2026-12-16"
+},
+"/duo/kobe-bryant-977-to-shaquille-o-neal-406/": {
+"hash": "af49805bbf342cc1b1cbfb1b6cd4285639ae7d626df99d4ba7b4fe1beb716426",
+"lastmod": "2026-12-16"
+},
+"/duo/kyle-lowry-200768-to-demar-derozan-201942/": {
+"hash": "d3b5706cbd3fc48075cc110fc88655cd6a7e6167c10dc0df7a04a17f5aa976c9",
+"lastmod": "2026-12-16"
+},
+"/duo/kyle-lowry-200768-to-jonas-valanciunas-202685/": {
+"hash": "26619ea0451bd6ad5a8cefdde291c1d24e587fd98c106b6e2c365f6ca9a1e7fa",
+"lastmod": "2026-12-16"
+},
+"/duo/kyle-lowry-200768-to-luis-scola-2449/": {
+"hash": "9837670725dc34713d273fa2083455d60c1b80aa82c63651899269891dbff056",
+"lastmod": "2026-12-16"
+},
+"/duo/kyrie-irving-202681-to-cooper-flagg-1642843/": {
+"hash": "7f666646d3f373a3fd7e1cc36ae322f9c4bcd0cf9dfb49800b390689f62f9b96",
+"lastmod": "2026-12-16"
+},
+"/duo/kyrie-irving-202681-to-tristan-thompson-202684/": {
+"hash": "5633afb3fa4032dff7a04b34ca0e6197d6e7573525d0766e000bad7da22ae60a",
+"lastmod": "2026-12-16"
+},
+"/duo/kyshawn-george-1642273-to-anthony-davis-203076/": {
+"hash": "3089542d4cdd79936cd5c33d2482d7032690d5c097792de1092c213881bdba2c",
+"lastmod": "2026-12-16"
+},
+"/duo/lamar-odom-1885-to-kobe-bryant-977/": {
+"hash": "a5afcd325e8f0bfae2dc8f2b1aa8235cf83355f79e3c1c43413c5bc82acbbe78",
+"lastmod": "2026-12-16"
+},
+"/duo/lamelo-ball-1630163-to-jaden-mcdaniels-1630183/": {
+"hash": "48c523e7073f5922db11b765326db0268ff4901540b862fb8a08f9ed5a1c377e",
+"lastmod": "2026-12-16"
+},
+"/duo/lamelo-ball-1630163-to-miles-bridges-1628970/": {
+"hash": "a60e87da07ca786294f92d6c5e1bdc51c486ace825c5345011fd0d3e495780bc",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-anderson-varejao-2760/": {
+"hash": "417b1b102a1488ae2c3144a16e186cf6535e04d43a53676f749acf3736dda6b7",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-anthony-davis-203076/": {
+"hash": "be633fed328fe8af644b6a9a0c8d3b87b76654a61b72c9ea20329902e2339682",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-chris-bosh-2547/": {
+"hash": "5b78cfc4de2fda5f114eae197cf6781ee760ee307ac0617ee29912265fb32c1a",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-drew-gooden-2400/": {
+"hash": "039382aa815bb4334387903f152d69e2b3433cfb715a78b2fce78b3fb23e9ab1",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-dwyane-wade-2548/": {
+"hash": "ae5631cd004caa8a33562f58b2c5a31a330b15c3c9d5a55758fa7ff4101e7109",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-kevin-love-201567/": {
+"hash": "bc5f3679ff38c58c709c98b28b7423500913d09996d88c87d39e6aa0f40fba3c",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-mo-williams-2590/": {
+"hash": "9b7863cfc8df8ee181ec20f1e370ae43ea913d74f366b7dd7036411498d027e4",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-tyrese-maxey-1630178/": {
+"hash": "8ddab515bad25af6e92543ea1f9662a73e20dd500584ec1e5c5aa2364de21d52",
+"lastmod": "2026-12-16"
+},
+"/duo/lebron-james-2544-to-zydrunas-ilgauskas-980/": {
+"hash": "68c19833a227a4ad62ae8f524852c3f2d1b766ea49924d34d31d5c81f102341e",
+"lastmod": "2026-12-16"
+},
+"/duo/lou-williams-101150-to-montrezl-harrell-1626149/": {
+"hash": "c241a5c2be7ded0c069f89c41441a08273e31fe7b40558d531345dd1e6a6b251",
+"lastmod": "2026-12-16"
+},
+"/duo/luka-doncic-1629029-to-dwight-powell-203939/": {
+"hash": "91dd1037c074a6f6136f6fed16d44f10fda0f232a1b174da0f6a5803598dae58",
+"lastmod": "2026-12-16"
+},
+"/duo/luka-doncic-1629029-to-tim-hardaway-jr-203501/": {
+"hash": "cd3bb359066ba472c7aa8ebf09e3fe66d9ad496fd2594b67ccd5ea28c5f18fb2",
+"lastmod": "2026-12-16"
+},
+"/duo/luke-ridnour-2557-to-rashard-lewis-1740/": {
+"hash": "186954b8bc0f8c0bd4959f8ecfece96934861a293dc37db6fd4a0cf26a0729e7",
+"lastmod": "2026-12-16"
+},
+"/duo/luke-ridnour-2557-to-ray-allen-951/": {
+"hash": "80e468b331e3f19b4c3bd1584ec31fdb53446ddd44f577643b025aa04f2a1812",
+"lastmod": "2026-12-16"
+},
+"/duo/malik-monk-1628370-to-domantas-sabonis-1627734/": {
+"hash": "b6932530c3b49a27abfe0b122e83f96aafaaf7f0d656b4c41a064671f978bf21",
+"lastmod": "2026-12-16"
+},
+"/duo/manu-ginobili-1938-to-tim-duncan-1495/": {
+"hash": "7591219719f3af714ce61df5f86b681d538d0b03e7c51a1ad057f33eed96e247",
+"lastmod": "2026-12-16"
+},
+"/duo/marc-gasol-201188-to-zach-randolph-2216/": {
+"hash": "755abdb9a9fa67740b2516453bbc9292628ebda5e7ba980dcd0e87696874d26e",
+"lastmod": "2026-12-16"
+},
+"/duo/marcus-camby-948-to-carmelo-anthony-2546/": {
+"hash": "bacfcc5dc5f49cf2047a6f22ff23abc1ce2d08b39f1126d49b4d0c5dde586e69",
+"lastmod": "2026-12-16"
+},
+"/duo/marcus-smart-203935-to-jaylen-brown-1627759/": {
+"hash": "061de4e74c87bb41340fc4c9c839e49d8b77d9392941fc8ef0833092bb667613",
+"lastmod": "2026-12-16"
+},
+"/duo/marcus-smart-203935-to-jayson-tatum-1628369/": {
+"hash": "d9ea4956f9780ca5946a26774ee40f7e1cc5e6084ad40d9263fb95fcadb59dec",
+"lastmod": "2026-12-16"
+},
+"/duo/mario-chalmers-201596-to-dwyane-wade-2548/": {
+"hash": "55d0dc0496e239c656208fbf3618c0e89a6307e002cf09cbabc0bf26a10eaa22",
+"lastmod": "2026-12-16"
+},
+"/duo/mario-chalmers-201596-to-lebron-james-2544/": {
+"hash": "93d7a5050260b2a179337eae73a14f44e16b12d3b42b3f934aa1037775be4b1a",
+"lastmod": "2026-12-16"
+},
+"/duo/mark-jackson-349-to-reggie-miller-397/": {
+"hash": "ac5fe889aeccbd02c83737dd99cc679f0a95f17dc6f1a574026c02b3b92aa622",
+"lastmod": "2026-12-16"
+},
+"/duo/mark-jackson-349-to-rik-smits-22/": {
+"hash": "7d55e0ea4ec90d4b643a597bdf5baa3b77d0c0e3cca8d95e1b90b73a0a25d718",
+"lastmod": "2026-12-16"
+},
+"/duo/michael-finley-714-to-dirk-nowitzki-1717/": {
+"hash": "996e9bc35129fcc34d9ec542d7b8f2ec763d8fbfff83bb72b40819091caa8d98",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-bibby-1710-to-brad-miller-1802/": {
+"hash": "bbe3fba4d0153d752deb2095a8bd37026362c2d1cd6edaa93eb230624d9bf802",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-bibby-1710-to-chris-webber-185/": {
+"hash": "64d149ae09b0d87f72b1ee3afef693f1c3ed176790552d55c8dd474ffb51c99d",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-bibby-1710-to-michael-dickerson-1722/": {
+"hash": "3de92d2051d0e59e8665b663ea5cbee6d54b9c2cf0505cc83105f76cd5ff28a1",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-bibby-1710-to-peja-stojakovic-978/": {
+"hash": "9cb4200a9451c4a57c93b859c5747ecca55d83c441abdc780932ec36eaf53503",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-bibby-1710-to-shareef-abdur-rahim-949/": {
+"hash": "342374e2f60adf3414f6d02634a3d97f881ec291fadf12d6cb7acda63e77ee57",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-conley-201144-to-marc-gasol-201188/": {
+"hash": "b0fa8d785e978579145fb995ad469ce30fb46914930fcb558cbbf3003366fe4e",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-conley-201144-to-rudy-gay-200752/": {
+"hash": "f826adc907de49f3dd1e01764671f2ea10f39ec0859cb36bc522fbfbc4477a2c",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-conley-201144-to-rudy-gobert-203497/": {
+"hash": "d3b3ca73d0f11a841fc7f452a9dd27a744d261f0a1b0a74cb24a867f4452a94b",
+"lastmod": "2026-12-16"
+},
+"/duo/mike-conley-201144-to-zach-randolph-2216/": {
+"hash": "05cb9c450ca621e6563335d8f3102cbfabb0aae0e1d4de756ab41ee8dc97d5a8",
+"lastmod": "2026-12-16"
+},
+"/duo/monte-morris-1628420-to-nikola-jokic-203999/": {
+"hash": "f5e4eba2ec89abcf82ca0b1541ada46a0816f7b6a1bfac326dffbe39cf0a675c",
+"lastmod": "2026-12-16"
+},
+"/duo/mookie-blaylock-302-to-steven-smith-120/": {
+"hash": "fba70c1f59cf1876fac053af584fb3bc811f336dfbcf307360efa8ec79c282da",
+"lastmod": "2026-12-16"
+},
+"/duo/nick-van-exel-89-to-antonio-mcdyess-686/": {
+"hash": "3a477dda726853696a5bc291a1ef4586e36f3d93b1f45cd28762d747f159c599",
+"lastmod": "2026-12-16"
+},
+"/duo/nick-van-exel-89-to-raef-lafrentz-1711/": {
+"hash": "6eda07ecbffff67b05086e0dc5c982d2fa117dd4f142439b5a0698abb4b3be8f",
+"lastmod": "2026-12-16"
+},
+"/duo/nicolas-batum-201587-to-lamarcus-aldridge-200746/": {
+"hash": "94fe10b39bec8aad89e2c8d3bb7686f22fee67a1191a914788d932884df170f4",
+"lastmod": "2026-12-16"
+},
+"/duo/nikola-jokic-203999-to-aaron-gordon-203932/": {
+"hash": "5ae5891c7f0fdd9ef213987a5451092c6220b04d71212ad944048f3336036b88",
+"lastmod": "2026-12-16"
+},
+"/duo/nikola-jokic-203999-to-cameron-johnson-1629661/": {
+"hash": "2589a315bbfca60807b13595136762181d922839db2a40cadf8981223d814add",
+"lastmod": "2026-12-16"
+},
+"/duo/nikola-jokic-203999-to-christian-braun-1631128/": {
+"hash": "52e5bc9ee219551b6a82c5c804130166384b1e1d55477e204ff1937f17f33e1a",
+"lastmod": "2026-12-16"
+},
+"/duo/nikola-jokic-203999-to-gary-harris-203914/": {
+"hash": "edfef34d37157fef56506bfe5537ac6a9242b17adae0f917bc318a713919c52e",
+"lastmod": "2026-12-16"
+},
+"/duo/nikola-jokic-203999-to-michael-porter-jr-1629008/": {
+"hash": "56a548d2682f1acb731ea40db7686d061359f3f4aae3510912b7cfc21ec774a2",
+"lastmod": "2026-12-16"
+},
+"/duo/nikola-jokic-203999-to-will-barton-203115/": {
+"hash": "02ffc9e81f86e90ef5f5cf40b0879d637378ba1ee2529c4c6b0bf5d831d67e10",
+"lastmod": "2026-12-16"
+},
+"/duo/paul-pierce-1718-to-kevin-garnett-708/": {
+"hash": "240b421e317c8c105e8a9264d02dd55fcc932129f86adb1ecd5ba90ca9955401",
+"lastmod": "2026-12-16"
+},
+"/duo/rafer-alston-1747-to-tracy-mcgrady-1503/": {
+"hash": "5b7ad89653a855723b090f2e4339159db93852b555fd4d60f6826df4abd4f77c",
+"lastmod": "2026-12-16"
+},
+"/duo/rajon-rondo-200765-to-kevin-garnett-708/": {
+"hash": "137a9fff38f8a1932d5929dbb1349c21370b95992519abad2ce09bc0a5752912",
+"lastmod": "2026-12-16"
+},
+"/duo/rajon-rondo-200765-to-paul-pierce-1718/": {
+"hash": "ff732da287fea5b8606a5615deac95da12035aede00bdd3da25a95587842c529",
+"lastmod": "2026-12-16"
+},
+"/duo/rajon-rondo-200765-to-ray-allen-951/": {
+"hash": "79042a2719a2b4aa90c217f8b8de01f21212d6d49438e972b857ef61cd964fdf",
+"lastmod": "2026-12-16"
+},
+"/duo/ray-allen-951-to-glenn-robinson-299/": {
+"hash": "c009c342d9618e8e053dccbede0c4a55e73595748ec944d8fb3cdde7c2e625d2",
+"lastmod": "2026-12-16"
+},
+"/duo/raymond-felton-101109-to-gerald-wallace-2222/": {
+"hash": "021c35f14c63ec81fb0507c5e66c72b40e4dc843ecb803f1db65f65da9d759e9",
+"lastmod": "2026-12-16"
+},
+"/duo/reggie-jackson-202704-to-andre-drummond-203083/": {
+"hash": "e1fe14db50d2ddac7676b59bead976b3a2ab087d7037e54d86e535933bf20b5d",
+"lastmod": "2026-12-16"
+},
+"/duo/richard-hamilton-1888-to-rasheed-wallace-739/": {
+"hash": "908d2d09bf10592e62ccffaca1c3d61c8823fa0f55ae7079cb4440797cc81859",
+"lastmod": "2026-12-16"
+},
+"/duo/richard-hamilton-1888-to-tayshaun-prince-2419/": {
+"hash": "847c19b9f29e2575866be0114d3d0cf56a30674daac785e13803a348651b318a",
+"lastmod": "2026-12-16"
+},
+"/duo/rick-fox-296-to-shaquille-o-neal-406/": {
+"hash": "27b40477342d522191ca90c877b73f0849cfe0f25a1334e7485e1d74dddea9e7",
+"lastmod": "2026-12-16"
+},
+"/duo/ricky-rubio-201937-to-karl-anthony-towns-1626157/": {
+"hash": "7b9ecb5eea8b2d4aac96b29545a2ff75d633d071f196e583a28119c457d0235e",
+"lastmod": "2026-12-16"
+},
+"/duo/rod-strickland-393-to-chris-webber-185/": {
+"hash": "1a8d9850d9d7170466e8b9168ea2db101d175e337031b346570d1d99f06caf87",
+"lastmod": "2026-12-16"
+},
+"/duo/rod-strickland-393-to-juwan-howard-436/": {
+"hash": "61e28bf5bf2bfb89781c0655e2370b750cfa53479ba32180fd6927cc738b0129",
+"lastmod": "2026-12-16"
+},
+"/duo/russell-westbrook-201566-to-kevin-durant-201142/": {
+"hash": "fa2818b67034328937fc68b9b9d1c6e9317bcc28c35adf0b738f089e7d64ac3b",
+"lastmod": "2026-12-16"
+},
+"/duo/russell-westbrook-201566-to-paul-george-202331/": {
+"hash": "13b53bddabdd9e53f3b8332b899917013d1d5968ed34480d5c919a6eb7a6c1fb",
+"lastmod": "2026-12-16"
+},
+"/duo/russell-westbrook-201566-to-serge-ibaka-201586/": {
+"hash": "9d2acc6a00dfe7c3b652bf996437cbde6f7a301b8a63a47740a50f6873e51cda",
+"lastmod": "2026-12-16"
+},
+"/duo/russell-westbrook-201566-to-steven-adams-203500/": {
+"hash": "9d3e24c5038a49ebad9a464cd24d36143d86897a5ad5f3a98aae8138fbe6c6e0",
+"lastmod": "2026-12-16"
+},
+"/duo/sam-cassell-208-to-glenn-robinson-299/": {
+"hash": "766f05d3a549e51aae98e3f08d09281a10dba81f54654f5cfe0ff7f998944983",
+"lastmod": "2026-12-16"
+},
+"/duo/sam-cassell-208-to-kevin-garnett-708/": {
+"hash": "ee3f71570cfef99d1bde2c12fdccb800cc306c865fcad604835bfade2154039f",
+"lastmod": "2026-12-16"
+},
+"/duo/sam-cassell-208-to-ray-allen-951/": {
+"hash": "8a421058517553ef56f119e037b538de35c91e0f248094e93f52082c702e79bb",
+"lastmod": "2026-12-16"
+},
+"/duo/sam-cassell-208-to-tim-thomas-1501/": {
+"hash": "e7bb29a0214ed55bf91def631d69ff4e7dfbce13e27b5fb30784ff68ac0497d7",
+"lastmod": "2026-12-16"
+},
+"/duo/scottie-pippen-937-to-rasheed-wallace-739/": {
+"hash": "0c23723c54c720b953d6abc61176b7bbdb1f7443ec0f2a1542f8a32be9950ed6",
+"lastmod": "2026-12-16"
+},
+"/duo/stephen-curry-201939-to-david-lee-101135/": {
+"hash": "5742ec9538d8648cbe39409f7eee87485928fd2ad5cec6574d41f68f0e275712",
+"lastmod": "2026-12-16"
+},
+"/duo/stephen-curry-201939-to-kevin-durant-201142/": {
+"hash": "2ac5bb5a0e339f41e38c061f47a0b7cb04273ec9beb87c261957a1f867a034c7",
+"lastmod": "2026-12-16"
+},
+"/duo/stephen-curry-201939-to-klay-thompson-202691/": {
+"hash": "f72d3173e6621c56af68e94d785af738f791bdb2764393ab6374f0ddbaaf73b4",
+"lastmod": "2026-12-16"
+},
+"/duo/stephon-castle-1642264-to-dylan-harper-1642844/": {
+"hash": "4f35a7e2a32c94f2a56d1944e4910cac8d495cc882f9bfaede0c73f85b661385",
+"lastmod": "2026-12-16"
+},
+"/duo/stephon-castle-1642264-to-victor-wembanyama-1641705/": {
+"hash": "548f911700b051fccd4ad748977f2270efb6c1f209c4bb8879b101844763bbd5",
+"lastmod": "2026-12-16"
+},
+"/duo/stephon-marbury-950-to-kevin-garnett-708/": {
+"hash": "71bbe0892d23bb7dec0047713cbf82be72b373f4427f2b28ab5555663b077ae0",
+"lastmod": "2026-12-16"
+},
+"/duo/stephon-marbury-950-to-shawn-marion-1890/": {
+"hash": "05b113ca3bc5d54321d14cb0af8c0eb356bda66954193e907779b4999922d0e9",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-francis-1883-to-cuttino-mobley-1749/": {
+"hash": "3ace1db9ab638b55a5e8ab8eb5895d31df143d5f4f5c279fec10b3a4f5c2b125",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-amar-e-stoudemire-2405/": {
+"hash": "b6eb536072c59caa8860aa6925a966656d5663af9a3193345ed898aa8249e0dc",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-boris-diaw-2564/": {
+"hash": "7f74daca13f4e3e571abdee938383dc3b5b5d6b2cf032db43986a169db7aff56",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-dirk-nowitzki-1717/": {
+"hash": "759358bbeed7911b2594c638bdd884df1538e86073a59754bb51920ef9dd4a31",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-grant-hill-255/": {
+"hash": "b87d09ebe25b7671ceceddcff046b2263270e16a5b291296902519ba5dd66ca9",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-leandro-barbosa-2571/": {
+"hash": "01bfe0575a85320497be7ba6c9fcb1e13d3168dab5f1fce0c973f7a352caa8ce",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-michael-finley-714/": {
+"hash": "d49124ecd933634df21b726e4fcd3fa911c4510ece7b1350561361152b65add6",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-raja-bell-1952/": {
+"hash": "821402f55ef98289530ffd1b52a6b9d83551d65b0fb65082336c904e4cc5fe92",
+"lastmod": "2026-12-16"
+},
+"/duo/steve-nash-959-to-shawn-marion-1890/": {
+"hash": "42789be6ed4d35a7586a20dd766cc493d86fc50fe64c831b78570a956170cc84",
+"lastmod": "2026-12-16"
+},
+"/duo/terrell-brandon-210-to-kevin-garnett-708/": {
+"hash": "ea32c1172c00fd6b73436d4638b2efe18dbaaf3404cd830e46b11f5e93b93b61",
+"lastmod": "2026-12-16"
+},
+"/duo/terrell-brandon-210-to-wally-szczerbiak-1887/": {
+"hash": "e1561e39e5cbc558a19b035191873bb4e0e30a79ff8330bd10eecc58647752df",
+"lastmod": "2026-12-16"
+},
+"/duo/tim-duncan-1495-to-david-robinson-764/": {
+"hash": "9c2b43a07b7263c52b7bb82a362e9818e1ca80787b151f7c874721258675128e",
+"lastmod": "2026-12-16"
+},
+"/duo/tim-hardaway-896-to-alonzo-mourning-297/": {
+"hash": "92fa13191fe7ef26a0aebb4dc1c07427700d5cbc6e7fb278f04b0569bdaa65d9",
+"lastmod": "2026-12-16"
+},
+"/duo/tobias-harris-202699-to-joel-embiid-203954/": {
+"hash": "8fca19eee3425e3441c4d4ec3217a840a83c419068240b8f2fdeae553cdffdb0",
+"lastmod": "2026-12-16"
+},
+"/duo/tony-parker-2225-to-bruce-bowen-1477/": {
+"hash": "3c32fab88dab9d06cb461d33a85e1d2856184eb6b6036f279e53f394665b3042",
+"lastmod": "2026-12-16"
+},
+"/duo/tony-parker-2225-to-danny-green-201980/": {
+"hash": "8f34e44b0cd01d24f628e8541c0ad62f6ddd23c3ee09cf8e5c01fbe604ff7a15",
+"lastmod": "2026-12-16"
+},
+"/duo/tony-parker-2225-to-kawhi-leonard-202695/": {
+"hash": "d828897dff07d48f88759ad0ef87fdc142f5d4dbbf26db1964850fa9fc4f07fb",
+"lastmod": "2026-12-16"
+},
+"/duo/tony-parker-2225-to-manu-ginobili-1938/": {
+"hash": "c7332d7cf077e454fc7c86b772deea376adf8185ac67bef101516b4e2fc43bb6",
+"lastmod": "2026-12-16"
+},
+"/duo/tony-parker-2225-to-tim-duncan-1495/": {
+"hash": "eb27c5c69bbd5a4637b6eda811902c1d808764ed7ab38957195a4ef931c014c8",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-alex-sarr-1642259/": {
+"hash": "6ffc591b59f76525c40b520294ff2a5abcba8c6de7f28972e163696e8c8f73ce",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-anthony-davis-203076/": {
+"hash": "05db30ab839a1b0ec0c7967b60b973120ee8802ce1369fd11e5c838ca15503b0",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-bogdan-bogdanovic-203992/": {
+"hash": "588e50cadea76a0cc3fca057adbcfed6891da62d586605519a7dbf49bcce81dc",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-clint-capela-203991/": {
+"hash": "06020805a86d0e2717f267375aaa0aae0d6e653562720d2bcc76c01a38511c36",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-de-andre-hunter-1629631/": {
+"hash": "0f38fce548d620071b28716dc3f051f4571ea25c1e2ee0355708217a5af4d1be",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-john-collins-1628381/": {
+"hash": "d8f69a62d5fc2610d88787df0000635525c242a45862da3b00bcbe8a734fc894",
+"lastmod": "2026-12-16"
+},
+"/duo/trae-young-1629027-to-kyshawn-george-1642273/": {
+"hash": "218a425b8b978d16c280fd87261f7418efb6ccfe36cc64212fd92767285d5016",
+"lastmod": "2026-12-16"
+},
+"/duo/travis-best-696-to-jalen-rose-147/": {
+"hash": "5fcc8dfc60a987f9799ea965971eb076cd77ef91d37a43873d83c2f4b032271c",
+"lastmod": "2026-12-16"
+},
+"/duo/travis-best-696-to-reggie-miller-397/": {
+"hash": "4e76597f38b41b68076c37229a6493298667febe10c5c8d957ce8ea56283f5d9",
+"lastmod": "2026-12-16"
+},
+"/duo/troy-hudson-1607-to-kevin-garnett-708/": {
+"hash": "e93b2f584c3b5d5af41f1858d6797d65034aa1df00fb01d3597b7f4a53297889",
+"lastmod": "2026-12-16"
+},
+"/duo/tyler-herro-1629639-to-bam-adebayo-1628389/": {
+"hash": "581cb99fe38c4cbeb6639bd7f9b5dc2764afd2ec017eb07b43cd69dac8773fd2",
+"lastmod": "2026-12-16"
+},
+"/duo/tyrese-haliburton-1630169-to-buddy-hield-1627741/": {
+"hash": "b5e02119e11f30bf5e292c74959499392dabc62b229fb8d2cd98a5f4a99e921b",
+"lastmod": "2026-12-16"
+},
+"/duo/tyrese-haliburton-1630169-to-myles-turner-1626167/": {
+"hash": "83b7b9ffc6573aa9cc189dc4ff083fcbd7461f581bcdbcc304778039a830615c",
+"lastmod": "2026-12-16"
+},
+"/duo/tyrese-maxey-1630178-to-joel-embiid-203954/": {
+"hash": "e4caeef47aaf5038a731a363fd1879c685963fd99a8e7e238149f01c1ca21057",
+"lastmod": "2026-12-16"
+},
+"/duo/tyrese-maxey-1630178-to-vj-edgecombe-1642845/": {
+"hash": "14d54d3b92910e330037cd0856ab372a9945d1ba82ea4c3d9f56881e0f04a242",
+"lastmod": "2026-12-16"
+},
+"/duo/vlade-divac-124-to-chris-webber-185/": {
+"hash": "76bfb5093e98423640ed0c1c6f756ebd244f2227ec10129231c4ffea6a538140",
+"lastmod": "2026-12-16"
+},
+"/duo/vlade-divac-124-to-peja-stojakovic-978/": {
+"hash": "84de8a4c86abed4650a2d01d23b2b98ef0cfe2856d51d145a633b27937c8ad09",
+"lastmod": "2026-12-16"
+},
+"/duo/zach-lavine-203897-to-nikola-vucevic-202696/": {
+"hash": "389ba2234204c9e9d71f784111a44a406b016b8b367f75eefbda6ddc53503d2e",
+"lastmod": "2026-12-16"
+},
+"/team/76ers/": {
+"hash": "d299abd454a40e46a61ffc1d995db4ecb0a6987fca9979449559105f262c2aef",
+"lastmod": "2026-12-16"
+},
+"/team/bucks/": {
+"hash": "c4a3e73bf416bc4caa8ad7ca09d26ddcc7cbddabfdcf9584e91190a34829a257",
+"lastmod": "2026-12-16"
+},
+"/team/bulls/": {
+"hash": "4fe8fa797823a1ecddd449146222a5b328929d27a93302672294c18cface7760",
+"lastmod": "2026-12-16"
+},
+"/team/cavaliers/": {
+"hash": "62f46ae81aa1e7f697b91d674d3df501f830ec38c715d7ab92bdb2a2ab78a70f",
+"lastmod": "2026-12-16"
+},
+"/team/celtics/": {
+"hash": "bc4d9504e0d4bc28a70d0f6240e4373b1f8751b1b951f7ffff298b36ad6ada31",
+"lastmod": "2026-12-16"
+},
+"/team/clippers/": {
+"hash": "01590870f8fe93f49dfeea243f9f1004bc121276b9b7c440da8cbc132eae72b1",
+"lastmod": "2026-12-16"
+},
+"/team/grizzlies/": {
+"hash": "0d309fbfa079c99a7dcc5d622c6fb9056ee9d9ac86221436aa7472b73720ac21",
+"lastmod": "2026-12-16"
+},
+"/team/hawks/": {
+"hash": "a58f3b39082c1dd78eb78c4eae118b3ab624a71a74c93568f3515893f850398c",
+"lastmod": "2026-12-16"
+},
+"/team/heat/": {
+"hash": "d3ccff55117ef2eb354bed3cadeb03d5ad9f4b52af2d18b0385b77167ed856df",
+"lastmod": "2026-12-16"
+},
+"/team/hornets/": {
+"hash": "410648d07ed9a6ffd41d2ea55955ded5ae3adeac71ed5959055e62b06a750d64",
+"lastmod": "2026-12-16"
+},
+"/team/jazz/": {
+"hash": "5985923447abb8c4a6d1a98b794c7b3b73792bfc10a8f6417d5fd96789c219d4",
+"lastmod": "2026-12-16"
+},
+"/team/kings/": {
+"hash": "b0287501be5e39f05c7343a9b113666485d0f6145b9e5d32683035dda9b09929",
+"lastmod": "2026-12-16"
+},
+"/team/knicks/": {
+"hash": "26bc046b8276fa3fb201fc8f5f92c32cc81f10588d16ecee0d5b6fc0f914c435",
+"lastmod": "2026-12-16"
+},
+"/team/lakers/": {
+"hash": "76dc1023d27b4748d8e85a7263236fe93bb82a119bbea3d39608b46ed0f61693",
+"lastmod": "2026-12-16"
+},
+"/team/magic/": {
+"hash": "e9d25ac86276e63c4544c39c9a3c7dba37403c7576e5aaecd3bb0f5bc640eacf",
+"lastmod": "2026-12-16"
+},
+"/team/mavericks/": {
+"hash": "14eef2372591dea6172c2c64cb6ed65945fec58c04a446982c683a44946f33c7",
+"lastmod": "2026-12-16"
+},
+"/team/nets/": {
+"hash": "02d12cddd43d31040b7c0ed1d2b7bda19b87abc235483edfb60b2e0ab888a220",
+"lastmod": "2026-12-16"
+},
+"/team/nuggets/": {
+"hash": "2e82a02ee21e3e568d2d67f338e6bb17f9eebf9c461e45f30e34b153df8b47e5",
+"lastmod": "2026-12-16"
+},
+"/team/pacers/": {
+"hash": "6b67682b23c5f58ab45e67f7e3e35d4f754b82e70e9a88fc1f9d68b1e7eed53e",
+"lastmod": "2026-12-16"
+},
+"/team/pelicans/": {
+"hash": "a466eb267123d10db89b1e58d69a5532b4d7e8181919c343527059b5fc7df8ad",
+"lastmod": "2026-12-16"
+},
+"/team/pistons/": {
+"hash": "1ddaa114496f20e2678fd70515100e6eedab976d4dcae9add890ce277d09a6d2",
+"lastmod": "2026-12-16"
+},
+"/team/raptors/": {
+"hash": "cabe63152ed7e7535963a1e66904bb688ff1d72c0bb4b0ff9efd47ab23f88590",
+"lastmod": "2026-12-16"
+},
+"/team/rockets/": {
+"hash": "41a11d4eb466f13727d439cc5d3d6a40c1f313d308b12bb614a1a73d3ab5c993",
+"lastmod": "2026-12-16"
+},
+"/team/spurs/": {
+"hash": "41b830b016b32ad4de59cabaa5c6c65721351f4e1ffc20dbb69724f8a5e19df4",
+"lastmod": "2026-12-16"
+},
+"/team/suns/": {
+"hash": "7528bfe48b4fa03aadf81ea9049b4e60ff71d5c253e3b931b560fe2f9dbdf3a2",
+"lastmod": "2026-12-16"
+},
+"/team/thunder/": {
+"hash": "a7095b9397fa230559eaaf499c017f296aff43782e9c924391536d0604d62609",
+"lastmod": "2026-12-16"
+},
+"/team/timberwolves/": {
+"hash": "afc93402100305d0d7522a958d51ed58741945fb7295fc5766be730a622e6309",
+"lastmod": "2026-12-16"
+},
+"/team/trail-blazers/": {
+"hash": "c9f1a990ef5ac3b8cca2512cf74cbde5d1cc4fe15b85769ace56fe067742dd50",
+"lastmod": "2026-12-16"
+},
+"/team/warriors/": {
+"hash": "5356046300915a637f2ac22ce215487a223efa118d5bd6e71eb363b73c798edf",
+"lastmod": "2026-12-16"
+},
+"/team/wizards/": {
+"hash": "91ea9f769ed0d2ff308dc869a7f8dca6c1da2f26f9ae50a2641c37599fd963f2",
+"lastmod": "2026-12-16"
+}
+}

@@ -936,6 +936,7 @@ def page_index(ctx):
     parts.append(block('Explore', None, '<div class="more">' + chips([
         ('Highest-rated lineups since 1996-97', f'{SITE}/all-time/', False),
         ('Best duos', f'{SITE}/duos/', False),
+        ('Passing duos: who assists whom', f'{SITE}/passing/', False),
         ('Players', f'{SITE}/players/', False),
         ('Build your own five in Lineup Forge (separate tool)', FORGE, False)]) + '</div>'))
     how = f"""<dl class="how">
