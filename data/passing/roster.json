@@ -9,15 +9,15 @@
 ],
 "1626162": [
 "indiana",
-"denver"
+"new-orleans"
 ],
 "1626164": [
 "phoenix",
-"denver"
+"boston"
 ],
 "1626167": [
 "milwaukee",
-"la-lakers"
+"washington"
 ],
 "1626168": [
 "minnesota",
@@ -29,11 +29,11 @@
 ],
 "1626172": [
 "la-lakers",
-"charlotte"
+"chicago"
 ],
 "1626181": [
 "chicago",
-"cleveland"
+"la-lakers"
 ],
 "1626204": [
 "indiana",
@@ -41,7 +41,7 @@
 ],
 "1626209": [
 "cleveland",
-"miami"
+"detroit"
 ],
 "1626220": [
 "charlotte",
@@ -61,7 +61,7 @@
 ],
 "1627741": [
 "chicago",
-"denver"
+"sacramento"
 ],
 "1627742": [
 "la-clippers",
@@ -93,7 +93,7 @@
 ],
 "1627777": [
 "golden-state",
-"brooklyn"
+"philadelphia"
 ],
 "1627780": [
 "golden-state",
@@ -101,11 +101,11 @@
 ],
 "1627783": [
 "indiana",
-"houston"
+"utah"
 ],
 "1627826": [
 "indiana",
-"charlotte"
+"portland"
 ],
 "1627827": [
 "atlanta",
@@ -113,15 +113,15 @@
 ],
 "1627832": [
 "houston",
-"cleveland"
+"la-lakers"
 ],
 "1627884": [
 "denver",
-"la-lakers"
+"charlotte"
 ],
 "1627936": [
 "oklahoma-city",
-"charlotte"
+"atlanta"
 ],
 "1628368": [
 "san-antonio",
@@ -133,15 +133,15 @@
 ],
 "1628370": [
 "sacramento",
-"dallas"
+"la-lakers"
 ],
 "1628371": [
 "orlando",
-"new-york"
+"golden-state"
 ],
 "1628374": [
 "utah",
-"toronto"
+"denver"
 ],
 "1628378": [
 "cleveland",
@@ -153,15 +153,15 @@
 ],
 "1628380": [
 "chicago",
-"cleveland"
+"san-antonio"
 ],
 "1628381": [
 "detroit",
-"la-lakers"
+"washington"
 ],
 "1628384": [
 "new-york",
-"orlando"
+"new-orleans"
 ],
 "1628386": [
 "cleveland",
@@ -169,7 +169,7 @@
 ],
 "1628389": [
 "miami",
-"la-lakers"
+"denver"
 ],
 "1628392": [
 "oklahoma-city",
@@ -201,7 +201,7 @@
 ],
 "1628960": [
 "charlotte",
-"cleveland"
+"denver"
 ],
 "1628963": [
 "denver",
@@ -217,7 +217,7 @@
 ],
 "1628970": [
 "phoenix",
-"denver"
+"chicago"
 ],
 "1628973": [
 "new-york",
@@ -225,7 +225,7 @@
 ],
 "1628975": [
 "orlando",
-"atlanta"
+"la-clippers"
 ],
 "1628976": [
 "orlando",
@@ -233,7 +233,7 @@
 ],
 "1628978": [
 "minnesota",
-"washington"
+"new-orleans"
 ],
 "1628983": [
 "oklahoma-city",
@@ -257,7 +257,7 @@
 ],
 "1629004": [
 "utah",
-"chicago"
+"memphis"
 ],
 "1629006": [
 "utah",
@@ -265,7 +265,7 @@
 ],
 "1629008": [
 "new-orleans",
-"detroit"
+"sacramento"
 ],
 "1629011": [
 "boston",
@@ -273,7 +273,7 @@
 ],
 "1629012": [
 "la-lakers",
-"milwaukee"
+"dallas"
 ],
 "1629013": [
 "new-york",
@@ -281,11 +281,11 @@
 ],
 "1629014": [
 "philadelphia",
-"houston"
+"new-york"
 ],
 "1629018": [
 "milwaukee",
-"miami"
+"atlanta"
 ],
 "1629020": [
 "la-lakers",
@@ -313,7 +313,7 @@
 ],
 "1629029": [
 "la-lakers",
-"golden-state"
+"miami"
 ],
 "1629048": [
 "orlando",
@@ -337,7 +337,7 @@
 ],
 "1629162": [
 "san-antonio",
-"toronto"
+"dallas"
 ],
 "1629216": [
 "sacramento",
@@ -361,19 +361,19 @@
 ],
 "1629627": [
 "new-orleans",
-"orlando"
+"boston"
 ],
 "1629628": [
 "toronto",
-"milwaukee"
+"la-clippers"
 ],
 "1629630": [
 "portland",
-"sacramento"
+"la-lakers"
 ],
 "1629631": [
 "sacramento",
-"la-lakers"
+"cleveland"
 ],
 "1629632": [
 "charlotte",
@@ -405,7 +405,7 @@
 ],
 "1629646": [
 "golden-state",
-"new-orleans"
+"la-lakers"
 ],
 "1629651": [
 "chicago",
@@ -417,11 +417,11 @@
 ],
 "1629655": [
 "dallas",
-"milwaukee"
+"portland"
 ],
 "1629656": [
 "la-lakers",
-"miami"
+"la-clippers"
 ],
 "1629660": [
 "memphis",
@@ -433,7 +433,7 @@
 ],
 "1629673": [
 "brooklyn",
-"denver"
+"minnesota"
 ],
 "1629674": [
 "boston",
@@ -441,11 +441,11 @@
 ],
 "1629675": [
 "charlotte",
-"la-lakers"
+"portland"
 ],
 "1629680": [
 "la-lakers",
-"dallas"
+"new-york"
 ],
 "1629684": [
 "charlotte",
@@ -453,7 +453,7 @@
 ],
 "1629731": [
 "philadelphia",
-"new-york"
+"chicago"
 ],
 "1629750": [
 "detroit",
@@ -469,7 +469,7 @@
 ],
 "1630164": [
 "new-york",
-"brooklyn"
+"milwaukee"
 ],
 "1630166": [
 "portland",
@@ -509,23 +509,23 @@
 ],
 "1630178": [
 "philadelphia",
-"la-lakers"
+"detroit"
 ],
 "1630180": [
 "new-orleans",
-"denver"
+"atlanta"
 ],
 "1630182": [
 "utah",
-"chicago"
+"orlando"
 ],
 "1630183": [
 "minnesota",
-"phoenix"
+"denver"
 ],
 "1630188": [
 "chicago",
-"washington"
+"charlotte"
 ],
 "1630191": [
 "memphis",
@@ -557,7 +557,7 @@
 ],
 "1630208": [
 "miami",
-"sacramento"
+"la-lakers"
 ],
 "1630217": [
 "orlando",
@@ -577,11 +577,11 @@
 ],
 "1630241": [
 "cleveland",
-"detroit"
+"dallas"
 ],
 "1630245": [
 "minnesota",
-"washington"
+"miami"
 ],
 "1630249": [
 "portland",
@@ -589,7 +589,7 @@
 ],
 "1630256": [
 "houston",
-"charlotte"
+"phoenix"
 ],
 "1630264": [
 "washington",
@@ -597,7 +597,7 @@
 ],
 "1630311": [
 "phoenix",
-"toronto"
+"new-orleans"
 ],
 "1630314": [
 "golden-state",
@@ -617,7 +617,7 @@
 ],
 "1630533": [
 "la-lakers",
-"la-clippers"
+"indiana"
 ],
 "1630538": [
 "minnesota",
@@ -625,7 +625,7 @@
 ],
 "1630540": [
 "new-york",
-"la-clippers"
+"charlotte"
 ],
 "1630541": [
 "golden-state",
@@ -641,7 +641,7 @@
 ],
 "1630545": [
 "minnesota",
-"san-antonio"
+"indiana"
 ],
 "1630549": [
 "brooklyn",
@@ -649,15 +649,15 @@
 ],
 "1630551": [
 "washington",
-"portland"
+"golden-state"
 ],
 "1630552": [
 "atlanta",
-"charlotte"
+"houston"
 ],
 "1630557": [
 "atlanta",
-"la-lakers"
+"dallas"
 ],
 "1630558": [
 "miami",
@@ -665,7 +665,7 @@
 ],
 "1630559": [
 "la-lakers",
-"denver"
+"new-orleans"
 ],
 "1630560": [
 "utah",
@@ -685,7 +685,7 @@
 ],
 "1630572": [
 "la-lakers",
-"miami"
+"la-clippers"
 ],
 "1630573": [
 "boston",
@@ -693,11 +693,11 @@
 ],
 "1630574": [
 "philadelphia",
-"denver"
+"brooklyn"
 ],
 "1630577": [
 "san-antonio",
-"atlanta"
+"la-lakers"
 ],
 "1630578": [
 "houston",
@@ -705,11 +705,11 @@
 ],
 "1630579": [
 "milwaukee",
-"denver"
+"phoenix"
 ],
 "1630581": [
 "chicago",
-"houston"
+"denver"
 ],
 "1630583": [
 "dallas",
@@ -725,7 +725,7 @@
 ],
 "1630592": [
 "atlanta",
-"oklahoma-city"
+"sacramento"
 ],
 "1630595": [
 "detroit",
@@ -753,7 +753,7 @@
 ],
 "1630643": [
 "indiana",
-"new-orleans"
+"milwaukee"
 ],
 "1630658": [
 "orlando",
@@ -769,19 +769,19 @@
 ],
 "1630696": [
 "miami",
-"charlotte"
+"new-orleans"
 ],
 "1630700": [
 "atlanta",
-"la-lakers"
+"boston"
 ],
 "1630702": [
 "la-lakers",
-"dallas"
+"chicago"
 ],
 "1630703": [
 "portland",
-"la-clippers"
+"charlotte"
 ],
 "1631094": [
 "orlando",
@@ -789,15 +789,15 @@
 ],
 "1631095": [
 "houston",
-"chicago"
+"dallas"
 ],
 "1631096": [
 "oklahoma-city",
-"memphis"
+"la-lakers"
 ],
 "1631097": [
 "new-orleans",
-"indiana"
+"denver"
 ],
 "1631099": [
 "sacramento",
@@ -806,6 +806,10 @@
 "1631101": [
 "portland",
 "washington"
+],
+"1631104": [
+"indiana",
+"detroit"
 ],
 "1631105": [
 "detroit",
@@ -833,7 +837,7 @@
 ],
 "1631117": [
 "la-lakers",
-"orlando"
+"denver"
 ],
 "1631119": [
 "oklahoma-city",
@@ -841,11 +845,11 @@
 ],
 "1631121": [
 "new-orleans",
-"indiana"
+"new-york"
 ],
 "1631123": [
 "phoenix",
-"la-clippers"
+"new-orleans"
 ],
 "1631124": [
 "denver",
@@ -869,7 +873,7 @@
 ],
 "1631133": [
 "philadelphia",
-"washington"
+"chicago"
 ],
 "1631157": [
 "milwaukee",
@@ -877,19 +881,19 @@
 ],
 "1631159": [
 "chicago",
-"new-orleans"
+"la-lakers"
 ],
 "1631165": [
 "brooklyn",
-"orlando"
+"cleveland"
 ],
 "1631166": [
 "phoenix",
-"la-clippers"
+"indiana"
 ],
 "1631169": [
 "brooklyn",
-"denver"
+"charlotte"
 ],
 "1631170": [
 "milwaukee",
@@ -909,23 +913,23 @@
 ],
 "1631204": [
 "dallas",
-"chicago"
+"oklahoma-city"
 ],
 "1631212": [
 "cleveland",
-"la-lakers"
+"washington"
 ],
 "1631217": [
 "charlotte",
-"golden-state"
+"new-york"
 ],
 "1631218": [
 "toronto",
-"dallas"
+"sacramento"
 ],
 "1631221": [
 "phoenix",
-"la-lakers"
+"memphis"
 ],
 "1631222": [
 "la-lakers",
@@ -933,7 +937,7 @@
 ],
 "1631230": [
 "philadelphia",
-"charlotte"
+"la-lakers"
 ],
 "1631243": [
 "atlanta",
@@ -941,7 +945,7 @@
 ],
 "1631245": [
 "indiana",
-"denver"
+"chicago"
 ],
 "1631248": [
 "boston",
@@ -953,7 +957,7 @@
 ],
 "1631255": [
 "new-orleans",
-"indiana"
+"la-lakers"
 ],
 "1631260": [
 "milwaukee",
@@ -1001,15 +1005,15 @@
 ],
 "1641710": [
 "orlando",
-"la-clippers"
+"chicago"
 ],
 "1641711": [
 "la-clippers",
-"brooklyn"
+"la-lakers"
 ],
 "1641712": [
 "philadelphia",
-"washington"
+"phoenix"
 ],
 "1641713": [
 "memphis",
@@ -1029,11 +1033,11 @@
 ],
 "1641718": [
 "utah",
-"orlando"
+"denver"
 ],
 "1641722": [
 "chicago",
-"washington"
+"milwaukee"
 ],
 "1641723": [
 "utah",
@@ -1053,7 +1057,7 @@
 ],
 "1641730": [
 "brooklyn",
-"golden-state"
+"cleveland"
 ],
 "1641731": [
 "washington",
@@ -1061,11 +1065,11 @@
 ],
 "1641737": [
 "philadelphia",
-"chicago"
+"washington"
 ],
 "1641738": [
 "indiana",
-"portland"
+"san-antonio"
 ],
 "1641739": [
 "portland",
@@ -1085,15 +1089,11 @@
 ],
 "1641750": [
 "charlotte",
-"oklahoma-city"
+"milwaukee"
 ],
 "1641751": [
 "la-lakers",
-"new-orleans"
-],
-"1641755": [
-"toronto",
-"houston"
+"oklahoma-city"
 ],
 "1641757": [
 "la-clippers",
@@ -1105,7 +1105,7 @@
 ],
 "1641761": [
 "brooklyn",
-"indiana"
+"atlanta"
 ],
 "1641763": [
 "houston",
@@ -1129,7 +1129,7 @@
 ],
 "1641772": [
 "cleveland",
-"charlotte"
+"golden-state"
 ],
 "1641774": [
 "washington",
@@ -1157,7 +1157,7 @@
 ],
 "1641796": [
 "miami",
-"dallas"
+"cleveland"
 ],
 "1641807": [
 "cleveland",
@@ -1165,7 +1165,7 @@
 ],
 "1641809": [
 "chicago",
-"toronto"
+"phoenix"
 ],
 "1641824": [
 "chicago",
@@ -1181,7 +1181,7 @@
 ],
 "1641854": [
 "cleveland",
-"charlotte"
+"detroit"
 ],
 "1641869": [
 "toronto",
@@ -1221,11 +1221,11 @@
 ],
 "1642263": [
 "houston",
-"dallas"
+"cleveland"
 ],
 "1642264": [
 "san-antonio",
-"dallas"
+"golden-state"
 ],
 "1642266": [
 "toronto",
@@ -1241,7 +1241,7 @@
 ],
 "1642269": [
 "boston",
-"orlando"
+"philadelphia"
 ],
 "1642270": [
 "portland",
@@ -1253,11 +1253,11 @@
 ],
 "1642272": [
 "oklahoma-city",
-"san-antonio"
+"golden-state"
 ],
 "1642273": [
 "washington",
-"brooklyn"
+"detroit"
 ],
 "1642274": [
 "new-orleans",
@@ -1269,11 +1269,11 @@
 ],
 "1642276": [
 "milwaukee",
-"golden-state"
+"chicago"
 ],
 "1642277": [
 "indiana",
-"new-york"
+"cleveland"
 ],
 "1642278": [
 "new-york",
@@ -1281,7 +1281,7 @@
 ],
 "1642281": [
 "cleveland",
-"minnesota"
+"detroit"
 ],
 "1642284": [
 "sacramento",
@@ -1293,11 +1293,11 @@
 ],
 "1642345": [
 "phoenix",
-"chicago"
+"new-orleans"
 ],
 "1642346": [
 "phoenix",
-"chicago"
+"charlotte"
 ],
 "1642347": [
 "toronto",
@@ -1309,7 +1309,7 @@
 ],
 "1642349": [
 "oklahoma-city",
-"philadelphia"
+"new-orleans"
 ],
 "1642350": [
 "denver",
@@ -1325,19 +1325,19 @@
 ],
 "1642355": [
 "la-lakers",
-"dallas"
+"minnesota"
 ],
 "1642357": [
 "san-antonio",
-"philadelphia"
+"new-orleans"
 ],
 "1642358": [
 "new-orleans",
-"denver"
+"indiana"
 ],
 "1642359": [
 "new-york",
-"boston"
+"milwaukee"
 ],
 "1642363": [
 "oklahoma-city",
@@ -1357,11 +1357,11 @@
 ],
 "1642369": [
 "charlotte",
-"la-lakers"
+"oklahoma-city"
 ],
 "1642377": [
 "memphis",
-"indiana"
+"oklahoma-city"
 ],
 "1642382": [
 "portland",
@@ -1369,15 +1369,15 @@
 ],
 "1642383": [
 "dallas",
-"sacramento"
+"orlando"
 ],
 "1642384": [
 "houston",
-"memphis"
+"la-clippers"
 ],
 "1642389": [
 "minnesota",
-"houston"
+"toronto"
 ],
 "1642391": [
 "detroit",
@@ -1385,11 +1385,11 @@
 ],
 "1642394": [
 "la-clippers",
-"la-lakers"
+"cleveland"
 ],
 "1642403": [
 "detroit",
-"brooklyn"
+"la-lakers"
 ],
 "1642404": [
 "detroit",
@@ -1413,7 +1413,7 @@
 ],
 "1642484": [
 "atlanta",
-"dallas"
+"philadelphia"
 ],
 "1642502": [
 "golden-state",
@@ -1421,27 +1421,31 @@
 ],
 "1642504": [
 "milwaukee",
-"atlanta"
+"la-lakers"
 ],
 "1642578": [
 "washington",
 "brooklyn"
 ],
+"1642615": [
+"toronto",
+"oklahoma-city"
+],
 "1642843": [
 "dallas",
-"charlotte"
+"golden-state"
 ],
 "1642844": [
 "san-antonio",
-"portland"
+"philadelphia"
 ],
 "1642845": [
 "philadelphia",
-"san-antonio"
+"portland"
 ],
 "1642846": [
 "utah",
-"dallas"
+"la-lakers"
 ],
 "1642847": [
 "new-orleans",
@@ -1465,11 +1469,11 @@
 ],
 "1642852": [
 "new-orleans",
-"golden-state"
+"brooklyn"
 ],
 "1642853": [
 "phoenix",
-"portland"
+"charlotte"
 ],
 "1642854": [
 "atlanta",
@@ -1485,7 +1489,7 @@
 ],
 "1642857": [
 "milwaukee",
-"oklahoma-city"
+"denver"
 ],
 "1642859": [
 "orlando",
@@ -1497,11 +1501,11 @@
 ],
 "1642862": [
 "charlotte",
-"golden-state"
+"chicago"
 ],
 "1642863": [
 "phoenix",
-"la-clippers"
+"brooklyn"
 ],
 "1642864": [
 "boston",
@@ -1509,15 +1513,15 @@
 ],
 "1642865": [
 "golden-state",
-"washington"
+"houston"
 ],
 "1642866": [
 "minnesota",
-"chicago"
+"dallas"
 ],
 "1642867": [
 "toronto",
-"dallas"
+"sacramento"
 ],
 "1642868": [
 "san-antonio",
@@ -1529,7 +1533,7 @@
 ],
 "1642873": [
 "boston",
-"charlotte"
+"utah"
 ],
 "1642874": [
 "brooklyn",
@@ -1537,11 +1541,11 @@
 ],
 "1642875": [
 "sacramento",
-"brooklyn"
+"toronto"
 ],
 "1642876": [
 "la-lakers",
-"memphis"
+"detroit"
 ],
 "1642877": [
 "oklahoma-city",
@@ -1553,7 +1557,7 @@
 ],
 "1642879": [
 "brooklyn",
-"new-orleans"
+"atlanta"
 ],
 "1642880": [
 "milwaukee",
@@ -1569,11 +1573,11 @@
 ],
 "1642883": [
 "charlotte",
-"la-clippers"
+"portland"
 ],
 "1642884": [
 "miami",
-"la-clippers"
+"la-lakers"
 ],
 "1642885": [
 "new-york",
@@ -1601,7 +1605,7 @@
 ],
 "1642911": [
 "minnesota",
-"milwaukee"
+"washington"
 ],
 "1642912": [
 "minnesota",
@@ -1625,7 +1629,7 @@
 ],
 "1642928": [
 "sacramento",
-"brooklyn"
+"milwaukee"
 ],
 "1642942": [
 "memphis",
@@ -1637,7 +1641,7 @@
 ],
 "1642949": [
 "la-clippers",
-"dallas"
+"new-orleans"
 ],
 "1642951": [
 "sacramento",
@@ -1653,15 +1657,15 @@
 ],
 "1642962": [
 "brooklyn",
-"denver"
+"orlando"
 ],
 "1642964": [
 "oklahoma-city",
-"charlotte"
+"san-antonio"
 ],
 "1643018": [
 "golden-state",
-"charlotte"
+"denver"
 ],
 "1643022": [
 "new-york",
@@ -1669,7 +1673,7 @@
 ],
 "1643024": [
 "la-lakers",
-"portland"
+"boston"
 ],
 "1643052": [
 "brooklyn",
@@ -1681,11 +1685,11 @@
 ],
 "1643133": [
 "memphis",
-"dallas"
+"boston"
 ],
 "1643257": [
 "portland",
-"la-lakers"
+"dallas"
 ],
 "1643265": [
 "utah",
@@ -1693,7 +1697,7 @@
 ],
 "1643407": [
 "washington",
-"portland"
+"san-antonio"
 ],
 "1643408": [
 "utah",
@@ -1705,7 +1709,7 @@
 ],
 "1643410": [
 "chicago",
-"denver"
+"charlotte"
 ],
 "1643411": [
 "sacramento",
@@ -1717,7 +1721,7 @@
 ],
 "1643413": [
 "la-clippers",
-"orlando"
+"atlanta"
 ],
 "1643414": [
 "brooklyn",
@@ -1725,7 +1729,7 @@
 ],
 "1643415": [
 "milwaukee",
-"detroit"
+"la-lakers"
 ],
 "1643416": [
 "boston",
@@ -1737,7 +1741,7 @@
 ],
 "1643418": [
 "la-lakers",
-"la-clippers"
+"milwaukee"
 ],
 "1643419": [
 "charlotte",
@@ -1745,11 +1749,11 @@
 ],
 "1643509": [
 "cleveland",
-"miami"
+"detroit"
 ],
 "1643510": [
 "memphis",
-"denver"
+"charlotte"
 ],
 "1643512": [
 "toronto",
@@ -1765,11 +1769,11 @@
 ],
 "1643517": [
 "chicago",
-"dallas"
+"oklahoma-city"
 ],
 "1643519": [
 "san-antonio",
-"chicago"
+"toronto"
 ],
 "1643520": [
 "phoenix",
@@ -1797,15 +1801,15 @@
 ],
 "1643547": [
 "dallas",
-"orlando"
+"washington"
 ],
 "1643548": [
 "brooklyn",
-"portland"
+"minnesota"
 ],
 "1643551": [
 "san-antonio",
-"indiana"
+"washington"
 ],
 "1643552": [
 "indiana",
@@ -1813,7 +1817,7 @@
 ],
 "1643553": [
 "miami",
-"dallas"
+"la-lakers"
 ],
 "1643555": [
 "new-orleans",
@@ -1849,11 +1853,11 @@
 ],
 "1643588": [
 "dallas",
-"la-lakers"
+"golden-state"
 ],
 "1643589": [
 "new-york",
-"atlanta"
+"boston"
 ],
 "1643590": [
 "washington",
@@ -1861,7 +1865,7 @@
 ],
 "1643591": [
 "chicago",
-"charlotte"
+"houston"
 ],
 "1643593": [
 "orlando",
@@ -1885,11 +1889,11 @@
 ],
 "1643637": [
 "chicago",
-"charlotte"
+"atlanta"
 ],
 "1643640": [
 "cleveland",
-"indiana"
+"memphis"
 ],
 "1643717": [
 "oklahoma-city",
@@ -1897,7 +1901,7 @@
 ],
 "1643721": [
 "la-lakers",
-"utah"
+"milwaukee"
 ],
 "1643738": [
 "new-orleans",
@@ -1905,7 +1909,7 @@
 ],
 "1643813": [
 "denver",
-"cleveland"
+"la-clippers"
 ],
 "178683": [
 "philadelphia",
@@ -1921,7 +1925,7 @@
 ],
 "201143": [
 "golden-state",
-"washington"
+"miami"
 ],
 "201144": [
 "boston",
@@ -1929,7 +1933,7 @@
 ],
 "201572": [
 "la-clippers",
-"la-lakers"
+"toronto"
 ],
 "201599": [
 "new-orleans",
@@ -1937,15 +1941,15 @@
 ],
 "201935": [
 "cleveland",
-"orlando"
+"sacramento"
 ],
 "201939": [
 "golden-state",
-"minnesota"
+"san-antonio"
 ],
 "201942": [
 "denver",
-"la-clippers"
+"portland"
 ],
 "201950": [
 "portland",
@@ -1957,7 +1961,7 @@
 ],
 "202681": [
 "dallas",
-"houston"
+"la-lakers"
 ],
 "202691": [
 "miami",
@@ -1965,7 +1969,7 @@
 ],
 "202695": [
 "toronto",
-"la-lakers"
+"new-orleans"
 ],
 "202696": [
 "orlando",
@@ -1973,7 +1977,7 @@
 ],
 "202699": [
 "san-antonio",
-"denver"
+"washington"
 ],
 "202710": [
 "golden-state",
@@ -1997,11 +2001,11 @@
 ],
 "203084": [
 "san-antonio",
-"memphis"
+"new-york"
 ],
 "203110": [
 "golden-state",
-"cleveland"
+"charlotte"
 ],
 "203114": [
 "washington",
@@ -2009,11 +2013,11 @@
 ],
 "203468": [
 "atlanta",
-"cleveland"
+"denver"
 ],
 "203471": [
 "charlotte",
-"portland"
+"la-lakers"
 ],
 "203484": [
 "philadelphia",
@@ -2021,11 +2025,11 @@
 ],
 "203497": [
 "minnesota",
-"philadelphia"
+"la-lakers"
 ],
 "203500": [
 "houston",
-"milwaukee"
+"san-antonio"
 ],
 "203501": [
 "miami",
@@ -2045,11 +2049,11 @@
 ],
 "203924": [
 "memphis",
-"new-york"
+"denver"
 ],
 "203932": [
 "la-clippers",
-"washington"
+"charlotte"
 ],
 "203935": [
 "houston",
@@ -2057,7 +2061,7 @@
 ],
 "203937": [
 "toronto",
-"brooklyn"
+"sacramento"
 ],
 "203944": [
 "brooklyn",
@@ -2069,7 +2073,7 @@
 ],
 "203954": [
 "philadelphia",
-"minnesota"
+"denver"
 ],
 "203991": [
 "houston",
@@ -2077,11 +2081,11 @@
 ],
 "203992": [
 "houston",
-"philadelphia"
+"charlotte"
 ],
 "203994": [
 "utah",
-"la-lakers"
+"chicago"
 ],
 "203999": [
 "denver",
@@ -2089,7 +2093,7 @@
 ],
 "204001": [
 "golden-state",
-"washington"
+"charlotte"
 ],
 "204456": [
 "indiana",
@@ -2097,6 +2101,6 @@
 ],
 "2544": [
 "philadelphia",
-"brooklyn"
+"orlando"
 ]
 }
