@@ -63,8 +63,8 @@
   if(sh){var url=sh.getAttribute('data-url'),txt=sh.getAttribute('data-text'),msg=sh.querySelector('.share-msg');
     var f=sh.querySelector('.share-url');f.addEventListener('click',function(){f.select();});
     sh.querySelector('.share-copybtn').addEventListener('click',function(){
-      if(navigator.clipboard){navigator.clipboard.writeText(txt+'\n'+url).then(function(){msg.textContent='Text + link copied.';},function(){msg.textContent='Copy blocked here. Select the link above.';});}
-      else{f.select();msg.textContent='Select the link above to copy it.';}});
+      if(navigator.clipboard){navigator.clipboard.writeText(txt+'\n'+url).then(function(){msg.textContent='Text + link copied.';},function(){f.hidden=false;f.select();msg.textContent='Copy blocked here. Select the link above.';});}
+      else{f.hidden=false;f.select();msg.textContent='Select the link above to copy it.';}});
     var nb=sh.querySelector('.share-native');
     if(nb&&navigator.share){nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:document.title,text:txt,url:url}).catch(function(){});});}
   }

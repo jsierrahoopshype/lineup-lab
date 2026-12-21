@@ -169,8 +169,6 @@ svg[data-sel] .nd.me .dot{stroke:#FF5CA8;stroke-width:4}
 .mix{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:.35rem 0 .3rem;background:var(--surface-hover)}
 .mix span{display:block;height:100%}
 .z0{background:#8B7CFF}.z1{background:#c9c3ff}.z2{background:#FF5CA8}
-.mixl{display:flex;flex-wrap:wrap;gap:.15rem .9rem;font-size:.76rem;color:var(--text-secondary);font-variant-numeric:tabular-nums}
-.mixl i{display:inline-block;width:.7rem;height:.7rem;border-radius:3px;margin-right:.3rem;vertical-align:-1px}
 .cards2{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}
 @media(min-width:760px){.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.65rem .75rem;min-width:0}
@@ -208,4 +206,65 @@ a.hm-trade-him:hover{filter:brightness(1.08);color:#fff;text-decoration:none}
 .soc-wa{background:#1a9e4b}.soc-reddit{background:#d93a00}.soc-telegram{background:#1f88bf}
 .share-msg{font-size:12px;color:#9be7b0;min-height:16px;text-align:center;margin-top:.5rem}
 .share-native{display:block;margin:.7rem auto 0;background:transparent;color:#fff;border:1.5px solid #8B7CFF;border-radius:10px;font:inherit;font-weight:600;font-size:14px;padding:0 18px;min-height:44px;cursor:pointer}
+/* duo pages: one compact table, one shot-mix table, inline links, a one-row share bar */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.dirs{row-gap:0;margin-top:.1rem;align-items:center}
+.dirs a{display:inline-flex;align-items:center;gap:.3em;min-height:44px}
+.netinfo li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}
+.duo .block{margin-bottom:1.1rem}
+.duo .lede{margin-bottom:.8rem}.duo .lede b{white-space:nowrap}
+.duo h1{line-height:1.25}
+.duo .lnav{margin-bottom:.8rem}
+.tm.solo{display:inline-flex;min-height:44px;margin:-.5rem 0 .5rem}
+.tw{container:tw/inline-size}
+table.dt{hyphens:none;width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--border);border-radius:12px;font-size:.8rem;font-variant-numeric:tabular-nums}
+.dt th,.dt td{padding:0 .5rem;text-align:right;font-weight:400;white-space:nowrap}
+.dt th:first-child{text-align:left}
+.dt thead th{padding-top:.4rem;padding-bottom:.4rem;font-size:.68rem;line-height:1.2;font-weight:700;color:var(--text-secondary);vertical-align:bottom;white-space:normal}
+.dt tbody th,.dt tbody td{border-top:1px solid var(--surface-hover)}
+.dt tbody th a{display:inline-flex;align-items:center;min-height:44px;color:var(--text)}
+.dt tbody th a:hover{color:var(--accent)}
+.dt .st th{background:#fafafa;white-space:normal}
+.dt .st .tm{display:flex;font-weight:700}
+.dt .mm{display:none}
+.dt.mx tbody th{width:52%;white-space:normal;line-height:1.25;padding-top:.45rem;padding-bottom:.5rem;font-weight:600}
+.dt.mx thead th{white-space:nowrap}
+@container tw (width < 560px){
+.dt.sn .mn{display:none}
+.dt.sn .mm{display:block;font-size:.68rem;line-height:1.2;color:var(--text-secondary)}
+.dt th,.dt td{padding-left:.3rem;padding-right:.3rem}
+.dt th:first-child{padding-left:.55rem}.dt th:last-child,.dt td:last-child,.dt.sn :nth-child(5){padding-right:.55rem}
+table.dt{hyphens:manual}table.dt.sn{table-layout:fixed}.dt.sn thead th{font-size:.6rem}
+.dt.sn thead th:nth-child(2),.dt.sn thead th:nth-child(3){width:21%}.dt.sn thead th:nth-child(1){width:21%}.dt.sn thead th:nth-child(4){width:17%}.dt.sn thead th:nth-child(5){width:20%}
+.dt.mx tbody th{width:44%}}
+@container tw (width < 336px){
+.dt.sn{font-size:.74rem}
+.dt.sn thead th{font-size:.54rem}.dt.sn .mm{font-size:.62rem}
+.dt.sn th,.dt.sn td{padding-left:.15rem;padding-right:.15rem}
+.dt.sn th:first-child{padding-left:.4rem}.dt.sn :nth-child(5){padding-right:.4rem}
+table.dt{table-layout:fixed}
+.dt.sn thead th:nth-child(1){width:23%}.dt.sn thead th:nth-child(2),.dt.sn thead th:nth-child(3){width:20%}.dt.sn thead th:nth-child(5){width:20%}.dt.sn thead th:nth-child(4){width:17%}
+.dt.mx thead th{font-size:.58rem}.dt.mx i{margin-right:.15rem}
+.dt.mx thead th:nth-child(1){width:37%}.dt.mx thead th:nth-child(2){width:17%}.dt.mx thead th:nth-child(3){width:29%}.dt.mx thead th:nth-child(4){width:17%}}
+.dt.mx .mix{height:8px;margin:.3rem 0 0}
+.dt.mx i{display:inline-block;width:.6rem;height:.6rem;border-radius:3px;margin-right:.25rem}
+.courts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
+.courts .card{padding:.45rem}
+.courts h3{font-size:.76rem;margin:0}
+.lkt{display:flex;flex-wrap:wrap;align-items:center;gap:0 .9rem;font-size:.8rem}
+.lkt b{font-weight:700}
+.lkt a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}
+.lkt .g{display:flex;flex-wrap:wrap;align-items:center;gap:0 .9rem}
+.share.sharec{padding:.6rem .65rem;margin:1rem 0 .7rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;border-radius:12px}
+.sharec h2{margin:0 auto 0 0;font-size:.9rem}
+.sharec [hidden]{display:none}
+.sharec .share-native{margin:0;font-size:13px;padding:0 12px}
+.sharec .share-url{flex:1 0 100%}
+.sharec .share-social{display:grid;grid-template-columns:repeat(6,minmax(44px,1fr));gap:.4rem;flex:1 0 100%;max-width:none;margin:0}
+.sharec .soc{padding:0}
+.sharec .share-msg{flex:1 0 100%;min-height:0;margin:0}
+.sharec .share-msg:empty{position:absolute}
+@media(max-width:359px){.sharec .share-social{grid-template-columns:repeat(3,minmax(44px,1fr))}}
+@media(max-width:759px){.sharec .soc span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(min-width:760px){.sharec .share-social{flex:0 1 auto;order:1;grid-template-columns:repeat(6,auto)}.sharec .soc{padding:0 12px}.sharec .share-msg,.sharec .share-url{order:2}}
 .soc-x::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zM17.61 20.64h2.04L6.49 3.24H4.3z%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zM17.61 20.64h2.04L6.49 3.24H4.3z%22/%3E%3C/svg%3E')}.soc-bsky::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M12 10.8C10.91 8.69 7.95 4.75 5.2 2.81 2.57.94 1.56 1.27.9 1.57.14 1.91 0 3.08 0 3.77c0 .69.38 5.65.62 6.48.82 2.74 3.71 3.66 6.38 3.36-3.91.58-7.39 2.01-2.83 7.08 5.01 5.19 6.87-1.11 7.82-4.31.95 3.2 2.05 9.27 7.73 4.31 4.27-4.31 1.17-6.5-2.74-7.08 2.67.3 5.57-.63 6.38-3.36C23.62 9.42 24 4.46 24 3.77c0-.69-.14-1.86-.9-2.2-.66-.3-1.66-.62-4.3 1.24C16.05 4.75 13.09 8.69 12 10.8z%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M12 10.8C10.91 8.69 7.95 4.75 5.2 2.81 2.57.94 1.56 1.27.9 1.57.14 1.91 0 3.08 0 3.77c0 .69.38 5.65.62 6.48.82 2.74 3.71 3.66 6.38 3.36-3.91.58-7.39 2.01-2.83 7.08 5.01 5.19 6.87-1.11 7.82-4.31.95 3.2 2.05 9.27 7.73 4.31 4.27-4.31 1.17-6.5-2.74-7.08 2.67.3 5.57-.63 6.38-3.36C23.62 9.42 24 4.46 24 3.77c0-.69-.14-1.86-.9-2.2-.66-.3-1.66-.62-4.3 1.24C16.05 4.75 13.09 8.69 12 10.8z%22/%3E%3C/svg%3E')}.soc-fb::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8v8.44C19.61 23.08 24 18.09 24 12.07z%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8v8.44C19.61 23.08 24 18.09 24 12.07z%22/%3E%3C/svg%3E')}.soc-wa::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.16c-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.14-.18.19-.3.29-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88M20.46 3.49A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.42%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.16c-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.14-.18.19-.3.29-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88M20.46 3.49A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.42%22/%3E%3C/svg%3E')}.soc-reddit::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.74c.69 0 1.25.56 1.25 1.25a1.25 1.25 0 0 1-2.5.06l-2.6-.55-.8 3.75c1.83.07 3.48.63 4.68 1.49.31-.31.73-.49 1.21-.49.97 0 1.75.79 1.75 1.75 0 .72-.44 1.33-1.01 1.61.03.17.04.34.04.52 0 2.7-3.13 4.87-7 4.87-3.88 0-7-2.17-7-4.87 0-.18.01-.37.04-.53A1.75 1.75 0 0 1 4.03 12c0-.97.79-1.75 1.75-1.75.46 0 .9.2 1.21.49 1.21-.88 2.88-1.43 4.74-1.49l.89-4.18a.34.34 0 0 1 .14-.2.35.35 0 0 1 .24-.04l2.91.62a1.21 1.21 0 0 1 1.11-.7zM9.25 12c-.69 0-1.25.56-1.25 1.25 0 .69.56 1.25 1.25 1.25.69 0 1.25-.56 1.25-1.25 0-.69-.56-1.25-1.25-1.25zm5.5 0c-.69 0-1.25.56-1.25 1.25 0 .69.56 1.25 1.25 1.25.69 0 1.25-.56 1.25-1.25 0-.69-.56-1.25-1.25-1.25zm-5.47 3.99a.33.33 0 0 0-.23.09.33.33 0 0 0 0 .47c.84.84 2.48.91 2.96.91.48 0 2.11-.06 2.96-.91a.36.36 0 0 0 .03-.47.33.33 0 0 0-.46 0c-.55.53-1.69.73-2.51.73-.83 0-1.98-.2-2.51-.73a.33.33 0 0 0-.24-.09z%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.74c.69 0 1.25.56 1.25 1.25a1.25 1.25 0 0 1-2.5.06l-2.6-.55-.8 3.75c1.83.07 3.48.63 4.68 1.49.31-.31.73-.49 1.21-.49.97 0 1.75.79 1.75 1.75 0 .72-.44 1.33-1.01 1.61.03.17.04.34.04.52 0 2.7-3.13 4.87-7 4.87-3.88 0-7-2.17-7-4.87 0-.18.01-.37.04-.53A1.75 1.75 0 0 1 4.03 12c0-.97.79-1.75 1.75-1.75.46 0 .9.2 1.21.49 1.21-.88 2.88-1.43 4.74-1.49l.89-4.18a.34.34 0 0 1 .14-.2.35.35 0 0 1 .24-.04l2.91.62a1.21 1.21 0 0 1 1.11-.7zM9.25 12c-.69 0-1.25.56-1.25 1.25 0 .69.56 1.25 1.25 1.25.69 0 1.25-.56 1.25-1.25 0-.69-.56-1.25-1.25-1.25zm5.5 0c-.69 0-1.25.56-1.25 1.25 0 .69.56 1.25 1.25 1.25.69 0 1.25-.56 1.25-1.25 0-.69-.56-1.25-1.25-1.25zm-5.47 3.99a.33.33 0 0 0-.23.09.33.33 0 0 0 0 .47c.84.84 2.48.91 2.96.91.48 0 2.11-.06 2.96-.91a.36.36 0 0 0 .03-.47.33.33 0 0 0-.46 0c-.55.53-1.69.73-2.51.73-.83 0-1.98-.2-2.51-.73a.33.33 0 0 0-.24-.09z%22/%3E%3C/svg%3E')}.soc-telegram::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M11.94 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.06 0zm4.96 7.22c.1 0 .32.02.47.14a.51.51 0 0 1 .17.33c.02.09.04.31.02.47-.18 1.9-.96 6.5-1.36 8.63-.17.9-.5 1.2-.82 1.23-.7.06-1.23-.46-1.9-.9-1.06-.7-1.65-1.12-2.68-1.8-1.19-.78-.42-1.21.26-1.91.18-.18 3.25-2.98 3.31-3.23 0-.03.01-.15-.06-.21-.07-.06-.17-.04-.25-.02-.1.02-1.79 1.14-5.06 3.34-.48.33-.91.49-1.3.48-.43 0-1.25-.24-1.86-.44-.75-.24-1.35-.37-1.3-.79.03-.21.33-.43.89-.66 3.5-1.52 5.83-2.53 7-3.01 3.33-1.39 4.02-1.63 4.48-1.63z%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23000%22 d=%22M11.94 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.06 0zm4.96 7.22c.1 0 .32.02.47.14a.51.51 0 0 1 .17.33c.02.09.04.31.02.47-.18 1.9-.96 6.5-1.36 8.63-.17.9-.5 1.2-.82 1.23-.7.06-1.23-.46-1.9-.9-1.06-.7-1.65-1.12-2.68-1.8-1.19-.78-.42-1.21.26-1.91.18-.18 3.25-2.98 3.31-3.23 0-.03.01-.15-.06-.21-.07-.06-.17-.04-.25-.02-.1.02-1.79 1.14-5.06 3.34-.48.33-.91.49-1.3.48-.43 0-1.25-.24-1.86-.44-.75-.24-1.35-.37-1.3-.79.03-.21.33-.43.89-.66 3.5-1.52 5.83-2.53 7-3.01 3.33-1.39 4.02-1.63 4.48-1.63z%22/%3E%3C/svg%3E')}

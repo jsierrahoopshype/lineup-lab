@@ -71,6 +71,23 @@ class Units(unittest.TestCase):
         g = P.pair_table(A, [])
         self.assertEqual((int(g['n'][0]), int(g['n_lh'][0]), int(g['n_hl'][0])), (3, 2, 1))
 
+    def test_shot_shares_add_up_to_100(self):
+        self.assertEqual(P.whole_pcts([1, 1, 1]), [34, 33, 33])
+        self.assertEqual(P.whole_pcts([702, 822, 9]), [46, 53, 1])  # a rare zone never reads 0%
+        self.assertEqual(P.whole_pcts([0, 0, 5]), [0, 0, 100])
+        self.assertEqual(P.whole_pcts([0, 0, 0]), [0, 0, 0])
+        for z in ([713, 40, 1], [3, 5, 7], [999, 1, 1], [17, 0, 6]):
+            self.assertEqual(sum(P.whole_pcts(z)), 100, z)
+
+    def test_short_names_tell_brothers_apart(self):
+        old = P.NAMES
+        P.NAMES = {'1': 'Marcus Morris', '2': 'Markieff Morris', '3': 'Tim Duncan'}
+        try:
+            self.assertEqual(P.short_names('1', '2'), ('Marcus', 'Markieff'))
+            self.assertEqual(P.short_names('1', '3'), ('Morris', 'Duncan'))
+        finally:
+            P.NAMES = old
+
 
 @unittest.skipUnless(os.path.exists(os.path.join(DOCS, 'sitemap.xml')), 'docs/passing not built')
 class Site(unittest.TestCase):
@@ -143,11 +160,42 @@ class Site(unittest.TestCase):
             for src in re.findall(r'<script[^>]*src="([^"]+)"', self.read(p)):
                 self.assertTrue(src.startswith('https://hoopsmatic.com/'), (p, src))
 
+    def duo_pages(self):
+        """Every real duo page (not the reverse-direction forwards)."""
+        for p in glob.glob(os.path.join(DOCS, 'duo', '*', 'index.html')):
+            s = self.read(p)
+            if 'http-equiv="refresh"' not in s:
+                yield p, s
+
     def test_three_pointers_last(self):
-        s = self.read(sorted(glob.glob(os.path.join(DOCS, 'duo', '*', 'index.html')))[0])
-        if 'class="mixl"' in s:
-            self.assertLess(s.index('Mid-range'), s.index('3-pointers'))
-            self.assertLess(s.index('At the rim'), s.index('Mid-range'))
+        for p, s in self.duo_pages():
+            head = s[s.index('<table class="dt mx">'):].split('</thead>')[0]
+            self.assertLess(head.index('Rim<'), head.index('Mid-range<'), p)
+            self.assertLess(head.index('Mid-range<'), head.index('3PT<'), p)
+
+    def test_duo_shot_mix_adds_up(self):
+        for p, s in self.duo_pages():
+            mix = s[s.index('<table class="dt mx">'):].split('</table>')[0]
+            rows = re.findall(r'<tr><th scope="row">.*?</tr>', mix)
+            self.assertEqual(len(rows), 2, p)
+            for r in rows:
+                v = [int(x) for x in re.findall(r'<td>(\d+)%</td>', r)]
+                self.assertTrue(sum(v) == 100 or '<td>-</td>' in r, (p, v))
+
+    def test_duo_headshots_have_names(self):
+        for p, s in self.duo_pages():
+            for alt in re.findall(r'<img[^>]*alt="([^"]*)"', s.split('</h1>')[0]):
+                self.assertTrue(alt and alt in s.split('<h1>')[1], p)
+
+    def test_duo_team_shown_once_per_stint(self):
+        for p, s in self.duo_pages():
+            if '<table class="dt sn">' not in s:
+                self.assertIn('class="tm solo"', s, p)  # one season with one team
+                continue
+            tbl = s[s.index('<table class="dt sn">'):].split('</table>')[0]
+            teams = re.findall(r'<tr class="st">.*?<span>([^<]+)</span>', tbl)
+            self.assertTrue(teams, p)
+            self.assertFalse([t for t, u in zip(teams, teams[1:]) if t == u], p)
 
 
 if __name__ == '__main__':
