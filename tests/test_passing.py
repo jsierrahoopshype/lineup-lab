@@ -160,6 +160,14 @@ class Site(unittest.TestCase):
             for src in re.findall(r'<script[^>]*src="([^"]+)"', self.read(p)):
                 self.assertTrue(src.startswith('https://hoopsmatic.com/'), (p, src))
 
+    def test_phone_share_button_starts_hidden(self):
+        # .share-native has its own display, which would win over the hidden attribute
+        self.assertIn('.share [hidden]{display:none}', self.read(os.path.join(DOCS, 'assets', 'passing.css')))
+        self.assertIn("if(nb&&navigator.share){nb.hidden=false;", self.read(os.path.join(DOCS, 'assets', 'passing.js')))
+        for p in self.pages:
+            for b in re.findall(r'<button[^>]*class="share-native"[^>]*>', self.read(p)):
+                self.assertIn(' hidden', b, p)
+
     def duo_pages(self):
         """Every real duo page (not the reverse-direction forwards)."""
         for p in glob.glob(os.path.join(DOCS, 'duo', '*', 'index.html')):

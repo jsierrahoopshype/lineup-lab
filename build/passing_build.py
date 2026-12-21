@@ -366,6 +366,8 @@ a.hm-trade-him:hover{filter:brightness(1.08);color:#fff;text-decoration:none}
 .soc-x{background:#000;border:1px solid #333}.soc-bsky{background:#0a85ff}.soc-fb{background:#1877f2}
 .soc-wa{background:#1a9e4b}.soc-reddit{background:#d93a00}.soc-telegram{background:#1f88bf}
 .share-msg{font-size:12px;color:#9be7b0;min-height:16px;text-align:center;margin-top:.5rem}
+/* the script unhides the phone share button only where the browser can share */
+.share [hidden]{display:none}
 .share-native{display:block;margin:.7rem auto 0;background:transparent;color:#fff;border:1.5px solid #8B7CFF;border-radius:10px;font:inherit;font-weight:600;font-size:14px;padding:0 18px;min-height:44px;cursor:pointer}
 /* duo pages: one compact table, one shot-mix table, inline links, a one-row share bar */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -418,7 +420,6 @@ table.dt{table-layout:fixed}
 .lkt .g{display:flex;flex-wrap:wrap;align-items:center;gap:0 .9rem}
 .share.sharec{padding:.6rem .65rem;margin:1rem 0 .7rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;border-radius:12px}
 .sharec h2{margin:0 auto 0 0;font-size:.9rem}
-.sharec [hidden]{display:none}
 .sharec .share-native{margin:0;font-size:13px;padding:0 12px}
 .sharec .share-url{flex:1 0 100%}
 .sharec .share-social{display:grid;grid-template-columns:repeat(6,minmax(44px,1fr));gap:.4rem;flex:1 0 100%;max-width:none;margin:0}
