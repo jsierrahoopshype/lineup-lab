@@ -64,7 +64,7 @@ COLORS = {'ATL': '#C8102E', 'BOS': '#007A33', 'BKN': '#222222', 'CHA': '#1D1160'
           'OKC': '#007AC1', 'ORL': '#0077C0', 'PHI': '#006BB6', 'PHX': '#1D1160', 'POR': '#C8102E',
           'SAC': '#5A2D81', 'SAS': '#333F48', 'TOR': '#CE1141', 'UTA': '#002B5C', 'WAS': '#002B5C'}
 
-ZONES = ['At the rim', 'Mid-range', '3-pointers']  # 3-pointers always last
+ZONES = ['Rim', 'Mid-range', '3PT']  # 3-pointers always last
 
 
 def season_label(s):
@@ -192,10 +192,21 @@ def player_link_url(pid):
     return LB.player_url(pid) if pid in LB.PSLUG else None
 
 
-def plink(pid):
+def plink(pid, text=None):
     u = player_link_url(pid)
-    n = esc(name(pid))
+    n = esc(text or name(pid))
     return f'<a href="{u}">{n}</a>' if u else n
+
+
+def short_names(a, b):
+    """Last names, or first names for two players who share one (the Morris twins)."""
+    la, lb = LB.last_name(name(a)), LB.last_name(name(b))
+    if la.split()[0] == lb.split()[0]:
+        fa, fb = LB.split_name(name(a))[0], LB.split_name(name(b))[0]
+        if fa and fb and fa != fb:
+            return fa, fb
+        return name(a), name(b)
+    return la, lb
 
 
 def duo_path(lo, hi):
@@ -205,6 +216,12 @@ def duo_path(lo, hi):
 
 def duo_url(lo, hi):
     return SITE + duo_path(lo, hi) if (lo, hi) in DUO_PAGES else None
+
+
+def mate_link(pid, mate):
+    """The teammate's name, linked to the pair's page (his own when they have none)."""
+    u = duo_url(*sorted((pid, mate), key=int))
+    return f'<a href="{u}">{esc(name(mate))}</a>' if u else plink(mate)
 
 
 def team_url(code):
@@ -313,8 +330,6 @@ svg[data-sel] .nd.me .dot{stroke:#FF5CA8;stroke-width:4}
 .mix{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:.35rem 0 .3rem;background:var(--surface-hover)}
 .mix span{display:block;height:100%}
 .z0{background:#8B7CFF}.z1{background:#c9c3ff}.z2{background:#FF5CA8}
-.mixl{display:flex;flex-wrap:wrap;gap:.15rem .9rem;font-size:.76rem;color:var(--text-secondary);font-variant-numeric:tabular-nums}
-.mixl i{display:inline-block;width:.7rem;height:.7rem;border-radius:3px;margin-right:.3rem;vertical-align:-1px}
 .cards2{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}
 @media(min-width:760px){.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.65rem .75rem;min-width:0}
@@ -352,6 +367,67 @@ a.hm-trade-him:hover{filter:brightness(1.08);color:#fff;text-decoration:none}
 .soc-wa{background:#1a9e4b}.soc-reddit{background:#d93a00}.soc-telegram{background:#1f88bf}
 .share-msg{font-size:12px;color:#9be7b0;min-height:16px;text-align:center;margin-top:.5rem}
 .share-native{display:block;margin:.7rem auto 0;background:transparent;color:#fff;border:1.5px solid #8B7CFF;border-radius:10px;font:inherit;font-weight:600;font-size:14px;padding:0 18px;min-height:44px;cursor:pointer}
+/* duo pages: one compact table, one shot-mix table, inline links, a one-row share bar */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.dirs{row-gap:0;margin-top:.1rem;align-items:center}
+.dirs a{display:inline-flex;align-items:center;gap:.3em;min-height:44px}
+.netinfo li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}
+.duo .block{margin-bottom:1.1rem}
+.duo .lede{margin-bottom:.8rem}.duo .lede b{white-space:nowrap}
+.duo h1{line-height:1.25}
+.duo .lnav{margin-bottom:.8rem}
+.tm.solo{display:inline-flex;min-height:44px;margin:-.5rem 0 .5rem}
+.tw{container:tw/inline-size}
+table.dt{hyphens:none;width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--border);border-radius:12px;font-size:.8rem;font-variant-numeric:tabular-nums}
+.dt th,.dt td{padding:0 .5rem;text-align:right;font-weight:400;white-space:nowrap}
+.dt th:first-child{text-align:left}
+.dt thead th{padding-top:.4rem;padding-bottom:.4rem;font-size:.68rem;line-height:1.2;font-weight:700;color:var(--text-secondary);vertical-align:bottom;white-space:normal}
+.dt tbody th,.dt tbody td{border-top:1px solid var(--surface-hover)}
+.dt tbody th a{display:inline-flex;align-items:center;min-height:44px;color:var(--text)}
+.dt tbody th a:hover{color:var(--accent)}
+.dt .st th{background:#fafafa;white-space:normal}
+.dt .st .tm{display:flex;font-weight:700}
+.dt .mm{display:none}
+.dt.mx tbody th{width:52%;white-space:normal;line-height:1.25;padding-top:.45rem;padding-bottom:.5rem;font-weight:600}
+.dt.mx thead th{white-space:nowrap}
+@container tw (width < 560px){
+.dt.sn .mn{display:none}
+.dt.sn .mm{display:block;font-size:.68rem;line-height:1.2;color:var(--text-secondary)}
+.dt th,.dt td{padding-left:.3rem;padding-right:.3rem}
+.dt th:first-child{padding-left:.55rem}.dt th:last-child,.dt td:last-child,.dt.sn :nth-child(5){padding-right:.55rem}
+table.dt{hyphens:manual}table.dt.sn{table-layout:fixed}.dt.sn thead th{font-size:.6rem}
+.dt.sn thead th:nth-child(2),.dt.sn thead th:nth-child(3){width:21%}.dt.sn thead th:nth-child(1){width:21%}.dt.sn thead th:nth-child(4){width:17%}.dt.sn thead th:nth-child(5){width:20%}
+.dt.mx tbody th{width:44%}}
+@container tw (width < 336px){
+.dt.sn{font-size:.74rem}
+.dt.sn thead th{font-size:.54rem}.dt.sn .mm{font-size:.62rem}
+.dt.sn th,.dt.sn td{padding-left:.15rem;padding-right:.15rem}
+.dt.sn th:first-child{padding-left:.4rem}.dt.sn :nth-child(5){padding-right:.4rem}
+table.dt{table-layout:fixed}
+.dt.sn thead th:nth-child(1){width:23%}.dt.sn thead th:nth-child(2),.dt.sn thead th:nth-child(3){width:20%}.dt.sn thead th:nth-child(5){width:20%}.dt.sn thead th:nth-child(4){width:17%}
+.dt.mx thead th{font-size:.58rem}.dt.mx i{margin-right:.15rem}
+.dt.mx thead th:nth-child(1){width:37%}.dt.mx thead th:nth-child(2){width:17%}.dt.mx thead th:nth-child(3){width:29%}.dt.mx thead th:nth-child(4){width:17%}}
+.dt.mx .mix{height:8px;margin:.3rem 0 0}
+.dt.mx i{display:inline-block;width:.6rem;height:.6rem;border-radius:3px;margin-right:.25rem}
+.courts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
+.courts .card{padding:.45rem}
+.courts h3{font-size:.76rem;margin:0}
+.lkt{display:flex;flex-wrap:wrap;align-items:center;gap:0 .9rem;font-size:.8rem}
+.lkt b{font-weight:700}
+.lkt a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}
+.lkt .g{display:flex;flex-wrap:wrap;align-items:center;gap:0 .9rem}
+.share.sharec{padding:.6rem .65rem;margin:1rem 0 .7rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;border-radius:12px}
+.sharec h2{margin:0 auto 0 0;font-size:.9rem}
+.sharec [hidden]{display:none}
+.sharec .share-native{margin:0;font-size:13px;padding:0 12px}
+.sharec .share-url{flex:1 0 100%}
+.sharec .share-social{display:grid;grid-template-columns:repeat(6,minmax(44px,1fr));gap:.4rem;flex:1 0 100%;max-width:none;margin:0}
+.sharec .soc{padding:0}
+.sharec .share-msg{flex:1 0 100%;min-height:0;margin:0}
+.sharec .share-msg:empty{position:absolute}
+@media(max-width:359px){.sharec .share-social{grid-template-columns:repeat(3,minmax(44px,1fr))}}
+@media(max-width:759px){.sharec .soc span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(min-width:760px){.sharec .share-social{flex:0 1 auto;order:1;grid-template-columns:repeat(6,auto)}.sharec .soc{padding:0 12px}.sharec .share-msg,.sharec .share-url{order:2}}
 """
 
 # Copyright header and build fingerprint (hoopsmatic-ip-defense 1A/1B).
@@ -398,8 +474,8 @@ JS = r"""
   if(sh){var url=sh.getAttribute('data-url'),txt=sh.getAttribute('data-text'),msg=sh.querySelector('.share-msg');
     var f=sh.querySelector('.share-url');f.addEventListener('click',function(){f.select();});
     sh.querySelector('.share-copybtn').addEventListener('click',function(){
-      if(navigator.clipboard){navigator.clipboard.writeText(txt+'\n'+url).then(function(){msg.textContent='Text + link copied.';},function(){msg.textContent='Copy blocked here. Select the link above.';});}
-      else{f.select();msg.textContent='Select the link above to copy it.';}});
+      if(navigator.clipboard){navigator.clipboard.writeText(txt+'\n'+url).then(function(){msg.textContent='Text + link copied.';},function(){f.hidden=false;f.select();msg.textContent='Copy blocked here. Select the link above.';});}
+      else{f.hidden=false;f.select();msg.textContent='Select the link above to copy it.';}});
     var nb=sh.querySelector('.share-native');
     if(nb&&navigator.share){nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:document.title,text:txt,url:url}).catch(function(){});});}
   }
@@ -428,11 +504,19 @@ def social_url(kind, url, text):
             'telegram': f'https://t.me/share/url?url={u}&text={t}'}[kind]
 
 
-def share_block(url, text, card):
+def share_block(url, text, card, compact=False):
     """Inline share block (the 73-9 share style, without the pop-up): the card,
     the link with Copy, six networks, and the phone's own share sheet."""
     soc = ''.join(f'<a class="soc soc-{k}" href="{esa(social_url(k, url, text))}" target="_blank" rel="noopener noreferrer">'
                   f'<span>{lbl}</span></a>' for k, lbl in SOC)
+    if compact:
+        # duo pages: no preview; the link field only appears if copying is blocked
+        return (f'<section class="share sharec" data-url="{esa(url)}" data-text="{esa(text)}"><h2>Share this</h2>'
+                f'<button type="button" class="share-copybtn">Copy</button>'
+                f'<button type="button" class="share-native" hidden>More apps</button>'
+                f'<div class="share-social">{soc}</div>'
+                f'<input class="share-url" readonly hidden value="{esa(url)}" aria-label="Link to this page">'
+                f'<p class="share-msg" role="status"></p></section>')
     return (f'<section class="share" data-url="{esa(url)}" data-text="{esa(text)}"><h2>Share this</h2>'
             f'<img src="{card}" alt="{esa(text)}" width="1200" height="630" loading="lazy" decoding="async">'
             f'<div class="share-link"><input class="share-url" readonly value="{esa(url)}" aria-label="Link to this page">'
@@ -488,12 +572,13 @@ def write_assets():
         ASSETS[kind] = f'{SITE}{rel}?v={v}'
 
 
-def shell(path, title, desc, h1, subtitle, body, card, active=None, noindex=False, head_html=None, trade_js=False):
+def shell(path, title, desc, h1, subtitle, body, card, active=None, noindex=False, head_html=None, trade_js=False, cls=''):
     url = SITE + path
     rob = '<meta name="robots" content="noindex,follow">\n' if noindex else '<meta name="robots" content="max-image-preview:large">\n'
     hdr = head_html if head_html is not None else f'<div class="hdr"><h1>{esc(h1)}</h1></div>'
     th = ('<script src="https://hoopsmatic.com/hoopsmatic-trade-him.js" data-hm-th="lineups" defer></script>\n'
           if trade_js else '')
+    sub = f'<p class="subtitle">{subtitle}</p>\n' if subtitle else ''
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -521,10 +606,9 @@ def shell(path, title, desc, h1, subtitle, body, card, active=None, noindex=Fals
 <link rel="stylesheet" href="{ASSETS['css']}">
 </head>
 <body>
-<div class="container">
+<div class="container{' ' + cls if cls else ''}">
 {hdr}
-<p class="subtitle">{subtitle}</p>
-{nav(active)}
+{sub}{nav(active)}
 {body}
 <p class="note">{CREDIT}</p>
 <footer class="foot">
@@ -559,11 +643,16 @@ def pair_row(i, lo, hi, n_lh, n_hl, sub=''):
     a, b, ab, ba = (lo, hi, n_lh, n_hl) if n_lh >= n_hl else (hi, lo, n_hl, n_lh)
     u = duo_url(lo, hi)
     go = f'<a class="go" href="{u}">Duo page</a>' if u else ''
+    sa, sb = short_names(a, b)
+
+    def way(p, sp, q, sq, n):
+        if u:
+            return f'<a href="{u}"><span>{esc(sp)} to {esc(sq)}</span> <b>{n}</b></a>'
+        return f'<span>{plink(p, sp)} to {plink(q, sq)} <b>{n}</b></span>'
     return (f'<div class="pr"><span class="rk">{i}</span><span class="fc">{face(a, 36)}{face(b, 36)}</span>'
             f'<span class="pt">{plink(a)} and {plink(b)}<span class="sm">{sub}</span></span>'
             f'<span class="big">{ab + ba}<small>assists</small></span></div>'
-            f'<div class="dirs"><span>{esc(LB.last_name(name(a)))} to {esc(LB.last_name(name(b)))} <b>{ab}</b></span>'
-            f'<span>{esc(LB.last_name(name(b)))} to {esc(LB.last_name(name(a)))} <b>{ba}</b></span>{go}</div>')
+            f'<div class="dirs">{way(a, sa, b, sb, ab)}{way(b, sb, a, sa, ba)}{go}</div>')
 
 
 # ── network ───────────────────────────────────────────────────────────────
@@ -754,7 +843,7 @@ def page_team(ctx, slug):
                     to_, fr = (ab, ba) if p == a else (ba, ab)
                     mates.append((to_ + fr, o, to_, fr))
             mates.sort(key=lambda m: (-m[0], int(m[1])))
-            lis = ''.join(f'<li>{esc(name(o))}: {to_} to him, {fr} from him</li>' for _, o, to_, fr in mates[:8])
+            lis = ''.join(f'<li>{mate_link(p, o)}: {to_} to him, {fr} from him</li>' for _, o, to_, fr in mates[:8])
             tpl.append(f'<template id="ni-{p}"><b>{plink(p)}</b>: {ast.get(p, 0)} assists, '
                        f'{rec.get(p, 0)} baskets assisted by teammates.<ul>{lis}</ul>'
                        f'<button type="button">Show everyone</button></template>')
@@ -820,21 +909,64 @@ def page_team(ctx, slug):
                  f'{nm} passing network', sub, '\n'.join(body), card(f'team-{slug}', {'kind': 'team', 'code': code, 'name': nm}), active=None), len(nodes)
 
 
-def mix_html(z, label):
+def whole_pcts(z):
+    """Whole percentages that always add up to 100 (largest remainder). A zone
+    with any baskets shows at least 1%, taken from the biggest one."""
     tot = sum(z)
     if not tot:
-        return ''
-    segs = ''.join(f'<span class="z{i}" style="width:{100 * v / tot:.1f}%"></span>' for i, v in enumerate(z))
-    leg = ''.join(f'<span><i class="z{i}"></i>{ZONES[i]} {pct(v, tot)}</span>' for i, v in enumerate(z))
-    return f'<p class="note" style="margin:0">{label}</p><div class="mix" aria-hidden="true">{segs}</div><p class="mixl">{leg}</p>'
+        return [0] * len(z)
+    # integer arithmetic, so ties never depend on floating point
+    out = [100 * v // tot for v in z]
+    by_rest = sorted(range(len(z)), key=lambda i: (-(100 * z[i] % tot), i))
+    for i in by_rest[:100 - sum(out)]:
+        out[i] += 1
+    for i, v in enumerate(z):
+        if v and not out[i]:
+            out[i] = 1
+            out[out.index(max(out))] -= 1
+    return out
+
+
+def mix_row(label, z):
+    """One direction of the shot mix: a bar under its name, then the shares."""
+    if not sum(z):
+        return f'<tr><th scope="row">{label}</th>' + '<td>-</td>' * len(z) + '</tr>'
+    ps = whole_pcts(z)
+    segs = ''.join(f'<span class="z{i}" style="width:{v}%"></span>' for i, v in enumerate(ps))
+    return (f'<tr><th scope="row">{label}<div class="mix" aria-hidden="true">{segs}</div></th>'
+            + ''.join(f'<td>{v}%</td>' for v in ps) + '</tr>')
+
+
+def times(n):
+    return f'{n:,} time' + ('' if n == 1 else 's')
+
+
+def baskets(n):
+    return f'{n:,} basket' + ('' if n == 1 else 's')
 
 
 DUO_LEDES = [
-    '{a} has assisted {b} {ab} times since {first}, and {b} has returned the favor {ba} times.',
-    'Since {first}, {a} has set up {b} for {ab} baskets. Going the other way: {ba}.',
-    '{ab} assists from {a} to {b}, {ba} back the other way, {first} to {last}.',
-    '{a} found {b} for {ab} baskets between {first} and {last}; {b} found {a} {ba} times.',
+    '{a} assisted {b} {ab_t} {span}, and {sb} returned the favor {ba_t}.',
+    '{a} set up {b} for {ab_b} {span}. Going the other way: {ba}.',
+    '{ab} assists from {a} to {b} {span}, and {ba} back the other way.',
+    '{a} found {b} for {ab_b} {span}; {sb} found {sa} {ba_t}.',
 ]
+
+
+def soft(last):
+    """A long last name with a soft hyphen in the middle: the tables may break
+    it there on the narrowest phones only (hyphens:manual in the css)."""
+    return ' '.join(esc(w[:len(w) // 2]) + '&shy;' + esc(w[len(w) // 2:]) if len(w) > 8 and '-' not in w else esc(w)
+                    for w in last.split())
+
+
+def duo_header_faces(a, b):
+    """The two portraits, with the players' names as alt text. They are at the
+    top of the page, so they load right away."""
+    out = ''
+    for p in (a, b):
+        out += face(p, 48).replace('alt=""', f'alt="{esa(name(p))}"').replace(' loading="lazy"', '')
+    return f'<span class="fc">{out}</span>'
 
 
 def page_duo(ctx, lo, hi):
@@ -845,101 +977,123 @@ def page_duo(ctx, lo, hi):
     ab, ba = int(ab_mask.sum()), int((~ab_mask).sum())
     first, last = int(D['season'].min()), int(D['season'].max())
     na, nb = name(a), name(b)
+    sa, sb = short_names(a, b)
+    a_b, b_a = f'{esc(sa)} to {esc(sb)}', f'{esc(sb)} to {esc(sa)}'
+    a_b_t, b_a_t = f'{soft(sa)} to {soft(sb)}', f'{soft(sb)} to {soft(sa)}'
     key = f'{a}-{b}'
-    yrs0 = season_label(first) if first == last else f'{season_label(first)} to {season_label(last)}'
+    yrs = season_label(first) if first == last else f'{season_label(first)} to {season_label(last)}'
     indexed = (lo, hi) in ctx['indexed_duos']
     # own card for the indexable duos only; the rest share the section card
-    cu = (card(f'duo-{a}-{b}', {'kind': 'duo', 'a': a, 'b': b, 'na': na, 'nb': nb, 'span': yrs0})
+    cu = (card(f'duo-{a}-{b}', {'kind': 'duo', 'a': a, 'b': b, 'na': na, 'nb': nb, 'span': yrs})
           if indexed else card('passing', FRONT))
-    lede = stable_pick(key, DUO_LEDES).format(a=esc(na), b=esc(nb), ab=ab, ba=ba, first=season_label(first), last=season_label(last))
     per = (D.assign(d=np.where(ab_mask, 'ab', 'ba')).groupby(['season', 'team', 'd']).size().unstack(fill_value=0)
              .reindex(columns=['ab', 'ba'], fill_value=0).reset_index())
+    # newest first; two teams in one season go by date, so a mid-season trade
+    # never splits a stint
+    per['until'] = [D.loc[(D['season'] == r.season) & (D['team'] == r.team), 'date'].max() for r in per.itertuples()]
+    per = per.sort_values(['season', 'until', 'team'], ascending=[False, False, True])
     duos = ctx['duo_ix']
     rec = ctx['records']
-    items = []
+
+    # the summary: assists each way, record, net rating, minutes
+    lede = stable_pick(key, DUO_LEDES).format(
+        a=esc(na), b=esc(nb), sa=esc(sa), sb=esc(sb), ab=f'<b>{ab:,}</b>', ba=f'<b>{ba:,}</b>',
+        ab_t=f'<b>{times(ab)}</b>', ba_t=f'<b>{times(ba)}</b>', ab_b=f'<b>{baskets(ab)}</b>',
+        span=f'in {yrs}' if first == last else f'from {yrs}')
+    keys = [(int(r.season), r.team, lo, hi) for r in per.itertuples()]
+    W = sum(rec.get(k, (0, 0))[0] for k in keys)
+    L_ = sum(rec.get(k, (0, 0))[1] for k in keys)
+    rows_dn = [duos[k] for k in keys if k in duos]
+    poss, pts, opp_poss, opp_pts, secs = (sum(x[c] for x in rows_dn) for c in ('poss', 'pts', 'opp_poss', 'opp_pts', 'secs'))
+    summ = []
+    if W + L_:
+        summ.append(f'{"are" if last == ctx["cur"] else "went"} <b>{W}-{L_}</b>')
+    if poss > 0 and opp_poss > 0:
+        t, cls = LB.fmt_net(pts / poss * 100 - opp_pts / opp_poss * 100)
+        summ.append(f'{"with" if summ else "had"} a net rating of <b class="{cls}">{t}</b> in <b>{n0(secs / 60)}</b> minutes')
+    if summ:
+        lede += f' Together they {" ".join(summ)}.'
+
+    # season by season: the team opens each stint, its seasons follow
+    body_rows = []
     best = None
-    for r in per.sort_values(['season', 'team'], ascending=[False, True]).itertuples():
+    stint = None
+    for r in per.itertuples():
         s, c = int(r.season), r.team
-        dn = duos.get((s, c, lo, hi))
+        if best is None or r.ab + r.ba > best[0]:
+            best = (r.ab + r.ba, s, c)
+        nm = LB.team_name(c, s)
+        if nm != stint:
+            stint = nm
+            body_rows.append(f'<tr class="st"><th colspan="6" scope="colgroup">{team_link(c, s)}</th></tr>')
         w, l = rec.get((s, c, lo, hi), (0, 0))
-        parts = [f'{esc(LB.last_name(na))} to {esc(LB.last_name(nb))} <b>{r.ab}</b>',
-                 f'{esc(LB.last_name(nb))} to {esc(LB.last_name(na))} <b>{r.ba}</b>']
-        if w + l:
-            parts.append(f'record together <b>{w}-{l}</b>')
+        dn = duos.get((s, c, lo, hi))
+        net = mins = '-'
+        small = ''
         if dn is not None and dn['poss'] > 0:
             t, cls = LB.fmt_net(dn['net'])
-            parts.append(f'net rating <b class="{cls}">{t}</b> over {n0(dn["secs"] / 60)} minutes')
-        tot = r.ab + r.ba
-        if best is None or tot > best[0]:
-            best = (tot, s, c)
-        items.append(f'<li><div class="h"><span class="nw">{season_label(s)}</span>{team_link(c, s)}</div>'
-                     f'<p class="m">{" · ".join(parts)}</p></li>')
+            mins = n0(dn['secs'] / 60)
+            net = f'<b class="{cls}">{t}</b>'
+            small = f'<span class="mm">{mins} min</span>'
+        body_rows.append(f'<tr><th scope="row"><a href="{LB.team_season_url(c, s)}">{season_label(s)}</a></th>'
+                         f'<td>{r.ab}</td><td>{r.ba}</td><td>{f"{w}-{l}" if w + l else "-"}</td>'
+                         f'<td>{net}{small}</td><td class="mn">{mins}</td></tr>')
+    if len(per) > 1:
+        seasons = block('Season by season', 'Record, net rating and minutes with both on the floor.',
+                        '<div class="tw"><table class="dt sn"><thead><tr><th scope="col">Season</th>'
+                        f'<th scope="col">{a_b_t}</th><th scope="col">{b_a_t}</th><th scope="col">Record</th>'
+                        '<th scope="col">Net</th><th scope="col" class="mn">Min</th></tr></thead>'
+                        f'<tbody>{"".join(body_rows)}</tbody></table></div>', 'seasons')
+    else:
+        # one season with one team: the summary already has every number
+        seasons = team_link(best[2], best[1]).replace('class="tm"', 'class="tm solo"')
+
     z_ab = [int(((D['zone'] == i) & ab_mask).sum()) for i in range(3)]
     z_ba = [int(((D['zone'] == i) & ~ab_mask).sum()) for i in range(3)]
-    mix = (f'<div class="cards2"><div class="card"><h3>{esc(na)} to {esc(nb)}</h3>{mix_html(z_ab, f"{ab} assisted baskets")}</div>'
-           f'<div class="card"><h3>{esc(nb)} to {esc(na)}</h3>{mix_html(z_ba, f"{ba} assisted baskets")}</div></div>')
+    mix = ('<div class="tw"><table class="dt mx"><thead><tr><th scope="col">Assists</th>'
+           + ''.join(f'<th scope="col"><i class="z{i}"></i>{t}</th>' for i, t in enumerate(ZONES))
+           + f'</tr></thead><tbody>{mix_row(a_b_t, z_ab)}{mix_row(b_a_t, z_ba)}</tbody></table></div>')
     S = D[D['x'].notna() & D['y'].notna()]
     charts = ''
     if len(S):
         s_ab = S[S['passer'] == a]
         s_ba = S[S['passer'] == b]
-        fs = int(S['season'].min())
+        fs = max(int(S['season'].min()), FIRST_SPOTS)
+        # a count only when some baskets have no spot; otherwise it repeats the summary
+        cnt = lambda n, tot: f' ({n:,})' if n != tot else ''  # noqa: E731
+        since = f', {season_label(fs)} on (no spots before that)' if first < fs else ''
         charts = block('Where the assisted shots came from',
-                       f'Every assisted basket with a spot in the source, {season_label(max(fs, FIRST_SPOTS))} onward '
-                       f'(no spots before {season_label(FIRST_SPOTS)}). The rim is at the top.',
-                       f'<div class="cards2"><div class="card"><h3>{esc(na)} to {esc(nb)} ({len(s_ab)})</h3>'
+                       f'Each dot is an assisted basket{since}. The rim is at the top.',
+                       f'<div class="courts"><div class="card"><h3>{a_b}{cnt(len(s_ab), ab)}</h3>'
                        f'{court_svg(zip(s_ab["x"].astype(int), s_ab["y"].astype(int)), "#6d5dfc", f"Shots {nb} made off passes from {na}")}</div>'
-                       f'<div class="card"><h3>{esc(nb)} to {esc(na)} ({len(s_ba)})</h3>'
+                       f'<div class="card"><h3>{b_a}{cnt(len(s_ba), ba)}</h3>'
                        f'{court_svg(zip(s_ba["x"].astype(int), s_ba["y"].astype(int)), "#e0338a", f"Shots {na} made off passes from {nb}")}</div></div>',
                        'chart')
-    # record and net rating, all seasons together
-    W = sum(rec.get((int(r.season), r.team, lo, hi), (0, 0))[0] for r in per.itertuples())
-    L_ = sum(rec.get((int(r.season), r.team, lo, hi), (0, 0))[1] for r in per.itertuples())
-    rows_dn = [duos[(int(r.season), r.team, lo, hi)] for r in per.itertuples() if (int(r.season), r.team, lo, hi) in duos]
-    summ = []
-    if W + L_:
-        summ.append(f'Their teams went <b>{W}-{L_}</b> in games where both were on the floor together')
-    if rows_dn:
-        poss = sum(x['poss'] for x in rows_dn)
-        pts = sum(x['pts'] for x in rows_dn)
-        opp_poss = sum(x['opp_poss'] for x in rows_dn)
-        opp_pts = sum(x['opp_pts'] for x in rows_dn)
-        secs = sum(x['secs'] for x in rows_dn)
-        if poss > 0 and opp_poss > 0:
-            net = pts / poss * 100 - opp_pts / opp_poss * 100
-            t, cls = LB.fmt_net(net)
-            summ.append(f'and outscored opponents by <b class="{cls}">{t}</b> points per 100 possessions over {n0(secs / 60)} minutes together'
-                        if net > 0.05 else f'with a net rating of <b class="{cls}">{t}</b> over {n0(secs / 60)} minutes together')
-    summary = ('<p class="lede">' + ' '.join(summ) + '.</p>') if summ else ''
-    links = [(f'{na} passing', hub_url(a)) if a in HUBS else None, (f'{nb} passing', hub_url(b)) if b in HUBS else None]
+
+    # one group of links per player, then the pair's own
+    groups = []
+    for p, sp in ((a, sa), (b, sb)):
+        ls = [('passing', hub_url(p) if p in HUBS else None), ('Teammates Score', teammates_url(p)),
+              ('lineups', LB.player_url(p) if p in LB.PSLUG else None)]
+        # the full name stays in each link for screen readers and search engines
+        ls = ''.join(f'<a href="{u}"><span class="vh">{esc(name(p))}&nbsp;</span>{t}</a>' for t, u in ls if u)
+        if ls:
+            groups.append(f'<span class="g"><b>{esc(sp)}</b>{ls}</span>')
     hh = h2h_url(a, b)
     if hh:
-        links.append((f'{na} vs. {nb} head-to-head', hh))
-    for p in (a, b):
-        tu = teammates_url(p)
-        if tu:
-            links.append((f'{name(p)} Teammates Score', tu))
-    for p in (a, b):
-        if p in LB.PSLUG:
-            links.append((f'{name(p)} lineups', LB.player_url(p)))
-    if best:
-        links.append((f'{season_label(best[1])} {LB.team_name(best[2], best[1])} lineups', LB.team_season_url(best[2], best[1])))
-    lk = ''.join(f'<a href="{u}">{esc(t)}</a>' for t, u in [x for x in links if x])
-    head = (f'<div class="namebk"><span class="fc">{face(a, 56)}{face(b, 56)}</span>'
+        groups.append(f'<a href="{hh}">{esc(sa)} vs. {esc(sb)} head-to-head</a>')
+    groups.append(f'<a href="{LB.team_season_url(best[2], best[1])}">{season_label(best[1])} {esc(LB.team_name(best[2], best[1]))} lineups</a>')
+    head = (f'<div class="namebk">{duo_header_faces(a, b)}'
             f'<div class="hdr"><h1>{esc(na)} to {esc(nb)} assists</h1></div></div>')
-    body = [f'<p class="lede">{lede}</p>', summary,
-            block('Season by season', 'Assists each way, and how their team did with both on the floor (Lineup Lab\'s duo numbers).',
-                  '<ol class="ssn2">' + ''.join(items) + '</ol>', 'seasons'),
-            block('What kind of shots', 'Where the assisted baskets were scored: at the rim (within four feet), mid-range, or from three.', mix, 'mix'),
+    body = [f'<p class="lede">{lede}</p>', seasons,
+            block('What kind of shots', 'Share of the assisted baskets. Rim is within four feet.', mix, 'mix'),
             charts,
-            block('More on these two', None, f'<div class="lk">{lk}</div>'),
-            share_block(SITE + duo_path(lo, hi), f'{na} to {nb}: {ab} assists. {nb} to {na}: {ba}.', cu)]
-    yrs = season_label(first) if first == last else f'{season_label(first)} to {season_label(last)}'
-    sub = f'Assists both ways, {yrs}, regular season.'
+            block('More on these two', None, f'<div class="lkt">{"".join(groups)}</div>'),
+            share_block(SITE + duo_path(lo, hi), f'{na} to {nb}: {ab} assists. {nb} to {na}: {ba}.', cu, compact=True)]
     return shell(duo_path(lo, hi), f'{na} to {nb} assists | HoopsMatic',
                  f'{na} has assisted {nb} {ab} times and {nb} has assisted {na} {ba} times ({yrs}): by season, shot mix, where the shots came from and their record together.',
-                 f'{na} to {nb} assists', esc(sub), '\n'.join(x for x in body if x), cu,
-                 noindex=not indexed, head_html=head), indexed
+                 f'{na} to {nb} assists', '', '\n'.join(x for x in body if x), cu,
+                 noindex=not indexed, head_html=head, cls='duo'), indexed
 
 
 def reverse_stub(ctx, lo, hi):

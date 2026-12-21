@@ -20,7 +20,7 @@ Who assists whom, from every assisted made basket in the same source's play-by-p
 
 - `/lineups/passing/`: daily dashboard. Hottest duos of the last 30 days and the season (both directions and combined), the latest game night's top connections, team ball-sharing 1 to 30.
 - `/lineups/passing/team/<team>/`: this season's passing network (tap a player to highlight his connections in the page), a sortable table of every pair, the franchise season by season.
-- `/lineups/passing/duo/<passer>-to-<scorer>/`: one pair (150+ assists between them all-time, or 20+ this season), both directions by season, shot mix (rim, mid-range, 3-pointers), shot spots (2016-17 on), record and net rating together (Lineup Lab's own duo numbers). The reverse address is a noindex redirect.
+- `/lineups/passing/duo/<passer>-to-<scorer>/`: one pair (150+ assists between them all-time, or 20+ this season), one summary, one season table (the team named once per stint; a one-season pair has only the summary), shot mix (rim, mid-range, 3PT, each direction adding up to 100%), shot spots (2016-17 on), record and net rating together (Lineup Lab's own duo numbers), a one-row share bar. The reverse address is a noindex redirect.
 - `/lineups/passing/p/<name>-<id>/`: one player's top targets and feeders (noindex), with "Trade him?" for current-roster players.
 - `/lineups/passing/all-time/`: most assists between teammates, and the biggest single-season connections.
 - Indexable: front page, 30 team pages, all-time list and 300 duo pages (this season's top 50 plus the all-time leaders). Everything else is noindex and out of the sitemap.
