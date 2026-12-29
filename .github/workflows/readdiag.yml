@@ -1,0 +1,30 @@
+# Temporary, on this branch only: what the first refused reply is. Writes nothing.
+name: Ratings read diagnosis
+on:
+  push:
+    branches: [claude/happy-euler-ois65t-readdiag]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3]
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          cat > /tmp/d.mjs <<'X'
+          const H = { 'User-Agent': 'Mozilla/5.0 (compatible; lineup-lab-ratings/1.0)', Referer: 'https://hoopsmatic.com/' };
+          for (const wait of [0, 5, 20, 60, 5]) {
+            await new Promise((r) => setTimeout(r, wait * 1000));
+            const r = await fetch('https://hoopsmatic.com/api/rm-ratings', { headers: H }), t = await r.text();
+            const h = (k) => r.headers.get(k);
+            console.log('DIAG', new Date().toISOString(), r.status, 'mitigated=' + h('cf-mitigated'), 'type=' + h('content-type'), 'worker=' + h('x-hoopsmatic-worker'), 'ray=' + h('cf-ray'), 'len=' + t.length, r.ok ? '' : JSON.stringify((t.match(/<title>[^<]*/) || [t])[0].slice(0, 120)));
+          }
+          X
+          node /tmp/d.mjs
