@@ -159,8 +159,8 @@ def refresh_current(season):
     if missing:
         raise SystemExit(f'Season {season}: no date for games {missing[:5]}')
     new = per_game(lu, dates)
-    # A game the source played but we would not show fails the run (red,
-    # failure email) instead of quietly leaving it off the site.
+    # A game the source played but we would not show fails the run (red)
+    # instead of quietly leaving it off the site.
     skipped = skipped_games(dates, lu['game_id'].unique(), new)
     if skipped:
         raise SystemExit(f'Season {season}: ' + '; '.join(skipped) + '; keeping our copy')

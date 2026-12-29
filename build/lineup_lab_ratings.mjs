@@ -9,8 +9,9 @@
 // stays as it is.
 //
 // A refused or blocked read is not a failure by itself. Each good read stamps
-// data/ratings_checked.json (also when no number changed); the run fails, and
-// GitHub emails, only when the last good read is ALERT_HOURS old.
+// data/ratings_checked.json (also when no number changed); the run fails only
+// when the last good read is ALERT_HOURS old. The owner's daily job check, in
+// another repo, reports a job that keeps failing.
 //
 // The file keeps its "updated" time when the numbers have not changed.
 //

@@ -5,7 +5,8 @@
 # build/lineup_lab_ratings.mjs reads the finished numbers from hoopsmatic.com.
 # If the read is blocked or the answer can't be used, the run stays green with a
 # warning and the previous file stays. Only when there has been no good read for
-# 24 hours (data/ratings_checked.json) does the run fail, and GitHub emails.
+# 24 hours (data/ratings_checked.json) does the run fail; the owner's daily job
+# check, in another repo, reports a job that keeps failing.
 #
 # Only the commit step is given the token.
 name: Lineup Lab ratings
