@@ -3,7 +3,7 @@
 Reads the newest game date in data/current (what this run built), then fetches
 the front page from GitHub Pages and from hoopsmatic.com, cache-busted with
 ?v=<timestamp>, until both say "Games through <that date>." Exits non-zero
-(red run, failure email) if either still shows anything else after the wait,
+(red run) if either still shows anything else after the wait,
 so a Pages build that failed or never started, or a proxy serving stale pages,
 can no longer pass quietly. Runs on "No changes" nights too, so an earlier
 deploy that never landed is caught on the next run.

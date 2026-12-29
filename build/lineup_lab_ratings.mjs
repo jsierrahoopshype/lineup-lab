@@ -2,112 +2,106 @@
 // Trade Machine's "What this trade does" section (hoopsmatic.com/):
 // docs/data/ratings-<YYYY>.json, served at /lineups/data/ratings-<YYYY>.json.
 //
-// Neither number is copied or re-implemented here. Each run fetches Alberto's
-// CURRENT page code (aderoa/RealValue: globalratingplus.html and index.html),
-// takes the script that defines processData, cuts it just before its display
-// code (at "let appData = null;" or "function ratCls(", whichever comes first
-// after processData), adds the one-line helpers declared after the cut, and
-// runs it on the same data files the pages read (hoopsmatic.com/api/...).
-// So a formula change on his pages is in the file at the next run. Read-only:
-// GETs only; the pages' snapshot saving and drawing never run.
+// The numbers come finished from hoopsmatic.com (ADDRESS); nothing is worked
+// out here. Columns are read by name. An answer that is older than
+// MAX_AGE_HOURS, has fewer than MIN_PLAYERS players in either list, misses a
+// column or has more than a few unreadable rows is refused: the previous file
+// stays as it is.
 //
-// Refuses to write (exit 1, the previous file stays) when the code can't be
-// found or either measure comes back with fewer than MIN_PLAYERS players.
-// The file keeps its "updated" time when the numbers have not changed, so
-// the workflow commits only real changes.
+// A refused or blocked read is not a failure by itself. Each good read stamps
+// data/ratings_checked.json (also when no number changed); the run fails only
+// when the last good read is ALERT_HOURS old. The owner's daily job check, in
+// another repo, reports a job that keeps failing.
+//
+// The file keeps its "updated" time when the numbers have not changed.
 //
 // Run: node build/lineup_lab_ratings.mjs [season]   (season as the source: 2027 = 2026-27)
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
-import { createHash } from 'node:crypto';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SEASON = process.argv[2] || readFileSync(join(ROOT, 'data/current/season.txt'), 'utf8').trim();
-const OUT = join(ROOT, 'docs/data/ratings-' + SEASON + '.json');
-const PAGES = {
-  gr: 'https://raw.githubusercontent.com/aderoa/RealValue/main/globalratingplus.html',
-  rv: 'https://raw.githubusercontent.com/aderoa/RealValue/main/index.html',
-};
-const API = 'https://hoopsmatic.com/api/';
-const MIN_PLAYERS = 300;
+export const ADDRESS = 'https://hoopsmatic.com/api/rm-ratings';
+export const MAX_AGE_HOURS = 6;     // the numbers are renewed every hour, this job runs every 3
+export const MIN_PLAYERS = 300;     // the Trade Machine refuses a file with fewer
+export const ALERT_HOURS = 24;
 const HEADERS = { 'User-Agent': 'Mozilla/5.0 (compatible; lineup-lab-ratings/1.0)', Referer: 'https://hoopsmatic.com/' };
+const WAITS = [5, 20, 60];          // seconds before each new try
+const HOUR = 3600000;
 
-async function get(url) {
-  for (let i = 0; i < 3; i++) {
+// { player: number } from one list of the answer, or an error saying what is wrong with it.
+function column(list, name, what, round) {
+  if (!list || !Array.isArray(list.cols) || !Array.isArray(list.rows)) throw new Error(what + ': the list is missing');
+  const p = list.cols.indexOf('player'), n = list.cols.indexOf(name);
+  if (p < 0 || n < 0) throw new Error(what + ': no "' + (p < 0 ? 'player' : name) + '" column');
+  const out = {};
+  for (const r of list.rows) if (Array.isArray(r) && typeof r[p] === 'string' && r[p] && Number.isFinite(r[n])) out[r[p]] = round(r[n]);
+  const have = Object.keys(out).length;
+  if (have < MIN_PLAYERS) throw new Error(what + ': ' + have + ' players (minimum ' + MIN_PLAYERS + ')');
+  if (have < list.rows.length * 0.95) throw new Error(what + ': only ' + have + ' of ' + list.rows.length + ' rows are readable');
+  return out;
+}
+
+// The answer's text -> { gr, rv, good }. Throws when it can't be used.
+export function readAnswer(text, now = new Date()) {
+  let a;
+  try { a = JSON.parse(text); } catch (e) { throw new Error('the answer is not JSON'); }
+  const hours = (now - new Date((a && a.good) || NaN)) / HOUR;
+  if (!(hours > -1 && hours <= MAX_AGE_HOURS)) throw new Error('the numbers are too old or have no date (' + String(a && a.good).slice(0, 30) + ')');
+  return {
+    gr: column(a.globalRating, 'rating', 'Global Rating+', (x) => Math.round(x * 100) / 100),
+    rv: column(a.realValue, 'value', 'Real Value', Math.round),
+    good: new Date(a.good).toISOString(),
+  };
+}
+
+// Up to four tries. Returns { result } or { why }, plus what every try got.
+export async function read(fetcher = fetch, wait = (s) => new Promise((r) => setTimeout(r, s * 1000)), now = () => new Date()) {
+  const tries = [];
+  for (let i = 0; i <= WAITS.length; i++) {
+    if (i) await wait(WAITS[i - 1]);
     try {
-      const r = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
-      if (r.ok) return await r.text();
-      if (r.status < 500) throw new Error(url + ' -> HTTP ' + r.status);
-    } catch (e) { if (i === 2) throw e; }
-    await new Promise((res) => setTimeout(res, 3000 * (i + 1)));
+      const r = await fetcher(ADDRESS, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const result = readAnswer(await r.text(), now());
+      tries.push('ok');
+      return { result, tries };
+    } catch (e) { tries.push(String((e && e.message) || e).slice(0, 160)); }
   }
-  throw new Error(url + ' failed');
+  return { why: tries[tries.length - 1], tries };
 }
 
-// The page's own code up to (not including) its display code, as callable functions.
-export function pageCore(html, names) {
-  const body = html.split(/<script\b[^>]*>/i).map((p) => p.split(/<\/script>/i)[0]).find((b) => b.includes('function processData('));
-  if (!body) throw new Error('no processData');
-  const from = body.indexOf('function processData(');
-  const cuts = ['\nlet appData = null;', '\nfunction ratCls('].map((m) => body.indexOf(m, from)).filter((i) => i >= 0);
-  if (!cuts.length) throw new Error('no cut point');
-  const cut = Math.min(...cuts);
-  const helpers = (body.slice(cut).match(/^(?:async )?function [A-Za-z_$][\w$]*\([^)]*\)\s*\{.*\}[ \t]*$/gm) || []).join('\n');
-  // What his code may touch outside processData's math: the URL (Global
-  // Rating+ reads ?phase=, default regular season) and one badge on the page
-  // (Real Value's defense status), which isn't there.
-  const location = { search: '' };
-  const document = { getElementById: () => null, querySelector: () => null, querySelectorAll: () => [] };
-  const ret = names.map((n) => JSON.stringify(n) + ':typeof ' + n + '!=="undefined"?' + n + ':null').join(',');
-  return new Function('location', 'document', body.slice(0, cut) + '\n' + helpers + '\n;return {' + ret + '};')(location, document);
-}
-
-function quiet(f) {
-  const l = console.log, w = console.warn;
-  console.log = console.warn = () => {};
-  try { return f(); } finally { console.log = l; console.warn = w; }
-}
-async function quietAsync(f) {
-  const l = console.log, w = console.warn;
-  console.log = console.warn = () => {};
-  try { return await f(); } finally { console.log = l; console.warn = w; }
-}
-
-export async function compute(fetchText = get) {
-  const [grHtml, rvHtml] = await Promise.all([fetchText(PAGES.gr), fetchText(PAGES.rv)]);
-  const g = pageCore(grHtml, ['processData', 'parseCSV', 'parseDef365', 'parseRatBase']);
-  const v = pageCore(rvHtml, ['processData', 'parseCSV', 'loadInjuryFeed']);
-  for (const [k, o] of [['Global Rating+', g], ['Real Value', v]]) if (!o.processData || !o.parseCSV) throw new Error(k + ': processData or parseCSV missing');
-  const [tv, def, rb, con, dc] = await Promise.all(['rm-tv', 'defense-data', 'rm-rat-base', 'rm-contracts', 'defense-cache'].map((p) => fetchText(API + p)));
-  if (v.loadInjuryFeed) await quietAsync(() => v.loadInjuryFeed());
-  const G = quiet(() => g.processData(g.parseCSV(tv), g.parseDef365 ? g.parseDef365(JSON.parse(def)) : {}, g.parseRatBase ? g.parseRatBase(rb).rs : null));
-  const R = quiet(() => v.processData(v.parseCSV(tv), v.parseCSV(con), JSON.parse(dc)));
-  const gr = {}, rv = {};
-  for (const p of G.players || []) if (p && p.player && Number.isFinite(p.globalPlus)) gr[p.player] = Math.round(p.globalPlus * 100) / 100;
-  for (const p of R.players || []) if (p && p.player && Number.isFinite(p.uncappedTV)) rv[p.player] = Math.round(p.uncappedTV);
-  const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 12);
-  return { gr, rv, source: { gr: hash(grHtml), rv: hash(rvHtml) } };
-}
-
-export function fileFor(result, season, previous, now = new Date()) {
+export function fileFor(result, season, previous) {
   const sorted = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
-  const body = { season: (Number(season) - 1) + '-' + String(season).slice(2), source: result.source, gr: sorted(result.gr), rv: sorted(result.rv) };
-  const same = previous && JSON.stringify({ ...previous, updated: undefined }) === JSON.stringify({ ...body, updated: undefined });
-  return { updated: same ? previous.updated : now.toISOString(), ...body };
+  const body = { season: (Number(season) - 1) + '-' + String(season).slice(2), source: { gr: 'rm-ratings', rv: 'rm-ratings' }, gr: sorted(result.gr), rv: sorted(result.rv) };
+  const numbers = (f) => JSON.stringify([f.season, f.gr, f.rv]);
+  return { updated: previous && numbers(previous) === numbers(body) ? previous.updated : result.good, ...body };
+}
+
+// No good read for ALERT_HOURS, or no record of one: time to alert.
+export function overdue(lastGood, now = new Date()) {
+  return !((now - new Date(lastGood || NaN)) / HOUR < ALERT_HOURS);
+}
+
+// One run. Returns the exit code: 0 fine (also after a blocked read), 1 alert.
+export async function run({ out, stamp, season, reader = read, now = () => new Date(), log = console.log }) {
+  const load = (f) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch (e) { return null; } };
+  const prev = load(out), last = (load(stamp) || {}).checked || (prev && prev.updated);
+  const { result, why, tries } = await reader();
+  if (!result) {
+    const late = overdue(last, now());
+    log((late ? '::error::' : '::warning::') + 'Ratings not refreshed: ' + why + '. The previous file stays. Last good read: ' + (last || 'none') + '. Tries: ' + tries.join(' | '));
+    return late ? 1 : 0;
+  }
+  const file = fileFor(result, season, prev);
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, JSON.stringify(file) + '\n');
+  writeFileSync(stamp, JSON.stringify({ checked: now().toISOString() }) + '\n');
+  log('Global Rating+ ' + Object.keys(file.gr).length + ', Real Value ' + Object.keys(file.rv).length + ' players' + (prev && prev.updated === file.updated ? ' (unchanged)' : ' (updated)') + ', tries: ' + tries.join(' | '));
+  return 0;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const r = await compute();
-  const n = { gr: Object.keys(r.gr).length, rv: Object.keys(r.rv).length };
-  if (n.gr < MIN_PLAYERS || n.rv < MIN_PLAYERS) {
-    console.error('Refusing to write: Global Rating+ ' + n.gr + ', Real Value ' + n.rv + ' players (minimum ' + MIN_PLAYERS + ').');
-    process.exit(1);
-  }
-  let prev = null;
-  try { prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : null; } catch (e) { prev = null; }
-  const file = fileFor(r, SEASON, prev);
-  mkdirSync(dirname(OUT), { recursive: true });
-  writeFileSync(OUT, JSON.stringify(file) + '\n');
-  console.log('ratings-' + SEASON + '.json: Global Rating+ ' + n.gr + ', Real Value ' + n.rv + ' players' + (prev && prev.updated === file.updated ? ' (unchanged)' : ' (updated)'));
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const season = process.argv[2] || readFileSync(join(root, 'data/current/season.txt'), 'utf8').trim();
+  process.exitCode = await run({ season, out: join(root, 'docs/data/ratings-' + season + '.json'), stamp: join(root, 'data/ratings_checked.json') });
 }

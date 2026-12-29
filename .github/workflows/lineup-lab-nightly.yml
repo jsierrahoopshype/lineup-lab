@@ -47,7 +47,7 @@ jobs:
       - name: Unit tests
         run: python -m unittest tests.test_lineup_lab.Units -v
 
-      # Fails the run (and so the failure email) if the source is missing, has
+      # Fails the run if the source is missing, has
       # fewer games than our copy, or has a game we would leave off the site
       # (no lineup rows, or not both teams); nothing below runs, the site stays as is.
       - name: Download
