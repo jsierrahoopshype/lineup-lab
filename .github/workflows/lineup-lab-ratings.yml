@@ -2,15 +2,12 @@
 # docs/data/ratings-<YYYY>.json, served at /lineups/data/ratings-<YYYY>.json.
 #
 # Every 3 hours, on "Run workflow" and on pushes that change the script.
-# build/lineup_lab_ratings.mjs runs Alberto's CURRENT page code (aderoa/
-# RealValue) on the same public data files his pages read, so a formula
-# change is in the file at the next run. If his code can't be found or a
-# measure comes back thin, the run fails (GitHub emails) and the previous file
-# stays; the Trade Machine then works the numbers out in the visitor's browser
-# as before, once the file is over 36 hours old.
+# build/lineup_lab_ratings.mjs reads the finished numbers from hoopsmatic.com.
+# If the read is blocked or the answer can't be used, the run stays green with a
+# warning and the previous file stays. Only when there has been no good read for
+# 24 hours (data/ratings_checked.json) does the run fail, and GitHub emails.
 #
-# That step runs code fetched from another repo, so it gets no credentials:
-# the checkout keeps none, and only the commit step is given the token.
+# Only the commit step is given the token.
 name: Lineup Lab ratings
 
 on:
@@ -49,14 +46,14 @@ jobs:
       - name: Tests
         run: node --test tests/ratings.test.mjs
 
-      - name: Compute (no credentials)
+      - name: Read the numbers (no credentials)
         run: node build/lineup_lab_ratings.mjs
 
-      - name: Commit if the numbers changed
+      - name: Commit the file and the time of the check
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git add docs/data/ratings-*.json
+          git add docs/data/ratings-*.json data/ratings_checked.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
