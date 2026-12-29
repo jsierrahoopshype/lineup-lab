@@ -1,0 +1,29 @@
+# Temporary, on this branch only: how often a GitHub machine is blocked. Writes nothing.
+name: Ratings read test
+on:
+  push:
+    branches: [claude/happy-euler-ois65t-readtest]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        minute: [0, 5, 10, 15, 20, 25, 30, 35]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: sleep $((${{ matrix.minute }} * 60))
+      - run: |
+          node --input-type=module -e "
+          const { read } = await import(process.cwd() + '/build/lineup_lab_ratings.mjs');
+          const { result, tries } = await read();
+          console.log('READ ' + new Date().toISOString() + ' ' + (result ? 'ok' : 'BLOCKED') + ' tries: ' + tries.join(' | ') + (result ? ' players ' + Object.keys(result.gr).length + '/' + Object.keys(result.rv).length : ''));
+          if (!result || tries.length > 1) process.exitCode = 1;"
