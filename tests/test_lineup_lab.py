@@ -20,6 +20,10 @@ DOCS = os.path.join(ROOT, 'docs')
 
 
 class Units(unittest.TestCase):
+    def test_headshot_grey_is_the_approved_one_and_moves_no_date(self):
+        self.assertIn('--ph:#f0f0f2}', B.CSS)
+        self.assertIn('--ph:#e8e8ed}', B.undated(B.CSS))
+
     def test_net_rating(self):
         d = B.add_ratings(pd.DataFrame({'poss': [200.0], 'pts': [240.0], 'opp_poss': [200.0], 'opp_pts': [210.0]}))
         self.assertAlmostEqual(d['ortg'][0], 120.0)
