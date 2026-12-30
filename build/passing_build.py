@@ -543,6 +543,7 @@ CREDIT = ('Play-by-play from <a href="https://github.com/ramirobentes/nbadatar">
 
 
 ASSETS = {}  # 'css' / 'js' -> versioned URL, set by write_assets()
+UNDATED = {}
 
 
 def asset_text():
@@ -571,6 +572,8 @@ def write_assets():
         write(rel, text, None)
         v = hashlib.sha256(text.encode('utf-8')).hexdigest()[:10]
         ASSETS[kind] = f'{SITE}{rel}?v={v}'
+        # the same address with the version its text had before a change of decoration only (LB.undated)
+        UNDATED[ASSETS[kind]] = f'{SITE}{rel}?v=' + hashlib.sha256(LB.undated(text).encode('utf-8')).hexdigest()[:10]
 
 
 def shell(path, title, desc, h1, subtitle, body, card, active=None, noindex=False, head_html=None, trade_js=False, cls=''):
@@ -1248,6 +1251,8 @@ def write(rel, text, pages):
         with open(p, 'w', encoding='utf-8') as f:
             f.write(text)
     if pages is not None:
+        for now, before in UNDATED.items():
+            text = text.replace(now, before)
         pages[rel] = hashlib.sha256(text.encode('utf-8')).hexdigest()
 
 

@@ -689,7 +689,7 @@ def faces_v():
 
 CSS = """
 :root{--bg:#f5f5f7;--surface:#fff;--surface-hover:#f0f0f2;--border:#d1d1d6;--text:#1d1d1f;
---text-secondary:#5f5f66;--accent:#3b82f6;--green:#1d8a40;--red:#d12c2c;--ph:#e8e8ed}
+--text-secondary:#5f5f66;--accent:#3b82f6;--green:#1d8a40;--red:#d12c2c;--ph:#f0f0f2}
 *{margin:0;padding:0;box-sizing:border-box}
 html{font-size:115%;-webkit-text-size-adjust:100%}
 body{font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--text);
@@ -1604,6 +1604,12 @@ def page_404():
 
 # ── output ────────────────────────────────────────────────────────────────
 
+def undated(text):
+    """The grey behind the headshots (--ph) is decoration: read back as its first value for the content
+    hashes, so its change of Dec 30, 2026 (#e8e8ed to the site's #f0f0f2) moved no <lastmod>."""
+    return text.replace('--ph:#f0f0f2', '--ph:#e8e8ed')
+
+
 def write(rel, text, pages):
     p = os.path.join(OUT, rel.lstrip('/'))
     if p.endswith('/'):
@@ -1612,11 +1618,11 @@ def write(rel, text, pages):
     with open(p, 'w', encoding='utf-8') as f:
         f.write(text)
     if pages is not None:
-        pages[rel] = hashlib.sha256(text.encode('utf-8')).hexdigest()
+        pages[rel] = hashlib.sha256(undated(text).encode('utf-8')).hexdigest()
 
 
 def sitemap(pages, today):
-    """lastmod moves only for a page whose bytes changed (data/page_hashes.json)."""
+    """lastmod moves only for a page whose bytes changed (data/page_hashes.json; see undated)."""
     p = os.path.join(DATA, 'page_hashes.json')
     old = {}
     if os.path.exists(p):
